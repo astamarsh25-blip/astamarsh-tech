@@ -1,8 +1,100 @@
 {
-  "generatedAt": "2026-12-27T18:31:30.562Z",
+  "generatedAt": "2026-12-27T22:46:28.856Z",
   "source": "github-actions-auto-collector",
   "count": 100,
   "articles": [
+    {
+      "id": "techcrunch-1389542558",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Anthony Ha",
+      "category": "gadgets",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "tags": [
+        "GADGETS"
+      ],
+      "score": 96
+    },
+    {
+      "id": "techcrunch-1294002759",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Aisha Malik",
+      "category": "startups",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "tags": [
+        "STARTUPS"
+      ],
+      "score": 92
+    },
+    {
+      "id": "snapi-41570",
+      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+      "summary": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to resolve a potentially major problem.",
+      "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Menon-Arm.jpg",
+      "source": "Spaceflight Now",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-27T21:16:14Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 90
+    },
+    {
+      "id": "snapi-41571",
+      "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+      "summary": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
+      "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Kutryk-SAFER.jpg",
+      "source": "Spaceflight Now",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-27T20:55:45Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 87
+    },
+    {
+      "id": "techcrunch-1950702585",
+      "title": "Elizabeth Holmes has a new legal team",
+      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Anthony Ha",
+      "category": "startups",
+      "publishedAt": "2026-12-27T20:46:37.000Z",
+      "tags": [
+        "STARTUPS"
+      ],
+      "score": 88
+    },
+    {
+      "id": "techcrunch-1214276289",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Anthony Ha",
+      "category": "ai",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 84
+    },
     {
       "id": "techcrunch-444566977",
       "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
@@ -16,7 +108,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 96
+      "score": 80
     },
     {
       "id": "techcrunch-1905129310",
@@ -31,7 +123,23 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 76
+    },
+    {
+      "id": "hn-51075712",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "summary": "Trending on Hacker News (388 points, 75 comments).",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@matthewmatthew",
+      "category": "software",
+      "publishedAt": "2026-12-27T16:51:00Z",
+      "tags": [
+        "SOFTWARE",
+        "388 pts"
+      ],
+      "score": 100
     },
     {
       "id": "snapi-41569",
@@ -47,7 +155,7 @@
         "Space",
         "Science"
       ],
-      "score": 90
+      "score": 84
     },
     {
       "id": "techcrunch-104965910",
@@ -62,12 +170,28 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 88
+      "score": 72
+    },
+    {
+      "id": "hn-51074580",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "summary": "Trending on Hacker News (193 points, 89 comments).",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@sebastian_z",
+      "category": "software",
+      "publishedAt": "2026-12-27T15:05:27Z",
+      "tags": [
+        "SOFTWARE",
+        "193 pts"
+      ],
+      "score": 77
     },
     {
       "id": "hn-51074546",
       "title": "Pulling Up the Ladder, Locking Down the Future",
-      "summary": "Trending on Hacker News (170 points, 77 comments).",
+      "summary": "Trending on Hacker News (714 points, 321 comments).",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -76,9 +200,9 @@
       "publishedAt": "2026-12-27T15:02:38Z",
       "tags": [
         "SOFTWARE",
-        "170 pts"
+        "714 pts"
       ],
-      "score": 73
+      "score": 100
     },
     {
       "id": "techcrunch-641165250",
@@ -93,7 +217,25 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 84
+      "score": 68
+    },
+    {
+      "id": "devto-5385349",
+      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+      "summary": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
+      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F46bj3ijtm9bsy1cnoq8g.png",
+      "source": "DEV Community",
+      "author": "Sylwia Laskowska",
+      "category": "software",
+      "publishedAt": "2026-12-27T14:09:43Z",
+      "tags": [
+        "javascript",
+        "typescript",
+        "webdev",
+        "node"
+      ],
+      "score": 61
     },
     {
       "id": "theverge-415560704",
@@ -113,7 +255,7 @@
     {
       "id": "hn-51073734",
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "summary": "Trending on Hacker News (187 points, 23 comments).",
+      "summary": "Trending on Hacker News (282 points, 55 comments).",
       "url": "https://tinyapps.org/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -122,14 +264,14 @@
       "publishedAt": "2026-12-27T13:45:12Z",
       "tags": [
         "SOFTWARE",
-        "187 pts"
+        "282 pts"
       ],
-      "score": 76
+      "score": 92
     },
     {
       "id": "hn-51073598",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "summary": "Trending on Hacker News (210 points, 137 comments).",
+      "summary": "Trending on Hacker News (319 points, 231 comments).",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -138,9 +280,9 @@
       "publishedAt": "2026-12-27T13:29:24Z",
       "tags": [
         "AI",
-        "210 pts"
+        "319 pts"
       ],
-      "score": 80
+      "score": 98
     },
     {
       "id": "devto-5378096",
@@ -206,9 +348,27 @@
       "score": 92
     },
     {
+      "id": "devto-5384180",
+      "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
+      "summary": "🗓️ Week of 21 to 27 December 2026 · Edition №3 · The holiday table Hey friend, you made it. Take the...",
+      "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu0peaob1oexe9d16lkkk.png",
+      "source": "DEV Community",
+      "author": "Hanzla Baig",
+      "category": "startups",
+      "publishedAt": "2026-12-27T11:18:27Z",
+      "tags": [
+        "community",
+        "startup",
+        "discuss",
+        "webdev"
+      ],
+      "score": 64
+    },
+    {
       "id": "hn-51072633",
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "summary": "Trending on Hacker News (403 points, 133 comments).",
+      "title": "New Collision Attacks on SHA-512",
+      "summary": "Trending on Hacker News (510 points, 159 comments).",
       "url": "https://eprint.iacr.org/2026/3595",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -217,7 +377,7 @@
       "publishedAt": "2026-12-27T11:10:56Z",
       "tags": [
         "SOFTWARE",
-        "403 pts"
+        "510 pts"
       ],
       "score": 100
     },
@@ -267,9 +427,27 @@
       "score": 80
     },
     {
+      "id": "devto-5384044",
+      "title": "I'm 13 and I Just Bought My First .com: akhourisystems.com 🥹",
+      "summary": "Hi everyone! I have some news and I can't stop smiling. My company has its own domain now:...",
+      "url": "https://dev.to/akhourianmolkumar/im-13-and-i-just-bought-my-first-com-akhourisystemscom-2l1l",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgacmoyawfax90upknolu.png",
+      "source": "DEV Community",
+      "author": "Akhouri Anmol Kumar",
+      "category": "software",
+      "publishedAt": "2026-12-27T10:57:14Z",
+      "tags": [
+        "showdev",
+        "webdev",
+        "beginners",
+        "devjournal"
+      ],
+      "score": 66
+    },
+    {
       "id": "hn-51072509",
-      "title": "He was one of the World's most wanted men. So he bought a west African country",
-      "summary": "Trending on Hacker News (185 points, 86 comments).",
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "summary": "Trending on Hacker News (264 points, 130 comments).",
       "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -278,9 +456,9 @@
       "publishedAt": "2026-12-27T10:48:46Z",
       "tags": [
         "SOFTWARE",
-        "185 pts"
+        "264 pts"
       ],
-      "score": 76
+      "score": 89
     },
     {
       "id": "wired-1640622543",
@@ -315,7 +493,7 @@
     {
       "id": "hn-51072336",
       "title": "Asahi Linux Progress Linux 7.4",
-      "summary": "Trending on Hacker News (329 points, 135 comments).",
+      "summary": "Trending on Hacker News (425 points, 175 comments).",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -324,7 +502,7 @@
       "publishedAt": "2026-12-27T10:13:54Z",
       "tags": [
         "SOFTWARE",
-        "329 pts"
+        "425 pts"
       ],
       "score": 100
     },
@@ -346,7 +524,7 @@
     {
       "id": "hn-51072023",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "summary": "Trending on Hacker News (387 points, 220 comments).",
+      "summary": "Trending on Hacker News (477 points, 243 comments).",
       "url": "https://www.nippon.com/en/articles/-/58275",
       "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -355,14 +533,14 @@
       "publishedAt": "2026-12-27T09:16:39Z",
       "tags": [
         "AI",
-        "387 pts"
+        "477 pts"
       ],
       "score": 100
     },
     {
       "id": "hn-51071146",
       "title": "Dav1d 1.6.0 Concorde",
-      "summary": "Trending on Hacker News (233 points, 45 comments).",
+      "summary": "Trending on Hacker News (248 points, 50 comments).",
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -371,9 +549,9 @@
       "publishedAt": "2026-12-27T06:48:48Z",
       "tags": [
         "SOFTWARE",
-        "233 pts"
+        "248 pts"
       ],
-      "score": 84
+      "score": 86
     },
     {
       "id": "snapi-41567",
@@ -389,28 +567,12 @@
         "Space",
         "Science"
       ],
-      "score": 87
-    },
-    {
-      "id": "hn-51070142",
-      "title": "Dither is a programming language for creative coding",
-      "summary": "Trending on Hacker News (164 points, 41 comments).",
-      "url": "https://dither-lang.netlify.app/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@droidjj",
-      "category": "software",
-      "publishedAt": "2026-12-27T03:57:34Z",
-      "tags": [
-        "SOFTWARE",
-        "164 pts"
-      ],
-      "score": 72
+      "score": 81
     },
     {
       "id": "hn-51070087",
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "summary": "Trending on Hacker News (180 points, 309 comments).",
+      "summary": "Trending on Hacker News (213 points, 410 comments).",
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -419,9 +581,9 @@
       "publishedAt": "2026-12-27T03:47:52Z",
       "tags": [
         "SOFTWARE",
-        "180 pts"
+        "213 pts"
       ],
-      "score": 75
+      "score": 81
     },
     {
       "id": "devto-5368333",
@@ -453,7 +615,7 @@
       "tags": [
         "AI"
       ],
-      "score": 80
+      "score": 64
     },
     {
       "id": "techcrunch-1331916646",
@@ -468,12 +630,12 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 76
+      "score": 60
     },
     {
       "id": "hn-51065904",
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "summary": "Trending on Hacker News (505 points, 41 comments).",
+      "summary": "Trending on Hacker News (567 points, 45 comments).",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -482,7 +644,7 @@
       "publishedAt": "2026-12-26T20:01:22Z",
       "tags": [
         "SOFTWARE",
-        "505 pts"
+        "567 pts"
       ],
       "score": 100
     },
@@ -499,7 +661,7 @@
       "tags": [
         "AI"
       ],
-      "score": 72
+      "score": 56
     },
     {
       "id": "snapi-41566",
@@ -515,7 +677,7 @@
         "Space",
         "Science"
       ],
-      "score": 84
+      "score": 78
     },
     {
       "id": "techcrunch-1032035522",
@@ -530,22 +692,7 @@
       "tags": [
         "SPACE"
       ],
-      "score": 68
-    },
-    {
-      "id": "techcrunch-1113659971",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Julie Bort",
-      "category": "startups",
-      "publishedAt": "2026-12-26T15:00:00.000Z",
-      "tags": [
-        "STARTUPS"
-      ],
-      "score": 64
+      "score": 52
     },
     {
       "id": "theverge-1366606812",
@@ -673,24 +820,6 @@
       "score": 52
     },
     {
-      "id": "devto-5278047",
-      "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
-      "summary": "This is a submission for the Sentry Agent Tracing Challenge. Notes for the...",
-      "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbnh1eu7s1261qkk2ph6s.png",
-      "source": "DEV Community",
-      "author": "Daniel Nwaneri",
-      "category": "software",
-      "publishedAt": "2026-12-26T06:40:48Z",
-      "tags": [
-        "devchallenge",
-        "sentrychallenge",
-        "python",
-        "ai"
-      ],
-      "score": 60
-    },
-    {
       "id": "snapi-41565",
       "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
       "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin…",
@@ -704,23 +833,7 @@
         "Space",
         "Science"
       ],
-      "score": 81
-    },
-    {
-      "id": "hn-51055663",
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "summary": "Trending on Hacker News (359 points, 84 comments).",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@geox",
-      "category": "software",
-      "publishedAt": "2026-12-26T00:31:37Z",
-      "tags": [
-        "SOFTWARE",
-        "359 pts"
-      ],
-      "score": 100
+      "score": 75
     },
     {
       "id": "bbc-1235144447",
@@ -736,54 +849,6 @@
         "AI"
       ],
       "score": 96
-    },
-    {
-      "id": "techcrunch-1932072551",
-      "title": "A look back at the European unicorns of 2026",
-      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Anna Heim",
-      "category": "startups",
-      "publishedAt": "2026-12-25T23:45:00.000Z",
-      "tags": [
-        "STARTUPS"
-      ],
-      "score": 60
-    },
-    {
-      "id": "techcrunch-1190007916",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Rebecca Bellan",
-      "category": "ai",
-      "publishedAt": "2026-12-25T23:25:29.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 56
-    },
-    {
-      "id": "devto-5370925",
-      "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
-      "summary": "A research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the second round adds something and the third almost nothing. What to set, what it costs in time, and what to check in the…",
-      "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fmulti-agent-loop-gemma4-local-iterations%2Fmain%2Fdocs%2Fdevto-cover.47f9238d.jpg",
-      "source": "DEV Community",
-      "author": "xbill",
-      "category": "ai",
-      "publishedAt": "2026-12-25T19:40:55Z",
-      "tags": [
-        "gemma",
-        "adk",
-        "ai",
-        "agents"
-      ],
-      "score": 54
     },
     {
       "id": "devto-5368741",
@@ -980,24 +1045,6 @@
       "score": 96
     },
     {
-      "id": "devto-5302887",
-      "title": "Connecting Women's Health Signals with Presage SmartSpectra",
-      "summary": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two What I Built A...",
-      "url": "https://dev.to/ujja/connecting-womens-health-signals-with-presage-smartspectra-333e",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdrtve2hvwy1txoz7p36s.jpg",
-      "source": "DEV Community",
-      "author": "ujja",
-      "category": "software",
-      "publishedAt": "2026-12-25T06:30:39Z",
-      "tags": [
-        "devchallenge",
-        "presagechallenge",
-        "ai",
-        "agents"
-      ],
-      "score": 53
-    },
-    {
       "id": "snapi-41564",
       "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
       "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin…",
@@ -1011,7 +1058,7 @@
         "Space",
         "Science"
       ],
-      "score": 78
+      "score": 72
     },
     {
       "id": "devto-5362533",
@@ -1032,21 +1079,6 @@
       "score": 54
     },
     {
-      "id": "techcrunch-1455618412",
-      "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Amanda Silberling",
-      "category": "ai",
-      "publishedAt": "2026-12-24T22:32:42.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 52
-    },
-    {
       "id": "snapi-41563",
       "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
       "summary": "To cap off 2026, a year that has seen significant changes to NASA’s human exploration… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com.",
@@ -1060,7 +1092,7 @@
         "Space",
         "Science"
       ],
-      "score": 75
+      "score": 69
     },
     {
       "id": "arstechnica-752604555",
@@ -1151,7 +1183,7 @@
         "Space",
         "Science"
       ],
-      "score": 72
+      "score": 66
     },
     {
       "id": "theverge-819587380",
@@ -1216,7 +1248,7 @@
     {
       "id": "hn-51035710",
       "title": "I spent 4 days trying to fake a human mouse",
-      "summary": "Trending on Hacker News (237 points, 69 comments).",
+      "summary": "Trending on Hacker News (317 points, 91 comments).",
       "url": "https://sylvestre.dev/blog/human-mouse-movement",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -1225,9 +1257,9 @@
       "publishedAt": "2026-12-24T10:27:21Z",
       "tags": [
         "SOFTWARE",
-        "237 pts"
+        "317 pts"
       ],
-      "score": 85
+      "score": 98
     },
     {
       "id": "mittr-423780900",
@@ -1254,38 +1286,6 @@
       "author": "",
       "category": "space",
       "publishedAt": "2026-12-24T10:00:00Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 69
-    },
-    {
-      "id": "snapi-41560",
-      "title": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
-      "summary": "French Space Minister Philippe Baptiste has expressed surprise at ArianeGroup’s abrupt removal of MaiaSpace CEO Yohann Leroy, cautioning against burdening the rocket builder with overly complex corporate processes. Speaking during an 18 De…",
-      "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/French-Space-Minister-Surprised-by-Abrupt-Removal-of-MaiaSpace-CEO.webp",
-      "source": "European Spaceflight",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-24T06:00:24Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 66
-    },
-    {
-      "id": "snapi-41559",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinat…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg",
-      "source": "NASA",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-24T05:05:00Z",
       "tags": [
         "Space",
         "Science"
