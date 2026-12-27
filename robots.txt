@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://astamarsh25-blip.github.io/astamarsh-tech/sitemap.xml
