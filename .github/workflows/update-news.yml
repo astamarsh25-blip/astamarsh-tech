@@ -1,0 +1,37 @@
+name: Auto-Update World Tech News
+
+on:
+  schedule:
+    # Runs automatically every hour on GitHub's servers
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Collect latest global tech news
+        run: node scripts/fetch-news.mjs
+
+      - name: Commit updated feed if changed
+        run: |
+          if [ -n "$(git status --porcelain data/news.json sitemap.xml)" ]; then
+            git config user.name "AstaMarsh Tech Bot"
+            git config user.email "bot@astamarshtech.local"
+            git add data/news.json sitemap.xml
+            git commit -m "chore: auto-update world tech news feed"
+            git push
+          else
+            echo "No new changes to commit."
+          fi
