@@ -1,0 +1,84 @@
+{
+  "generatedAt": "2026-12-27T18:10:00.000Z",
+  "source": "starter",
+  "articles": [
+    {
+      "id": "starter-ai-1",
+      "title": "Explore the Latest Artificial Intelligence Breakthroughs Across MIT Technology Review",
+      "summary": "Live coverage of frontier AI models, multimodal reasoning, robotics research, and real-world deployment stories from around the globe. Connect online to pull the newest headlines automatically.",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "MIT Technology Review",
+      "author": "AstaMarsh Starter Feed",
+      "category": "ai",
+      "publishedAt": "2026-12-27T17:52:00.000Z",
+      "tags": ["AI", "Research", "Models"],
+      "score": 98
+    },
+    {
+      "id": "starter-space-1",
+      "title": "Global Orbital Launches, Deep-Space Telescopes & Commercial Rocketry Updates",
+      "summary": "Track upcoming satellite missions, reusable launch milestones, and aerospace engineering breakthroughs updated continuously from live spaceflight feeds.",
+      "url": "https://arstechnica.com/space/",
+      "image": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=1200&q=80",
+      "source": "Ars Technica",
+      "author": "AstaMarsh Starter Feed",
+      "category": "space",
+      "publishedAt": "2026-12-27T17:28:00.000Z",
+      "tags": ["Space", "Rockets", "Science"],
+      "score": 92
+    },
+    {
+      "id": "starter-gadgets-1",
+      "title": "Next-Gen Smartphones, Laptops & Custom Silicon Benchmarks at a Glance",
+      "summary": "In-depth hardware announcements, display innovations, battery architecture improvements, and consumer electronics launches curated from leading tech desks.",
+      "url": "https://www.theverge.com/tech",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
+      "source": "The Verge",
+      "author": "AstaMarsh Starter Feed",
+      "category": "gadgets",
+      "publishedAt": "2026-12-27T16:55:00.000Z",
+      "tags": ["Hardware", "Mobile", "Silicon"],
+      "score": 89
+    },
+    {
+      "id": "starter-security-1",
+      "title": "Cybersecurity Advisories, Zero-Day Patches & Digital Privacy Standards",
+      "summary": "Stay informed on major software security updates, encryption standards like WPA3 and post-quantum cryptography, and defensive engineering best practices.",
+      "url": "https://www.wired.com/category/security/",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
+      "source": "Wired Security",
+      "author": "AstaMarsh Starter Feed",
+      "category": "security",
+      "publishedAt": "2026-12-27T16:10:00.000Z",
+      "tags": ["Security", "Privacy", "Encryption"],
+      "score": 86
+    },
+    {
+      "id": "starter-software-1",
+      "title": "Developer Ecosystem: Open-Source Releases, Web Frameworks & Cloud Tooling",
+      "summary": "Discover trending engineering write-ups, programming language releases, and architecture deep dives sourced directly from Hacker News and DEV Community.",
+      "url": "https://dev.to/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "DEV Community",
+      "author": "AstaMarsh Starter Feed",
+      "category": "software",
+      "publishedAt": "2026-12-27T15:25:00.000Z",
+      "tags": ["Software", "Open Source", "Web"],
+      "score": 84
+    },
+    {
+      "id": "starter-startups-1",
+      "title": "Global Startup Funding, Founder Launches & Cloud Infrastructure News",
+      "summary": "Follow venture capital rounds, emerging deep-tech companies, and enterprise cloud expansions across Silicon Valley, Europe, and Asia.",
+      "url": "https://techcrunch.com/category/startups/",
+      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "AstaMarsh Starter Feed",
+      "category": "startups",
+      "publishedAt": "2026-12-27T14:40:00.000Z",
+      "tags": ["Startups", "Cloud", "Venture"],
+      "score": 80
+    }
+  ]
+}
