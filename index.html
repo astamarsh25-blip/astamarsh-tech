@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>AstaMarsh Tech — Live Global Technology News &amp; Innovation Updates</title>
+  <meta name="description" content="AstaMarsh Tech automatically collects the latest world technology news, AI breakthroughs, gadgets, cybersecurity alerts, software updates, startups, and space discoveries in real time.">
+  <meta name="keywords" content="AstaMarsh Tech, tech news, world technology news, AI news, gadgets, cybersecurity, software development, startups, space technology, live tech updates">
+  <meta name="author" content="AstaMarsh Tech">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#07090e">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AstaMarsh Tech">
+  <meta property="og:url" content="https://astamarsh25-blip.github.io/astamarsh-tech/">
+  <meta property="og:title" content="AstaMarsh Tech — Live Global Technology News">
+  <meta property="og:description" content="Real-time world tech news across AI, gadgets, cybersecurity, software, startups, and space — automatically collected and beautifully curated.">
+  <meta property="og:image" content="https://astamarsh25-blip.github.io/astamarsh-tech/assets/og-cover.svg">
+  <meta property="og:locale" content="en_US">
+  <link rel="canonical" href="https://astamarsh25-blip.github.io/astamarsh-tech/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AstaMarsh Tech — Live Global Technology News">
+  <meta name="twitter:description" content="Breaking global tech news, AI updates, cybersecurity alerts, and innovation stories — auto-updated around the clock.">
+  <meta name="twitter:image" content="https://astamarsh25-blip.github.io/astamarsh-tech/assets/og-cover.svg">
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="apple-touch-icon" href="./assets/favicon.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
+
+  <!-- Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Structured Data for Google Search -->
+  <script type="application/ld+json" id="schema-org">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "AstaMarsh Tech",
+    "alternateName": "AstaMarshTech",
+    "url": "https://astamarsh25-blip.github.io/astamarsh-tech/",
+    "description": "Autonomous global technology news aggregator covering AI, gadgets, cybersecurity, software engineering, startups, and space science.",
+    "logo": "https://astamarsh25-blip.github.io/astamarsh-tech/assets/favicon.svg",
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Background Glow -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Live Breaking News Ticker -->
+  <div class="ticker-bar" role="region" aria-label="Breaking tech headlines">
+    <div class="ticker-label">
+      <span class="pulse-dot"></span>
+      <span>LIVE WIRE</span>
+    </div>
+    <div class="ticker-viewport">
+      <div class="ticker-track" id="tickerTrack">
+        <span class="ticker-item">Initializing global tech news stream across 8 sources…</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphic Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandLogo" aria-label="AstaMarsh Tech Home">
+        <img src="./assets/favicon.svg" alt="" class="brand-mark" width="38" height="38">
+        <span class="brand-text">
+          <span class="brand-name">AstaMarsh <span class="gradient-text">Tech</span></span>
+          <span class="brand-tagline">Global Tech Dispatch</span>
+        </span>
+      </a>
+
+      <!-- Search Bar -->
+      <div class="search-shell" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search AI, chips, startups, security…"
+          aria-label="Search tech news"
+          autocomplete="off"
+        >
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button class="sync-pill" id="syncBtn" type="button" title="Refresh global tech feeds now">
+          <span class="sync-dot" id="syncDot"></span>
+          <svg class="sync-icon" id="syncIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+            <path d="M21 3v6h-6"></path>
+          </svg>
+          <span class="sync-label" id="syncLabel">Auto-Sync</span>
+        </button>
+
+        <button class="icon-btn" id="savedToggleBtn" type="button" aria-label="View saved articles" title="Saved articles">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path>
+          </svg>
+          <span class="badge-count" id="savedCount" hidden>0</span>
+        </button>
+
+        <button class="icon-btn" id="themeToggleBtn" type="button" aria-label="Toggle light and dark theme" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Category Navigation Strip -->
+    <nav class="category-bar" aria-label="Technology categories">
+      <div class="container category-inner" id="categoryTabs">
+        <button class="cat-pill active" data-category="all" type="button">All Stories <span class="cat-count" id="count-all">0</span></button>
+        <button class="cat-pill" data-category="ai" type="button">AI &amp; ML <span class="cat-count" id="count-ai">0</span></button>
+        <button class="cat-pill" data-category="gadgets" type="button">Gadgets <span class="cat-count" id="count-gadgets">0</span></button>
+        <button class="cat-pill" data-category="security" type="button">Cybersecurity <span class="cat-count" id="count-security">0</span></button>
+        <button class="cat-pill" data-category="software" type="button">Software &amp; Dev <span class="cat-count" id="count-software">0</span></button>
+        <button class="cat-pill" data-category="space" type="button">Space &amp; Science <span class="cat-count" id="count-space">0</span></button>
+        <button class="cat-pill" data-category="startups" type="button">Startups <span class="cat-count" id="count-startups">0</span></button>
+        <button class="cat-pill" data-category="saved" type="button">Saved <span class="cat-count" id="count-saved">0</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="main-content">
+    <div class="container">
+      <!-- Status & Controls Bar -->
+      <section class="dispatch-bar" aria-label="Feed status and auto-refresh controls">
+        <div class="dispatch-meta">
+          <h1 class="sr-only">AstaMarsh Tech — Latest World Technology News</h1>
+          <span class="status-chip" id="feedStatusChip">
+            <span class="pulse-dot sm"></span>
+            <span id="feedStatusText">Collecting world tech news…</span>
+          </span>
+          <span class="dispatch-updated" id="lastUpdatedText">Last synced: waiting</span>
+        </div>
+
+        <div class="dispatch-controls">
+          <label class="interval-control" for="refreshInterval">
+            <span>Auto-collect</span>
+            <select id="refreshInterval" aria-label="Auto refresh interval">
+              <option value="300000">Every 5 min</option>
+              <option value="600000" selected>Every 10 min</option>
+              <option value="1800000">Every 30 min</option>
+              <option value="0">Manual only</option>
+            </select>
+          </label>
+          <span class="countdown-chip" id="countdownChip" title="Time until next automatic update">10:00</span>
+          <button class="share-site-btn" id="shareSiteBtn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"></path>
+            </svg>
+            <span>Share</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Editorial Hero Bento Section -->
+      <section class="hero-section" id="heroSection" aria-label="Featured top stories">
+        <div class="hero-grid" id="heroGrid">
+          <!-- Skeleton placeholders replaced by JS -->
+          <div class="skeleton-card hero-skeleton-main"></div>
+          <div class="hero-side-stack">
+            <div class="skeleton-card hero-skeleton-side"></div>
+            <div class="skeleton-card hero-skeleton-side"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Feed + Trending Sidebar -->
+      <section class="content-layout" aria-label="Global technology news stream">
+        <div class="feed-column">
+          <div class="section-heading">
+            <div>
+              <h2 class="section-title" id="feedHeading">Latest Global Stories</h2>
+              <p class="section-sub" id="feedSub">Curated automatically from trusted technology publications worldwide</p>
+            </div>
+            <div class="sort-control">
+              <label for="sortSelect" class="sr-only">Sort articles</label>
+              <select id="sortSelect">
+                <option value="newest">Newest First</option>
+                <option value="trending">Most Trending</option>
+                <option value="source">By Source</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Active Search / Filter Indicator -->
+          <div class="active-filter-bar" id="activeFilterBar" hidden>
+            <span id="activeFilterText"></span>
+            <button type="button" id="clearFilterBtn" class="clear-btn">Clear filter</button>
+          </div>
+
+          <!-- News Card Grid -->
+          <div class="news-grid" id="newsGrid">
+            <div class="skeleton-card card-skeleton"></div>
+            <div class="skeleton-card card-skeleton"></div>
+            <div class="skeleton-card card-skeleton"></div>
+            <div class="skeleton-card card-skeleton"></div>
+            <div class="skeleton-card card-skeleton"></div>
+            <div class="skeleton-card card-skeleton"></div>
+          </div>
+
+          <!-- Empty State -->
+          <div class="empty-state" id="emptyState" hidden>
+            <div class="empty-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+                <path d="M8 11h6"></path>
+              </svg>
+            </div>
+            <h3 id="emptyTitle">No matching stories found</h3>
+            <p id="emptyDesc">Try a different keyword or switch back to All Stories.</p>
+            <button type="button" class="btn-primary" id="emptyResetBtn">Show All Tech News</button>
+          </div>
+
+          <!-- Load More Button -->
+          <div class="load-more-wrap" id="loadMoreWrap" hidden>
+            <button type="button" class="btn-secondary" id="loadMoreBtn">
+              Load More Stories
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Sidebar -->
+        <aside class="sidebar" aria-label="Trending news and source monitor">
+          <!-- Trending Pulse -->
+          <div class="sidebar-card glass-panel">
+            <div class="sidebar-card-head">
+              <h3>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 7-8.5 8.5-5-5L2 17"></path>
+                  <path d="M16 7h6v6"></path>
+                </svg>
+                Trending Pulse
+              </h3>
+              <span class="mini-badge">TOP 5</span>
+            </div>
+            <ol class="trending-list" id="trendingList">
+              <!-- Populated by JS -->
+            </ol>
+          </div>
+
+          <!-- Global Sources Monitor -->
+          <div class="sidebar-card glass-panel">
+            <div class="sidebar-card-head">
+              <h3>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                  <path d="M2 12h20"></path>
+                </svg>
+                Live Sources
+              </h3>
+              <span class="mini-badge live" id="sourcesActiveBadge">SYNCING</span>
+            </div>
+            <ul class="sources-list" id="sourcesList">
+              <!-- Populated by JS -->
+            </ul>
+          </div>
+
+          <!-- Daily Digest Card -->
+          <div class="sidebar-card digest-card">
+            <span class="digest-kicker">STAY AHEAD</span>
+            <h3>Never miss a breakthrough.</h3>
+            <p>Bookmark stories locally, install AstaMarsh Tech to your phone home screen, or share this live hub with friends worldwide.</p>
+            <div class="digest-actions">
+              <button type="button" class="btn-primary full" id="installAppBtn" hidden>Install App</button>
+              <button type="button" class="btn-ghost full" id="copySiteLinkBtn">Copy Share Link</button>
+            </div>
+            <p class="digest-note">Zero tracking • Free forever • Auto-updated</p>
+          </div>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+  <!-- Modern Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <img src="./assets/favicon.svg" alt="" class="brand-mark" width="34" height="34">
+          <span class="brand-text">
+            <span class="brand-name">AstaMarsh <span class="gradient-text">Tech</span></span>
+            <span class="brand-tagline">Autonomous World Tech News Hub</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          AstaMarsh Tech automatically aggregates headlines, summaries, and real imagery from leading global technology publications and open developer feeds. Every article credits and links directly to its original source.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4>Categories</h4>
+          <ul>
+            <li><button type="button" class="footer-cat" data-category="ai">AI &amp; Machine Learning</button></li>
+            <li><button type="button" class="footer-cat" data-category="gadgets">Gadgets &amp; Hardware</button></li>
+            <li><button type="button" class="footer-cat" data-category="security">Cybersecurity</button></li>
+            <li><button type="button" class="footer-cat" data-category="software">Software &amp; Dev</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><button type="button" class="footer-cat" data-category="space">Space &amp; Science</button></li>
+            <li><button type="button" class="footer-cat" data-category="startups">Startups &amp; Venture</button></li>
+            <li><button type="button" class="footer-cat" data-category="saved">Saved Bookmarks</button></li>
+            <li><a href="./sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="footerYear">2026</span> AstaMarsh Tech. Built for the global tech community.</span>
+      <span class="footer-shortcuts">Shortcuts: <kbd>/</kbd> Search · <kbd>R</kbd> Refresh · <kbd>Esc</kbd> Close</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Article Reader Modal -->
+  <div class="modal-backdrop" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel" id="modalPanel">
+      <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Close article reader">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img id="modalImage" src="" alt="" referrerpolicy="no-referrer">
+        <div class="modal-media-scrim"></div>
+        <span class="category-badge modal-cat" id="modalCategory">TECH</span>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span class="modal-source" id="modalSource">Source</span>
+          <span class="dot-sep">•</span>
+          <time id="modalTime">Just now</time>
+          <span class="dot-sep">•</span>
+          <span id="modalReadTime">3 min read</span>
+        </div>
+
+        <h2 class="modal-title" id="modalTitle">Article Title</h2>
+        <p class="modal-author" id="modalAuthor" hidden></p>
+        <p class="modal-summary" id="modalSummary"></p>
+
+        <div class="modal-tags" id="modalTags"></div>
+
+        <div class="modal-actions">
+          <a id="modalOriginalLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            Read Full Story on <span id="modalLinkSource">Source</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <path d="M15 3h6v6"></path>
+              <path d="M10 14 21 3"></path>
+            </svg>
+          </a>
+          <button type="button" class="btn-secondary" id="modalBookmarkBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path>
+            </svg>
+            <span id="modalBookmarkLabel">Save</span>
+          </button>
+        </div>
+
+        <div class="modal-share">
+          <span class="share-title">Share story:</span>
+          <div class="share-buttons">
+            <button type="button" class="share-chip" data-share="copy">Copy Link</button>
+            <button type="button" class="share-chip" data-share="whatsapp">WhatsApp</button>
+            <button type="button" class="share-chip" data-share="x">X / Twitter</button>
+            <button type="button" class="share-chip" data-share="linkedin">LinkedIn</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Stack -->
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTopBtn" type="button" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Starter fallback dataset (ensures instant render even offline or on file://) -->
+  <script src="./data/fallback-news.js"></script>
+  <!-- Main Application Logic -->
+  <script src="./app.js"></script>
+</body>
+</html>
