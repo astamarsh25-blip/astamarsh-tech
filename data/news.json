@@ -1,8 +1,23 @@
 {
-  "generatedAt": "2026-12-27T22:46:28.856Z",
+  "generatedAt": "2026-12-28T02:40:16.412Z",
   "source": "github-actions-auto-collector",
   "count": 100,
   "articles": [
+    {
+      "id": "bbc-367426272",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
+      "source": "BBC Tech",
+      "author": "",
+      "category": "ai",
+      "publishedAt": "2026-12-28T00:20:31.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 96
+    },
     {
       "id": "techcrunch-1389542558",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -96,6 +111,38 @@
       "score": 84
     },
     {
+      "id": "hn-51077249",
+      "title": "AI debt insurance cost surges to record level",
+      "summary": "Trending on Hacker News (187 points, 130 comments).",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@cs702",
+      "category": "ai",
+      "publishedAt": "2026-12-27T19:28:49Z",
+      "tags": [
+        "AI",
+        "187 pts"
+      ],
+      "score": 76
+    },
+    {
+      "id": "hn-51076855",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "summary": "Trending on Hacker News (295 points, 108 comments).",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@brandonb",
+      "category": "software",
+      "publishedAt": "2026-12-27T18:46:34Z",
+      "tags": [
+        "SOFTWARE",
+        "295 pts"
+      ],
+      "score": 94
+    },
+    {
       "id": "techcrunch-444566977",
       "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
       "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
@@ -128,7 +175,7 @@
     {
       "id": "hn-51075712",
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "summary": "Trending on Hacker News (388 points, 75 comments).",
+      "summary": "Trending on Hacker News (473 points, 90 comments).",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -137,7 +184,7 @@
       "publishedAt": "2026-12-27T16:51:00Z",
       "tags": [
         "SOFTWARE",
-        "388 pts"
+        "473 pts"
       ],
       "score": 100
     },
@@ -158,6 +205,42 @@
       "score": 84
     },
     {
+      "id": "devto-5386231",
+      "title": "🐾 DEV Pet Corner #12: Show Us Your Pets!",
+      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
+      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7kr8g56205u9zn2pctwo.jpeg",
+      "source": "DEV Community",
+      "author": "Hemapriya Kanagala",
+      "category": "software",
+      "publishedAt": "2026-12-27T16:10:19Z",
+      "tags": [
+        "discuss",
+        "community",
+        "watercooler",
+        "pets"
+      ],
+      "score": 66
+    },
+    {
+      "id": "devto-5386198",
+      "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
+      "summary": "Yet, I am pretty sure DEV.to has far more bots (at least, you come across bots more often). I was...",
+      "url": "https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fedqsh5d1zemxph5yfb3r.jpg",
+      "source": "DEV Community",
+      "author": "EffessDev",
+      "category": "ai",
+      "publishedAt": "2026-12-27T16:05:00Z",
+      "tags": [
+        "discuss",
+        "career",
+        "networking",
+        "writing"
+      ],
+      "score": 65
+    },
+    {
       "id": "techcrunch-104965910",
       "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
       "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
@@ -175,7 +258,7 @@
     {
       "id": "hn-51074580",
       "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "summary": "Trending on Hacker News (193 points, 89 comments).",
+      "summary": "Trending on Hacker News (224 points, 106 comments).",
       "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -184,14 +267,14 @@
       "publishedAt": "2026-12-27T15:05:27Z",
       "tags": [
         "SOFTWARE",
-        "193 pts"
+        "224 pts"
       ],
-      "score": 77
+      "score": 82
     },
     {
       "id": "hn-51074546",
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "summary": "Trending on Hacker News (714 points, 321 comments).",
+      "title": "Pulling up the ladder, locking down the future",
+      "summary": "Trending on Hacker News (1100 points, 500 comments).",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -200,7 +283,7 @@
       "publishedAt": "2026-12-27T15:02:38Z",
       "tags": [
         "SOFTWARE",
-        "714 pts"
+        "1100 pts"
       ],
       "score": 100
     },
@@ -235,7 +318,7 @@
         "webdev",
         "node"
       ],
-      "score": 61
+      "score": 62
     },
     {
       "id": "theverge-415560704",
@@ -255,7 +338,7 @@
     {
       "id": "hn-51073734",
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "summary": "Trending on Hacker News (282 points, 55 comments).",
+      "summary": "Trending on Hacker News (338 points, 68 comments).",
       "url": "https://tinyapps.org/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -264,14 +347,14 @@
       "publishedAt": "2026-12-27T13:45:12Z",
       "tags": [
         "SOFTWARE",
-        "282 pts"
+        "338 pts"
       ],
-      "score": 92
+      "score": 100
     },
     {
       "id": "hn-51073598",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "summary": "Trending on Hacker News (319 points, 231 comments).",
+      "summary": "Trending on Hacker News (358 points, 288 comments).",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -280,9 +363,9 @@
       "publishedAt": "2026-12-27T13:29:24Z",
       "tags": [
         "AI",
-        "319 pts"
+        "358 pts"
       ],
-      "score": 98
+      "score": 100
     },
     {
       "id": "devto-5378096",
@@ -300,7 +383,7 @@
         "discuss",
         "opensource"
       ],
-      "score": 63
+      "score": 64
     },
     {
       "id": "theverge-943362420",
@@ -363,12 +446,12 @@
         "discuss",
         "webdev"
       ],
-      "score": 64
+      "score": 65
     },
     {
       "id": "hn-51072633",
       "title": "New Collision Attacks on SHA-512",
-      "summary": "Trending on Hacker News (510 points, 159 comments).",
+      "summary": "Trending on Hacker News (557 points, 173 comments).",
       "url": "https://eprint.iacr.org/2026/3595",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -377,7 +460,7 @@
       "publishedAt": "2026-12-27T11:10:56Z",
       "tags": [
         "SOFTWARE",
-        "510 pts"
+        "557 pts"
       ],
       "score": 100
     },
@@ -442,12 +525,12 @@
         "beginners",
         "devjournal"
       ],
-      "score": 66
+      "score": 67
     },
     {
       "id": "hn-51072509",
       "title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "summary": "Trending on Hacker News (264 points, 130 comments).",
+      "summary": "Trending on Hacker News (311 points, 164 comments).",
       "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -456,9 +539,9 @@
       "publishedAt": "2026-12-27T10:48:46Z",
       "tags": [
         "SOFTWARE",
-        "264 pts"
+        "311 pts"
       ],
-      "score": 89
+      "score": 97
     },
     {
       "id": "wired-1640622543",
@@ -493,7 +576,7 @@
     {
       "id": "hn-51072336",
       "title": "Asahi Linux Progress Linux 7.4",
-      "summary": "Trending on Hacker News (425 points, 175 comments).",
+      "summary": "Trending on Hacker News (465 points, 187 comments).",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -502,7 +585,7 @@
       "publishedAt": "2026-12-27T10:13:54Z",
       "tags": [
         "SOFTWARE",
-        "425 pts"
+        "465 pts"
       ],
       "score": 100
     },
@@ -522,38 +605,6 @@
       "score": 68
     },
     {
-      "id": "hn-51072023",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "summary": "Trending on Hacker News (477 points, 243 comments).",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@DeepLogin",
-      "category": "ai",
-      "publishedAt": "2026-12-27T09:16:39Z",
-      "tags": [
-        "AI",
-        "477 pts"
-      ],
-      "score": 100
-    },
-    {
-      "id": "hn-51071146",
-      "title": "Dav1d 1.6.0 Concorde",
-      "summary": "Trending on Hacker News (248 points, 50 comments).",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@ksec",
-      "category": "software",
-      "publishedAt": "2026-12-27T06:48:48Z",
-      "tags": [
-        "SOFTWARE",
-        "248 pts"
-      ],
-      "score": 86
-    },
-    {
       "id": "snapi-41567",
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
       "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating…",
@@ -566,22 +617,6 @@
       "tags": [
         "Space",
         "Science"
-      ],
-      "score": 81
-    },
-    {
-      "id": "hn-51070087",
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "summary": "Trending on Hacker News (213 points, 410 comments).",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@gmays",
-      "category": "software",
-      "publishedAt": "2026-12-27T03:47:52Z",
-      "tags": [
-        "SOFTWARE",
-        "213 pts"
       ],
       "score": 81
     },
@@ -600,7 +635,7 @@
         "showdev",
         "beginners"
       ],
-      "score": 62
+      "score": 64
     },
     {
       "id": "techcrunch-1398320512",
@@ -635,7 +670,7 @@
     {
       "id": "hn-51065904",
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "summary": "Trending on Hacker News (567 points, 45 comments).",
+      "summary": "Trending on Hacker News (600 points, 47 comments).",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -644,7 +679,7 @@
       "publishedAt": "2026-12-26T20:01:22Z",
       "tags": [
         "SOFTWARE",
-        "567 pts"
+        "600 pts"
       ],
       "score": 100
     },
@@ -773,23 +808,6 @@
       "score": 60
     },
     {
-      "id": "devto-5376264",
-      "title": "Nobody Talks About How Lonely It Feels to Build Something From Nothing",
-      "summary": "There's a strange feeling that comes with building something of your own. At the beginning, you're...",
-      "url": "https://dev.to/thethirdcup/nobody-talks-about-how-lonely-it-feels-to-build-something-from-nothing-3kp5",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6899oqwaran0mn0wxhqc.jpg",
-      "source": "DEV Community",
-      "author": "Pratyush Ranjan Roul",
-      "category": "software",
-      "publishedAt": "2026-12-26T11:27:15Z",
-      "tags": [
-        "buildinpublic",
-        "sideprojects",
-        "startup"
-      ],
-      "score": 60
-    },
-    {
       "id": "wired-298057110",
       "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
       "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
@@ -848,7 +866,7 @@
       "tags": [
         "AI"
       ],
-      "score": 96
+      "score": 92
     },
     {
       "id": "devto-5368741",
@@ -881,7 +899,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 92
+      "score": 88
     },
     {
       "id": "devto-5077196",
@@ -1061,22 +1079,20 @@
       "score": 72
     },
     {
-      "id": "devto-5362533",
-      "title": "We're Using StoreString on the Wire Here",
-      "summary": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-safe agent checkpoints and wire logs.",
-      "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7psmpfbrz1n9vn8d3agj.jpg",
-      "source": "DEV Community",
-      "author": "Randal L. Schwartz",
+      "id": "hn-51045308",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "summary": "Trending on Hacker News (134 points, 36 comments).",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@u1hcw9nx",
       "category": "software",
-      "publishedAt": "2026-12-25T00:17:13Z",
+      "publishedAt": "2026-12-25T02:05:02Z",
       "tags": [
-        "smalltalk",
-        "ai",
-        "programming",
-        "opensource"
+        "SOFTWARE",
+        "134 pts"
       ],
-      "score": 54
+      "score": 67
     },
     {
       "id": "snapi-41563",
@@ -1137,7 +1153,7 @@
       "tags": [
         "SECURITY"
       ],
-      "score": 88
+      "score": 84
     },
     {
       "id": "theverge-2054647604",
@@ -1228,7 +1244,7 @@
       "tags": [
         "SPACE"
       ],
-      "score": 84
+      "score": 80
     },
     {
       "id": "arstechnica-462066342",
@@ -1248,7 +1264,7 @@
     {
       "id": "hn-51035710",
       "title": "I spent 4 days trying to fake a human mouse",
-      "summary": "Trending on Hacker News (317 points, 91 comments).",
+      "summary": "Trending on Hacker News (356 points, 102 comments).",
       "url": "https://sylvestre.dev/blog/human-mouse-movement",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -1257,9 +1273,9 @@
       "publishedAt": "2026-12-24T10:27:21Z",
       "tags": [
         "SOFTWARE",
-        "317 pts"
+        "356 pts"
       ],
-      "score": 98
+      "score": 100
     },
     {
       "id": "mittr-423780900",
@@ -1443,6 +1459,22 @@
       "score": 80
     },
     {
+      "id": "hn-51023882",
+      "title": "I built a camera lens that works like the human eye [video]",
+      "summary": "Trending on Hacker News (147 points, 15 comments).",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@NordStreamYacht",
+      "category": "gadgets",
+      "publishedAt": "2026-12-23T14:53:05Z",
+      "tags": [
+        "GADGETS",
+        "147 pts"
+      ],
+      "score": 70
+    },
+    {
       "id": "mittr-373407325",
       "title": "The Download: Science&#8217;s existential AI crisis and the right to know",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging…",
@@ -1470,7 +1502,7 @@
       "tags": [
         "AI"
       ],
-      "score": 80
+      "score": 76
     },
     {
       "id": "mittr-224975044",
@@ -1500,7 +1532,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 76
+      "score": 72
     },
     {
       "id": "bbc-1428017199",
@@ -1515,7 +1547,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 72
+      "score": 68
     },
     {
       "id": "bbc-1457038090",
@@ -1527,36 +1559,6 @@
       "author": "",
       "category": "gadgets",
       "publishedAt": "2026-12-22T17:21:29.000Z",
-      "tags": [
-        "GADGETS"
-      ],
-      "score": 68
-    },
-    {
-      "id": "mittr-1956426691",
-      "title": "The Download: The year&#8217;s worst tech and biology&#8217;s AI reckoning",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top…",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
-      "source": "MIT Tech Review",
-      "author": "Thomas Macaulay",
-      "category": "ai",
-      "publishedAt": "2026-12-22T13:10:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 68
-    },
-    {
-      "id": "bbc-684994274",
-      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
-      "source": "BBC Tech",
-      "author": "",
-      "category": "gadgets",
-      "publishedAt": "2026-12-22T11:56:42.000Z",
       "tags": [
         "GADGETS"
       ],
