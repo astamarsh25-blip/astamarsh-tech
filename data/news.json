@@ -1,8 +1,462 @@
 {
-  "generatedAt": "2026-12-29T13:18:45.465Z",
+  "generatedAt": "2026-12-29T21:03:41.189Z",
   "source": "github-actions-auto-collector",
   "count": 100,
   "articles": [
+    {
+      "id": "arstechnica-404261090",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
+      "source": "Ars Technica",
+      "author": "John Timmer",
+      "category": "software",
+      "publishedAt": "2026-12-29T20:41:40.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 96
+    },
+    {
+      "id": "techcrunch-1769314373",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Kate Park",
+      "category": "ai",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 96
+    },
+    {
+      "id": "hn-51109070",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "summary": "Trending on Hacker News (119 points, 21 comments).",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@MrFinch",
+      "category": "software",
+      "publishedAt": "2026-12-29T20:01:30Z",
+      "tags": [
+        "SOFTWARE",
+        "119 pts"
+      ],
+      "score": 65
+    },
+    {
+      "id": "techcrunch-95625983",
+      "title": "SpaceX made Future Ventures&#8217; investors a lot of money. Now they want more.",
+      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings li…",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "image": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Connie Loizos",
+      "category": "space",
+      "publishedAt": "2026-12-29T19:44:30.000Z",
+      "tags": [
+        "SPACE"
+      ],
+      "score": 92
+    },
+    {
+      "id": "hn-51107845",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "summary": "Trending on Hacker News (398 points, 167 comments).",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@arlogilbert",
+      "category": "ai",
+      "publishedAt": "2026-12-29T18:35:08Z",
+      "tags": [
+        "AI",
+        "398 pts"
+      ],
+      "score": 100
+    },
+    {
+      "id": "devto-5223230",
+      "title": "My AI agent said it cleared two queues. It never made the call.",
+      "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png",
+      "source": "DEV Community",
+      "author": "Sarvar Nadaf",
+      "category": "ai",
+      "publishedAt": "2026-12-29T18:22:09Z",
+      "tags": [
+        "ai",
+        "aws",
+        "devops",
+        "discuss"
+      ],
+      "score": 53
+    },
+    {
+      "id": "snapi-41619",
+      "title": "SLS for Artemis III Heads to Pad for Testing",
+      "summary": "The familiar orange rocket left the Vehicle Assembly Building early Monday morning, and is now preparing for fueling tests in early January.",
+      "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/",
+      "image": "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg",
+      "source": "Space Scout",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-29T18:21:04Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 90
+    },
+    {
+      "id": "arstechnica-42496111",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+      "source": "Ars Technica",
+      "author": "Jennifer Ouellette",
+      "category": "software",
+      "publishedAt": "2026-12-29T18:10:01.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 92
+    },
+    {
+      "id": "snapi-41618",
+      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+      "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261106-F9-File-Feature-Image.jpg",
+      "source": "Spaceflight Now",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-29T17:56:06Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 87
+    },
+    {
+      "id": "hn-51107070",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "summary": "Trending on Hacker News (94 points, 12 comments).",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@kpdyer",
+      "category": "software",
+      "publishedAt": "2026-12-29T17:38:47Z",
+      "tags": [
+        "SOFTWARE",
+        "94 pts"
+      ],
+      "score": 61
+    },
+    {
+      "id": "snapi-41617",
+      "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+      "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com.",
+      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-3.jpg",
+      "source": "NASASpaceflight",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-29T17:03:20Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 84
+    },
+    {
+      "id": "hn-51106419",
+      "title": "Europe's Electricity, Live",
+      "summary": "Trending on Hacker News (384 points, 158 comments).",
+      "url": "https://380kv.eu/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@plurby",
+      "category": "software",
+      "publishedAt": "2026-12-29T16:56:17Z",
+      "tags": [
+        "SOFTWARE",
+        "384 pts"
+      ],
+      "score": 100
+    },
+    {
+      "id": "hn-51106023",
+      "title": "Building language models from scratch [video]",
+      "summary": "Trending on Hacker News (184 points, 18 comments).",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@freelaptops",
+      "category": "software",
+      "publishedAt": "2026-12-29T16:30:26Z",
+      "tags": [
+        "SOFTWARE",
+        "184 pts"
+      ],
+      "score": 76
+    },
+    {
+      "id": "theverge-217438447",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169…",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Sheena Vasani",
+      "category": "gadgets",
+      "publishedAt": "2026-12-29T16:30:00.000Z",
+      "tags": [
+        "GADGETS"
+      ],
+      "score": 96
+    },
+    {
+      "id": "techcrunch-996666809",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Tim De Chant",
+      "category": "startups",
+      "publishedAt": "2026-12-29T16:17:00.000Z",
+      "tags": [
+        "STARTUPS"
+      ],
+      "score": 88
+    },
+    {
+      "id": "techcrunch-220716154",
+      "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Amanda Silberling",
+      "category": "ai",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 84
+    },
+    {
+      "id": "theverge-868501526",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser…",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Stevie Bonifield",
+      "category": "space",
+      "publishedAt": "2026-12-29T16:04:50.000Z",
+      "tags": [
+        "SPACE"
+      ],
+      "score": 92
+    },
+    {
+      "id": "techcrunch-177436160",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Julie Bort",
+      "category": "startups",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "tags": [
+        "STARTUPS"
+      ],
+      "score": 80
+    },
+    {
+      "id": "hn-51105330",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary": "Trending on Hacker News (349 points, 94 comments).",
+      "url": "https://github.com/simeronAI/marlin",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@CostasSarantino",
+      "category": "software",
+      "publishedAt": "2026-12-29T15:45:09Z",
+      "tags": [
+        "SOFTWARE",
+        "349 pts"
+      ],
+      "score": 100
+    },
+    {
+      "id": "techcrunch-946012241",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Rebecca Bellan",
+      "category": "ai",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 76
+    },
+    {
+      "id": "snapi-41616",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency)…",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
+      "source": "NASA",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-29T15:23:02Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 81
+    },
+    {
+      "id": "techcrunch-771979918",
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them sp…",
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Julie Bort",
+      "category": "startups",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "tags": [
+        "STARTUPS"
+      ],
+      "score": 72
+    },
+    {
+      "id": "hn-51104266",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "summary": "Trending on Hacker News (196 points, 75 comments).",
+      "url": "https://kantiai.com/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@saretup",
+      "category": "ai",
+      "publishedAt": "2026-12-29T14:34:56Z",
+      "tags": [
+        "AI",
+        "196 pts"
+      ],
+      "score": 78
+    },
+    {
+      "id": "hn-51104148",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "summary": "Trending on Hacker News (803 points, 361 comments).",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@mudil",
+      "category": "ai",
+      "publishedAt": "2026-12-29T14:26:54Z",
+      "tags": [
+        "AI",
+        "803 pts"
+      ],
+      "score": 100
+    },
+    {
+      "id": "hn-51104011",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "summary": "Trending on Hacker News (1295 points, 675 comments).",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@acossta",
+      "category": "software",
+      "publishedAt": "2026-12-29T14:16:35Z",
+      "tags": [
+        "SOFTWARE",
+        "1295 pts"
+      ],
+      "score": 100
+    },
+    {
+      "id": "devto-5405716",
+      "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
+      "summary": "nvdriver is an MIT-licensed Rust kernel driver for NVIDIA GPUs. In early alpha it serves Gemma 4 E2B on a 4 GB laptop GPU at 96% of the speed of NVIDIA's production driver.",
+      "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fnvdriver-gtx1650-gemma4%2Fmain%2Fdevto-cover.d7c1b195.jpg",
+      "source": "DEV Community",
+      "author": "xbill",
+      "category": "gadgets",
+      "publishedAt": "2026-12-29T14:11:01Z",
+      "tags": [
+        "gemma",
+        "nvidia",
+        "rust",
+        "llamacpp"
+      ],
+      "score": 53
+    },
+    {
+      "id": "theverge-42949756",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't…",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Brad Bourque",
+      "category": "gadgets",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "tags": [
+        "GADGETS"
+      ],
+      "score": 88
+    },
+    {
+      "id": "theverge-578738052",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time f…",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Allison Johnson",
+      "category": "startups",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "tags": [
+        "STARTUPS"
+      ],
+      "score": 84
+    },
+    {
+      "id": "theverge-1900383951",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStatio…",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Jess Weatherbed",
+      "category": "ai",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 80
+    },
     {
       "id": "arstechnica-95086471",
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
@@ -16,7 +470,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 96
+      "score": 88
     },
     {
       "id": "theverge-1650176167",
@@ -31,7 +485,7 @@
       "tags": [
         "AI"
       ],
-      "score": 96
+      "score": 76
     },
     {
       "id": "theverge-762588138",
@@ -46,7 +500,7 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 72
     },
     {
       "id": "arstechnica-296600377",
@@ -61,7 +515,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 92
+      "score": 84
     },
     {
       "id": "theverge-1020417024",
@@ -76,7 +530,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 88
+      "score": 68
     },
     {
       "id": "wired-1664659185",
@@ -109,9 +563,25 @@
       "score": 92
     },
     {
+      "id": "hn-51102377",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "summary": "Trending on Hacker News (244 points, 172 comments).",
+      "url": "https://github.com/constantterm/gln",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@eab-",
+      "category": "software",
+      "publishedAt": "2026-12-29T11:58:22Z",
+      "tags": [
+        "SOFTWARE",
+        "244 pts"
+      ],
+      "score": 86
+    },
+    {
       "id": "hn-51102198",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "summary": "Trending on Hacker News (191 points, 115 comments).",
+      "summary": "Trending on Hacker News (660 points, 365 comments).",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -120,9 +590,9 @@
       "publishedAt": "2026-12-29T11:37:46Z",
       "tags": [
         "AI",
-        "191 pts"
+        "660 pts"
       ],
-      "score": 77
+      "score": 100
     },
     {
       "id": "wired-797393322",
@@ -152,7 +622,7 @@
       "tags": [
         "AI"
       ],
-      "score": 84
+      "score": 64
     },
     {
       "id": "wired-909584855",
@@ -198,6 +668,22 @@
         "AI"
       ],
       "score": 76
+    },
+    {
+      "id": "hn-51101836",
+      "title": "Times the US military tried to shoot down the planet Venus",
+      "summary": "Trending on Hacker News (296 points, 62 comments).",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@vincengomes",
+      "category": "software",
+      "publishedAt": "2026-12-29T10:54:19Z",
+      "tags": [
+        "SOFTWARE",
+        "296 pts"
+      ],
+      "score": 94
     },
     {
       "id": "wired-1834723759",
@@ -273,7 +759,7 @@
         "Space",
         "Science"
       ],
-      "score": 90
+      "score": 78
     },
     {
       "id": "snapi-41614",
@@ -289,7 +775,7 @@
         "Space",
         "Science"
       ],
-      "score": 87
+      "score": 75
     },
     {
       "id": "snapi-41613",
@@ -305,7 +791,7 @@
         "Space",
         "Science"
       ],
-      "score": 84
+      "score": 72
     },
     {
       "id": "devto-5400892",
@@ -323,7 +809,7 @@
         "discuss",
         "buildinpublic"
       ],
-      "score": 64
+      "score": 67
     },
     {
       "id": "devto-5393345",
@@ -341,7 +827,7 @@
         "security",
         "beginners"
       ],
-      "score": 56
+      "score": 57
     },
     {
       "id": "devto-5400018",
@@ -359,7 +845,7 @@
         "gemini",
         "tutorial"
       ],
-      "score": 54
+      "score": 57
     },
     {
       "id": "bbc-458086921",
@@ -377,54 +863,6 @@
       "score": 96
     },
     {
-      "id": "hn-51097527",
-      "title": "OpenRouter for Uncensored Models",
-      "summary": "Trending on Hacker News (461 points, 161 comments).",
-      "url": "https://openuncensored.com",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@mmh0000",
-      "category": "software",
-      "publishedAt": "2026-12-29T01:30:04Z",
-      "tags": [
-        "SOFTWARE",
-        "461 pts"
-      ],
-      "score": 100
-    },
-    {
-      "id": "hn-51097445",
-      "title": "Removing a fraud prevention test from Claude",
-      "summary": "Trending on Hacker News (830 points, 593 comments).",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@matthieu_bl",
-      "category": "ai",
-      "publishedAt": "2026-12-29T01:18:53Z",
-      "tags": [
-        "AI",
-        "830 pts"
-      ],
-      "score": 100
-    },
-    {
-      "id": "hn-51097400",
-      "title": "Humane",
-      "summary": "Trending on Hacker News (266 points, 101 comments).",
-      "url": "https://www.yanirnulman.com/humane",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@jxmorris12",
-      "category": "software",
-      "publishedAt": "2026-12-29T01:13:50Z",
-      "tags": [
-        "SOFTWARE",
-        "266 pts"
-      ],
-      "score": 89
-    },
-    {
       "id": "techcrunch-868780805",
       "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -437,23 +875,7 @@
       "tags": [
         "AI"
       ],
-      "score": 96
-    },
-    {
-      "id": "hn-51095312",
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "summary": "Trending on Hacker News (280 points, 55 comments).",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@WaluigiBSOD",
-      "category": "software",
-      "publishedAt": "2026-12-28T22:13:22Z",
-      "tags": [
-        "SOFTWARE",
-        "280 pts"
-      ],
-      "score": 92
+      "score": 68
     },
     {
       "id": "techcrunch-1648880330",
@@ -468,7 +890,7 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 64
     },
     {
       "id": "techcrunch-1082840641",
@@ -483,7 +905,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 88
+      "score": 60
     },
     {
       "id": "arstechnica-1013358278",
@@ -498,7 +920,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 88
+      "score": 80
     },
     {
       "id": "snapi-41612",
@@ -514,39 +936,7 @@
         "Space",
         "Science"
       ],
-      "score": 81
-    },
-    {
-      "id": "hn-51093851",
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "Trending on Hacker News (1021 points, 344 comments).",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@prototo3",
-      "category": "ai",
-      "publishedAt": "2026-12-28T20:36:56Z",
-      "tags": [
-        "AI",
-        "1021 pts"
-      ],
-      "score": 100
-    },
-    {
-      "id": "hn-51093837",
-      "title": "Time to DeClaude",
-      "summary": "Trending on Hacker News (1840 points, 446 comments).",
-      "url": "https://de-claude.net/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@hdjY28",
-      "category": "software",
-      "publishedAt": "2026-12-28T20:36:07Z",
-      "tags": [
-        "SOFTWARE",
-        "1840 pts"
-      ],
-      "score": 100
+      "score": 69
     },
     {
       "id": "techcrunch-1143578373",
@@ -561,23 +951,7 @@
       "tags": [
         "AI"
       ],
-      "score": 84
-    },
-    {
-      "id": "hn-51093501",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "summary": "Trending on Hacker News (884 points, 398 comments).",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@LawnGnome",
-      "category": "startups",
-      "publishedAt": "2026-12-28T20:16:25Z",
-      "tags": [
-        "STARTUPS",
-        "884 pts"
-      ],
-      "score": 100
+      "score": 56
     },
     {
       "id": "wired-1491012503",
@@ -595,22 +969,6 @@
       "score": 64
     },
     {
-      "id": "hn-51093131",
-      "title": "The Mind of a DeepSeek Engineer",
-      "summary": "Trending on Hacker News (723 points, 333 comments).",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@airhangerf15",
-      "category": "software",
-      "publishedAt": "2026-12-28T19:51:59Z",
-      "tags": [
-        "SOFTWARE",
-        "723 pts"
-      ],
-      "score": 100
-    },
-    {
       "id": "techcrunch-1026965396",
       "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
       "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
@@ -623,39 +981,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 80
-    },
-    {
-      "id": "hn-51092981",
-      "title": "What will enter the public domain in 2027?",
-      "summary": "Trending on Hacker News (513 points, 180 comments).",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@ChrisArchitect",
-      "category": "software",
-      "publishedAt": "2026-12-28T19:39:32Z",
-      "tags": [
-        "SOFTWARE",
-        "513 pts"
-      ],
-      "score": 100
-    },
-    {
-      "id": "hn-51092939",
-      "title": "Mosquito biting preferences at a large music festival",
-      "summary": "Trending on Hacker News (217 points, 121 comments).",
-      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@bookofjoe",
-      "category": "software",
-      "publishedAt": "2026-12-28T19:36:56Z",
-      "tags": [
-        "SOFTWARE",
-        "217 pts"
-      ],
-      "score": 81
+      "score": 52
     },
     {
       "id": "arstechnica-312323386",
@@ -669,21 +995,6 @@
       "publishedAt": "2026-12-28T19:35:02.000Z",
       "tags": [
         "SOFTWARE"
-      ],
-      "score": 84
-    },
-    {
-      "id": "techcrunch-1519226407",
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free vers…",
-      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Ivan Mehta",
-      "category": "ai",
-      "publishedAt": "2026-12-28T19:08:14.000Z",
-      "tags": [
-        "AI"
       ],
       "score": 76
     },
@@ -700,7 +1011,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 80
+      "score": 60
     },
     {
       "id": "arstechnica-1916923700",
@@ -715,23 +1026,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 80
-    },
-    {
-      "id": "hn-51090466",
-      "title": "Major breach of Ansible's official registry",
-      "summary": "Trending on Hacker News (608 points, 168 comments).",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@geerlingguy",
-      "category": "security",
-      "publishedAt": "2026-12-28T17:00:54Z",
-      "tags": [
-        "SECURITY",
-        "608 pts"
-      ],
-      "score": 100
+      "score": 72
     },
     {
       "id": "wired-1021116610",
@@ -749,22 +1044,6 @@
       "score": 60
     },
     {
-      "id": "hn-51090336",
-      "title": "Claymation with Three.js",
-      "summary": "Trending on Hacker News (893 points, 149 comments).",
-      "url": "https://github.com/fournarin/claymation",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@_doctor_love",
-      "category": "software",
-      "publishedAt": "2026-12-28T16:52:49Z",
-      "tags": [
-        "SOFTWARE",
-        "893 pts"
-      ],
-      "score": 100
-    },
-    {
       "id": "snapi-41579",
       "title": "Avio’s Vega C launches all-Italian radar constellation",
       "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com.",
@@ -778,37 +1057,7 @@
         "Space",
         "Science"
       ],
-      "score": 78
-    },
-    {
-      "id": "techcrunch-1170220933",
-      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them specia…",
-      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Julie Bort",
-      "category": "startups",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "tags": [
-        "STARTUPS"
-      ],
-      "score": 72
-    },
-    {
-      "id": "theverge-580852030",
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday…",
-      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Stevie Bonifield",
-      "category": "gadgets",
-      "publishedAt": "2026-12-28T15:46:39.000Z",
-      "tags": [
-        "GADGETS"
-      ],
-      "score": 76
+      "score": 66
     },
     {
       "id": "snapi-41578",
@@ -824,22 +1073,7 @@
         "Space",
         "Science"
       ],
-      "score": 75
-    },
-    {
-      "id": "theverge-1582760628",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legisl…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Emma Roth",
-      "category": "ai",
-      "publishedAt": "2026-12-28T15:13:10.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 72
+      "score": 63
     },
     {
       "id": "arstechnica-1802363832",
@@ -854,69 +1088,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 76
-    },
-    {
-      "id": "snapi-41577",
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crash…",
-      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
-      "source": "NASA",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-28T15:13:01Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 72
-    },
-    {
-      "id": "snapi-41576",
-      "title": "Avio Completes Third and Final Vega C Mission of 2026",
-      "summary": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The launch took place f…",
-      "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Avio-Completes-Third-and-Final-Vega-C-Mission-of-2026.webp",
-      "source": "European Spaceflight",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-28T15:02:43Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 69
-    },
-    {
-      "id": "techcrunch-1129579633",
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Julie Bort",
-      "category": "startups",
-      "publishedAt": "2026-12-28T15:00:00.000Z",
-      "tags": [
-        "STARTUPS"
-      ],
       "score": 68
-    },
-    {
-      "id": "techcrunch-85996516",
-      "title": "Energy storage had a big 2026. Its future looks even brighter.",
-      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
-      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Tim De Chant",
-      "category": "startups",
-      "publishedAt": "2026-12-28T14:04:00.000Z",
-      "tags": [
-        "STARTUPS"
-      ],
-      "score": 64
     },
     {
       "id": "arstechnica-937284479",
@@ -931,22 +1103,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 72
-    },
-    {
-      "id": "theverge-950967610",
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me ac…",
-      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Jennifer Pattison Tuohy",
-      "category": "gadgets",
-      "publishedAt": "2026-12-28T14:00:00.000Z",
-      "tags": [
-        "GADGETS"
-      ],
-      "score": 68
+      "score": 64
     },
     {
       "id": "arstechnica-119086626",
@@ -958,36 +1115,6 @@
       "author": "Dan Goodin",
       "category": "ai",
       "publishedAt": "2026-12-28T13:00:38.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 68
-    },
-    {
-      "id": "theverge-1197610913",
-      "title": "I’m ready to hand my inbox over to AI",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely wor…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Allison Johnson",
-      "category": "ai",
-      "publishedAt": "2026-12-28T13:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 64
-    },
-    {
-      "id": "theverge-595593101",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of…",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Gaby Del Valle",
-      "category": "ai",
-      "publishedAt": "2026-12-28T12:30:00.000Z",
       "tags": [
         "AI"
       ],
@@ -1006,21 +1133,6 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 64
-    },
-    {
-      "id": "wired-199398851",
-      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
-      "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
-      "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
-      "image": "https://media.wired.com/photos/6b28c7d55300d06120f020e8/master/pass/GettyImages-2275922068.jpg",
-      "source": "Wired",
-      "author": "Justin Pot",
-      "category": "ai",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
       "score": 56
     },
     {
@@ -1035,6 +1147,21 @@
       "publishedAt": "2026-12-28T12:00:00.000Z",
       "tags": [
         "GADGETS"
+      ],
+      "score": 56
+    },
+    {
+      "id": "wired-199398851",
+      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+      "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
+      "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+      "image": "https://media.wired.com/photos/6b28c7d55300d06120f020e8/master/pass/GettyImages-2275922068.jpg",
+      "source": "Wired",
+      "author": "Justin Pot",
+      "category": "ai",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "tags": [
+        "AI"
       ],
       "score": 52
     },
@@ -1054,7 +1181,7 @@
         "ai",
         "beginners"
       ],
-      "score": 57
+      "score": 58
     },
     {
       "id": "mittr-1885617503",
@@ -1087,24 +1214,6 @@
       "score": 84
     },
     {
-      "id": "devto-5393200",
-      "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
-      "summary": "A software factory is a system that turns a stream of requests into shipped software through...",
-      "url": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwab2dgdibqlp2bzdfgcf.jpg",
-      "source": "DEV Community",
-      "author": "amananandrai",
-      "category": "software",
-      "publishedAt": "2026-12-28T09:43:40Z",
-      "tags": [
-        "ai",
-        "agents",
-        "softwareengineering",
-        "productivity"
-      ],
-      "score": 55
-    },
-    {
       "id": "devto-5392489",
       "title": "The Third Cup: Uneventful Days",
       "summary": "Christmas was over. One of the paper snowflakes on the glass by the door had started to peel. I...",
@@ -1120,39 +1229,7 @@
         "testing",
         "programming"
       ],
-      "score": 68
-    },
-    {
-      "id": "snapi-41575",
-      "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
-      "summary": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December article, European Spaceflight examined questions surrounding t…",
-      "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Q-and-A-The-Man-Behind-Spains-Proposed-220-Million-Euro-Alcaraz-Space-Lab.webp",
-      "source": "European Spaceflight",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-28T06:30:54Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 66
-    },
-    {
-      "id": "snapi-41574",
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg",
-      "source": "NASA",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-28T05:05:00Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 63
+      "score": 69
     },
     {
       "id": "bbc-1751744781",
@@ -1188,24 +1265,6 @@
       "score": 56
     },
     {
-      "id": "devto-5389222",
-      "title": "One $120 approval, two refunds. Tracing the retry in Sentry",
-      "summary": "This is a submission for the Sentry Agent Tracing Challenge What I Built The first...",
-      "url": "https://dev.to/gde/one-120-approval-two-refunds-tracing-the-retry-in-sentry-e4e",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fflc1us9bszfbd1jg5dom.jpg",
-      "source": "DEV Community",
-      "author": "Raju Dandigam",
-      "category": "software",
-      "publishedAt": "2026-12-28T01:59:43Z",
-      "tags": [
-        "devchallenge",
-        "sentrychallenge",
-        "typescript",
-        "ai"
-      ],
-      "score": 54
-    },
-    {
       "id": "bbc-367426272",
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
       "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
@@ -1237,51 +1296,6 @@
         "startup"
       ],
       "score": 70
-    },
-    {
-      "id": "techcrunch-1389542558",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Anthony Ha",
-      "category": "gadgets",
-      "publishedAt": "2026-12-27T22:15:00.000Z",
-      "tags": [
-        "GADGETS"
-      ],
-      "score": 60
-    },
-    {
-      "id": "techcrunch-1294002759",
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Aisha Malik",
-      "category": "startups",
-      "publishedAt": "2026-12-27T22:00:00.000Z",
-      "tags": [
-        "STARTUPS"
-      ],
-      "score": 56
-    },
-    {
-      "id": "techcrunch-1950702585",
-      "title": "Elizabeth Holmes has a new legal team",
-      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Anthony Ha",
-      "category": "startups",
-      "publishedAt": "2026-12-27T20:46:37.000Z",
-      "tags": [
-        "STARTUPS"
-      ],
-      "score": 52
     },
     {
       "id": "devto-5386231",
@@ -1317,7 +1331,7 @@
         "networking",
         "writing"
       ],
-      "score": 81
+      "score": 84
     },
     {
       "id": "devto-5385349",
@@ -1335,7 +1349,7 @@
         "webdev",
         "node"
       ],
-      "score": 85
+      "score": 91
     },
     {
       "id": "devto-5384180",
@@ -1373,20 +1387,20 @@
       "score": 67
     },
     {
-      "id": "hn-51069475",
-      "title": "Lockfree Programming: A Mental Model",
-      "summary": "Trending on Hacker News (172 points, 47 comments).",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "id": "hn-51063549",
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "summary": "Trending on Hacker News (153 points, 22 comments).",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
-      "author": "@ibobev",
+      "author": "@tosh",
       "category": "software",
-      "publishedAt": "2026-12-27T02:22:32Z",
+      "publishedAt": "2026-12-26T17:03:18Z",
       "tags": [
         "SOFTWARE",
-        "172 pts"
+        "153 pts"
       ],
-      "score": 74
+      "score": 71
     },
     {
       "id": "bbc-1235144447",
@@ -1431,7 +1445,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 60
+      "score": 52
     },
     {
       "id": "mittr-806278796",
@@ -1449,21 +1463,6 @@
       "score": 80
     },
     {
-      "id": "arstechnica-752604555",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
-      "source": "Ars Technica",
-      "author": "Jennifer Ouellette",
-      "category": "software",
-      "publishedAt": "2026-12-24T18:44:38.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 56
-    },
-    {
       "id": "bbc-2014539840",
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
@@ -1477,21 +1476,6 @@
         "SECURITY"
       ],
       "score": 76
-    },
-    {
-      "id": "arstechnica-1587011965",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
-      "source": "Ars Technica",
-      "author": "Jacek Krywko",
-      "category": "software",
-      "publishedAt": "2026-12-24T15:00:23.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 52
     },
     {
       "id": "bbc-946671089",
@@ -1567,6 +1551,21 @@
         "AI"
       ],
       "score": 64
+    },
+    {
+      "id": "mittr-373407325",
+      "title": "The Download: Science&#8217;s existential AI crisis and the right to know",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging…",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
+      "source": "MIT Tech Review",
+      "author": "Thomas Macaulay",
+      "category": "ai",
+      "publishedAt": "2026-12-23T13:10:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 60
     }
   ]
 }
