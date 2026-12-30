@@ -1,8 +1,454 @@
 {
-  "generatedAt": "2026-12-30T10:18:53.062Z",
+  "generatedAt": "2026-12-30T18:16:57.153Z",
   "source": "github-actions-auto-collector",
   "count": 100,
   "articles": [
+    {
+      "id": "bbc-1621885105",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+      "source": "BBC Tech",
+      "author": "",
+      "category": "gadgets",
+      "publishedAt": "2026-12-30T18:02:06.000Z",
+      "tags": [
+        "GADGETS"
+      ],
+      "score": 96
+    },
+    {
+      "id": "devto-5406508",
+      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+      "summary": "After more than a year of development, changelog-bot v1.0.0 is finally here!!! 🚀 ...",
+      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd26d17is4xtxta6d6erw.gif",
+      "source": "DEV Community",
+      "author": "nyaomaru",
+      "category": "software",
+      "publishedAt": "2026-12-30T17:22:49Z",
+      "tags": [
+        "opensource",
+        "githubactions",
+        "cli",
+        "ai"
+      ],
+      "score": 58
+    },
+    {
+      "id": "techcrunch-1013436062",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Zack Whittaker",
+      "category": "security",
+      "publishedAt": "2026-12-30T17:05:00.000Z",
+      "tags": [
+        "SECURITY"
+      ],
+      "score": 96
+    },
+    {
+      "id": "hn-51120999",
+      "title": "Ladybird is now available for Windows",
+      "summary": "Trending on Hacker News (335 points, 130 comments).",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@frabjoused",
+      "category": "software",
+      "publishedAt": "2026-12-30T16:50:14Z",
+      "tags": [
+        "SOFTWARE",
+        "335 pts"
+      ],
+      "score": 100
+    },
+    {
+      "id": "techcrunch-317121989",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Tim De Chant",
+      "category": "startups",
+      "publishedAt": "2026-12-30T16:45:00.000Z",
+      "tags": [
+        "STARTUPS"
+      ],
+      "score": 92
+    },
+    {
+      "id": "hn-51120884",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "Trending on Hacker News (173 points, 23 comments).",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@jonathanhuang",
+      "category": "software",
+      "publishedAt": "2026-12-30T16:38:29Z",
+      "tags": [
+        "SOFTWARE",
+        "173 pts"
+      ],
+      "score": 74
+    },
+    {
+      "id": "snapi-41628",
+      "title": "Snowy Chicago",
+      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (righ…",
+      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
+      "source": "NASA",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-30T16:33:12Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 90
+    },
+    {
+      "id": "techcrunch-1981947251",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Aisha Malik",
+      "category": "startups",
+      "publishedAt": "2026-12-30T15:43:18.000Z",
+      "tags": [
+        "STARTUPS"
+      ],
+      "score": 88
+    },
+    {
+      "id": "bbc-1985829827",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "source": "BBC Tech",
+      "author": "",
+      "category": "ai",
+      "publishedAt": "2026-12-30T15:32:19.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 92
+    },
+    {
+      "id": "techcrunch-1981956599",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Amanda Silberling",
+      "category": "ai",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 84
+    },
+    {
+      "id": "theverge-1031799854",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on…",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Emma Roth",
+      "category": "gadgets",
+      "publishedAt": "2026-12-30T15:23:46.000Z",
+      "tags": [
+        "GADGETS"
+      ],
+      "score": 96
+    },
+    {
+      "id": "techcrunch-1621134884",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Julie Bort",
+      "category": "startups",
+      "publishedAt": "2026-12-30T15:00:00.000Z",
+      "tags": [
+        "STARTUPS"
+      ],
+      "score": 80
+    },
+    {
+      "id": "theverge-923770395",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is worki…",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Jess Weatherbed",
+      "category": "ai",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 92
+    },
+    {
+      "id": "hn-51119124",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "summary": "Trending on Hacker News (271 points, 154 comments).",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@cainxinth",
+      "category": "software",
+      "publishedAt": "2026-12-30T14:15:09Z",
+      "tags": [
+        "SOFTWARE",
+        "271 pts"
+      ],
+      "score": 90
+    },
+    {
+      "id": "devto-5405722",
+      "title": "A Rust GPU Driver Against NVIDIA's Own: Gemma 4 on an RTX 3050, Side by Side",
+      "summary": "nvdriver, a clean-room Rust kernel driver, served Gemma 4 E2B at the same speed as NVIDIA's own driver on an RTX 3050, with identical answers. One llama.cpp flag added 12% on both. A memory clock offset added 3%.",
+      "url": "https://dev.to/gde/a-rust-gpu-driver-against-nvidias-own-gemma-4-on-an-rtx-3050-side-by-side-57lj",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fnvdriver-rtx3050-gemma4%2Fmain%2Fdevto-cover.0ced49be.jpg",
+      "source": "DEV Community",
+      "author": "xbill",
+      "category": "gadgets",
+      "publishedAt": "2026-12-30T14:03:27Z",
+      "tags": [
+        "gemma",
+        "nvidia",
+        "rust",
+        "llamacpp"
+      ],
+      "score": 53
+    },
+    {
+      "id": "theverge-1606149413",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'…",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Sheena Vasani",
+      "category": "ai",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 88
+    },
+    {
+      "id": "arstechnica-1109444683",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+      "source": "Ars Technica",
+      "author": "Scharon Harding",
+      "category": "software",
+      "publishedAt": "2026-12-30T13:00:27.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 96
+    },
+    {
+      "id": "theverge-1797386370",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has investe…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Elizabeth Lopatto",
+      "category": "ai",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 84
+    },
+    {
+      "id": "arstechnica-2133987325",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
+      "source": "Ars Technica",
+      "author": "Jon Brodkin",
+      "category": "software",
+      "publishedAt": "2026-12-30T12:00:04.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 92
+    },
+    {
+      "id": "theverge-227061130",
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersec…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Hayden Field",
+      "category": "ai",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 80
+    },
+    {
+      "id": "wired-892676542",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
+      "source": "Wired",
+      "author": "Molly Higgins",
+      "category": "ai",
+      "publishedAt": "2026-12-30T11:30:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 96
+    },
+    {
+      "id": "wired-373547072",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "image": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
+      "source": "Wired",
+      "author": "Nathaniel Janowitz",
+      "category": "ai",
+      "publishedAt": "2026-12-30T11:30:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 92
+    },
+    {
+      "id": "theverge-1441517008",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from…",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "The Verge",
+      "author": "Jess Weatherbed",
+      "category": "ai",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 76
+    },
+    {
+      "id": "wired-665588146",
+      "title": "Focal Diva Mezza Utopia Review: A Class of One",
+      "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+      "url": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+      "image": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
+      "source": "Wired",
+      "author": "John Brandon",
+      "category": "ai",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 88
+    },
+    {
+      "id": "wired-1337119931",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
+      "source": "Wired",
+      "author": "Matt Burgess",
+      "category": "ai",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 84
+    },
+    {
+      "id": "wired-1776782163",
+      "title": "The Year That MAHA Crashed and Burned",
+      "summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
+      "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
+      "image": "https://media.wired.com/photos/6b230a3adfcc50ef15f76867/master/pass/MAHA%20final.jpg",
+      "source": "Wired",
+      "author": "Miles Klee",
+      "category": "ai",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 80
+    },
+    {
+      "id": "bbc-409058724",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "source": "BBC Tech",
+      "author": "",
+      "category": "ai",
+      "publishedAt": "2026-12-30T10:47:35.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 88
+    },
+    {
+      "id": "hn-51117176",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "summary": "Trending on Hacker News (294 points, 181 comments).",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@hubraumhugo",
+      "category": "security",
+      "publishedAt": "2026-12-30T10:37:45Z",
+      "tags": [
+        "SECURITY",
+        "294 pts"
+      ],
+      "score": 94
+    },
+    {
+      "id": "wired-27379794",
+      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+      "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+      "image": "https://media.wired.com/photos/6b287b75b22e55a831784fe0/master/pass/3.jpg",
+      "source": "Wired",
+      "author": "Justin Pot",
+      "category": "ai",
+      "publishedAt": "2026-12-30T10:30:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 76
+    },
     {
       "id": "wired-1245672671",
       "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
@@ -16,7 +462,68 @@
       "tags": [
         "SPACE"
       ],
+      "score": 72
+    },
+    {
+      "id": "mittr-600658145",
+      "title": "Job titles of the future: Neural implant trainer",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had imp…",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "MIT Tech Review",
+      "author": "Christina Szalinski",
+      "category": "ai",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
       "score": 96
+    },
+    {
+      "id": "mittr-15071006",
+      "title": "Here are the climate highs and lows of 2026",
+      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. B…",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "MIT Tech Review",
+      "author": "Casey Crownhart, James Temple",
+      "category": "ai",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 92
+    },
+    {
+      "id": "mittr-682989320",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executiv…",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Mat-Honan-1.png",
+      "source": "MIT Tech Review",
+      "author": "MIT Technology Review",
+      "category": "ai",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 88
+    },
+    {
+      "id": "hn-51115843",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "summary": "Trending on Hacker News (175 points, 57 comments).",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@matt_d",
+      "category": "software",
+      "publishedAt": "2026-12-30T07:55:12Z",
+      "tags": [
+        "SOFTWARE",
+        "175 pts"
+      ],
+      "score": 74
     },
     {
       "id": "snapi-41627",
@@ -32,7 +539,23 @@
         "Space",
         "Science"
       ],
-      "score": 90
+      "score": 87
+    },
+    {
+      "id": "hn-51115249",
+      "title": "Beating Neural Nets with Code",
+      "summary": "Trending on Hacker News (262 points, 85 comments).",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@piyh",
+      "category": "ai",
+      "publishedAt": "2026-12-30T06:35:19Z",
+      "tags": [
+        "AI",
+        "262 pts"
+      ],
+      "score": 89
     },
     {
       "id": "devto-5411077",
@@ -50,7 +573,7 @@
         "showdev",
         "programming"
       ],
-      "score": 70
+      "score": 75
     },
     {
       "id": "snapi-41626",
@@ -66,7 +589,7 @@
         "Space",
         "Science"
       ],
-      "score": 87
+      "score": 84
     },
     {
       "id": "snapi-41625",
@@ -82,12 +605,12 @@
         "Space",
         "Science"
       ],
-      "score": 84
+      "score": 81
     },
     {
       "id": "hn-51114459",
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "summary": "Trending on Hacker News (493 points, 209 comments).",
+      "summary": "Trending on Hacker News (1204 points, 519 comments).",
       "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -96,24 +619,9 @@
       "publishedAt": "2026-12-30T04:39:27Z",
       "tags": [
         "AI",
-        "493 pts"
+        "1204 pts"
       ],
       "score": 100
-    },
-    {
-      "id": "bbc-409058724",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-      "source": "BBC Tech",
-      "author": "",
-      "category": "ai",
-      "publishedAt": "2026-12-30T03:43:45.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 96
     },
     {
       "id": "techcrunch-322872459",
@@ -128,12 +636,12 @@
       "tags": [
         "AI"
       ],
-      "score": 96
+      "score": 76
     },
     {
       "id": "hn-51111927",
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "summary": "Trending on Hacker News (276 points, 24 comments).",
+      "summary": "Trending on Hacker News (363 points, 32 comments).",
       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -142,9 +650,9 @@
       "publishedAt": "2026-12-29T23:33:38Z",
       "tags": [
         "SOFTWARE",
-        "276 pts"
+        "363 pts"
       ],
-      "score": 91
+      "score": 100
     },
     {
       "id": "theverge-808342482",
@@ -159,7 +667,7 @@
       "tags": [
         "SECURITY"
       ],
-      "score": 96
+      "score": 72
     },
     {
       "id": "techcrunch-571417562",
@@ -174,7 +682,7 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 72
     },
     {
       "id": "snapi-41624",
@@ -190,7 +698,7 @@
         "Space",
         "Science"
       ],
-      "score": 81
+      "score": 78
     },
     {
       "id": "theverge-1333444429",
@@ -205,7 +713,7 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 68
     },
     {
       "id": "snapi-41623",
@@ -221,23 +729,7 @@
         "Space",
         "Science"
       ],
-      "score": 78
-    },
-    {
-      "id": "hn-51110905",
-      "title": "Why is everyone making the same game?",
-      "summary": "Trending on Hacker News (575 points, 388 comments).",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@chungusman",
-      "category": "software",
-      "publishedAt": "2026-12-29T22:09:08Z",
-      "tags": [
-        "SOFTWARE",
-        "575 pts"
-      ],
-      "score": 100
+      "score": 75
     },
     {
       "id": "snapi-41622",
@@ -253,7 +745,7 @@
         "Space",
         "Science"
       ],
-      "score": 75
+      "score": 72
     },
     {
       "id": "snapi-41621",
@@ -269,7 +761,7 @@
         "Space",
         "Science"
       ],
-      "score": 72
+      "score": 69
     },
     {
       "id": "snapi-41620",
@@ -285,7 +777,7 @@
         "Space",
         "Science"
       ],
-      "score": 69
+      "score": 66
     },
     {
       "id": "arstechnica-404261090",
@@ -300,23 +792,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 96
-    },
-    {
-      "id": "hn-51109304",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "summary": "Trending on Hacker News (248 points, 39 comments).",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@agusnicco",
-      "category": "software",
-      "publishedAt": "2026-12-29T20:17:47Z",
-      "tags": [
-        "SOFTWARE",
-        "248 pts"
-      ],
-      "score": 86
+      "score": 88
     },
     {
       "id": "techcrunch-1769314373",
@@ -331,12 +807,12 @@
       "tags": [
         "AI"
       ],
-      "score": 88
+      "score": 68
     },
     {
       "id": "hn-51109070",
       "title": "A 26-year-old glibc bug that gives you root without a password",
-      "summary": "Trending on Hacker News (1136 points, 477 comments).",
+      "summary": "Trending on Hacker News (1350 points, 596 comments).",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -345,7 +821,7 @@
       "publishedAt": "2026-12-29T20:01:30Z",
       "tags": [
         "SOFTWARE",
-        "1136 pts"
+        "1350 pts"
       ],
       "score": 100
     },
@@ -362,23 +838,25 @@
       "tags": [
         "SPACE"
       ],
-      "score": 84
+      "score": 64
     },
     {
-      "id": "hn-51108394",
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "summary": "Trending on Hacker News (222 points, 116 comments).",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@layer8",
-      "category": "security",
-      "publishedAt": "2026-12-29T19:14:09Z",
+      "id": "devto-5407718",
+      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+      "summary": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
+      "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fruuvre067mlvg25cpxwy.png",
+      "source": "DEV Community",
+      "author": "Nnamdi Felix Ibe",
+      "category": "ai",
+      "publishedAt": "2026-12-29T18:33:13Z",
       "tags": [
-        "SECURITY",
-        "222 pts"
+        "discuss",
+        "ai",
+        "devops",
+        "productivity"
       ],
-      "score": 82
+      "score": 63
     },
     {
       "id": "devto-5223230",
@@ -396,7 +874,7 @@
         "devops",
         "discuss"
       ],
-      "score": 56
+      "score": 59
     },
     {
       "id": "snapi-41619",
@@ -412,7 +890,7 @@
         "Space",
         "Science"
       ],
-      "score": 66
+      "score": 63
     },
     {
       "id": "arstechnica-42496111",
@@ -427,44 +905,12 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 92
-    },
-    {
-      "id": "snapi-41618",
-      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
-      "summary": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
-      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261106-F9-File-Feature-Image.jpg",
-      "source": "Spaceflight Now",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-29T17:56:06Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 63
-    },
-    {
-      "id": "hn-51106581",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "summary": "Trending on Hacker News (311 points, 45 comments).",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@giuliomagnifico",
-      "category": "software",
-      "publishedAt": "2026-12-29T17:06:32Z",
-      "tags": [
-        "SOFTWARE",
-        "311 pts"
-      ],
-      "score": 97
+      "score": 84
     },
     {
       "id": "hn-51106419",
       "title": "Europe's Electricity, Live",
-      "summary": "Trending on Hacker News (734 points, 325 comments).",
+      "summary": "Trending on Hacker News (862 points, 398 comments).",
       "url": "https://380kv.eu/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -473,25 +919,9 @@
       "publishedAt": "2026-12-29T16:56:17Z",
       "tags": [
         "SOFTWARE",
-        "734 pts"
+        "862 pts"
       ],
       "score": 100
-    },
-    {
-      "id": "hn-51106023",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "summary": "Trending on Hacker News (272 points, 33 comments).",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@freelaptops",
-      "category": "software",
-      "publishedAt": "2026-12-29T16:30:26Z",
-      "tags": [
-        "SOFTWARE",
-        "272 pts"
-      ],
-      "score": 90
     },
     {
       "id": "theverge-217438447",
@@ -506,7 +936,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 88
+      "score": 64
     },
     {
       "id": "techcrunch-996666809",
@@ -521,7 +951,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 80
+      "score": 60
     },
     {
       "id": "techcrunch-220716154",
@@ -536,7 +966,7 @@
       "tags": [
         "AI"
       ],
-      "score": 76
+      "score": 56
     },
     {
       "id": "theverge-868501526",
@@ -551,7 +981,7 @@
       "tags": [
         "SPACE"
       ],
-      "score": 84
+      "score": 60
     },
     {
       "id": "techcrunch-177436160",
@@ -566,85 +996,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 72
-    },
-    {
-      "id": "hn-51105330",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "Trending on Hacker News (531 points, 135 comments).",
-      "url": "https://github.com/simeronAI/marlin",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@CostasSarantino",
-      "category": "software",
-      "publishedAt": "2026-12-29T15:45:09Z",
-      "tags": [
-        "SOFTWARE",
-        "531 pts"
-      ],
-      "score": 100
-    },
-    {
-      "id": "techcrunch-946012241",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Rebecca Bellan",
-      "category": "ai",
-      "publishedAt": "2026-12-29T15:45:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 68
-    },
-    {
-      "id": "hn-51105149",
-      "title": "The next wave of software innovation will come from removing layers",
-      "summary": "Trending on Hacker News (281 points, 158 comments).",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@theanonymousone",
-      "category": "software",
-      "publishedAt": "2026-12-29T15:33:56Z",
-      "tags": [
-        "SOFTWARE",
-        "281 pts"
-      ],
-      "score": 92
-    },
-    {
-      "id": "techcrunch-771979918",
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them sp…",
-      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Julie Bort",
-      "category": "startups",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "tags": [
-        "STARTUPS"
-      ],
-      "score": 64
-    },
-    {
-      "id": "hn-51104011",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "summary": "Trending on Hacker News (1668 points, 845 comments).",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@acossta",
-      "category": "software",
-      "publishedAt": "2026-12-29T14:16:35Z",
-      "tags": [
-        "SOFTWARE",
-        "1668 pts"
-      ],
-      "score": 100
+      "score": 52
     },
     {
       "id": "devto-5405716",
@@ -662,52 +1014,7 @@
         "rust",
         "llamacpp"
       ],
-      "score": 54
-    },
-    {
-      "id": "theverge-42949756",
-      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't…",
-      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Brad Bourque",
-      "category": "gadgets",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "tags": [
-        "GADGETS"
-      ],
-      "score": 80
-    },
-    {
-      "id": "theverge-578738052",
-      "title": "A new app tries to redefine your relationship with phone calls",
-      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time f…",
-      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Allison Johnson",
-      "category": "startups",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "tags": [
-        "STARTUPS"
-      ],
-      "score": 76
-    },
-    {
-      "id": "theverge-1900383951",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStatio…",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Jess Weatherbed",
-      "category": "ai",
-      "publishedAt": "2026-12-29T13:57:14.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 72
+      "score": 55
     },
     {
       "id": "arstechnica-95086471",
@@ -722,37 +1029,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 88
-    },
-    {
-      "id": "theverge-1650176167",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Allison Johnson",
-      "category": "ai",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 68
-    },
-    {
-      "id": "theverge-762588138",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordabili…",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Lauren Feiner",
-      "category": "ai",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 64
+      "score": 80
     },
     {
       "id": "devto-5404602",
@@ -770,7 +1047,7 @@
         "cicd",
         "productivity"
       ],
-      "score": 58
+      "score": 60
     },
     {
       "id": "arstechnica-296600377",
@@ -785,22 +1062,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 84
-    },
-    {
-      "id": "theverge-1020417024",
-      "title": "The movies we couldn’t stop talking about in 2026",
-      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, mo…",
-      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Meredith Haggerty",
-      "category": "gadgets",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "tags": [
-        "GADGETS"
-      ],
-      "score": 60
+      "score": 76
     },
     {
       "id": "wired-1664659185",
@@ -815,7 +1077,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 92
+      "score": 68
     },
     {
       "id": "wired-2004794068",
@@ -830,7 +1092,7 @@
       "tags": [
         "AI"
       ],
-      "score": 88
+      "score": 64
     },
     {
       "id": "wired-797393322",
@@ -845,7 +1107,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 84
+      "score": 60
     },
     {
       "id": "wired-909584855",
@@ -860,22 +1122,7 @@
       "tags": [
         "AI"
       ],
-      "score": 80
-    },
-    {
-      "id": "wired-199545675",
-      "title": "Get Ready for AI in Your Brain",
-      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
-      "source": "Wired",
-      "author": "Emily Mullin",
-      "category": "ai",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 76
+      "score": 56
     },
     {
       "id": "wired-1430165274",
@@ -890,37 +1137,7 @@
       "tags": [
         "AI"
       ],
-      "score": 72
-    },
-    {
-      "id": "wired-1834723759",
-      "title": "AT&T Review: Reliable Service, No Frills",
-      "summary": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
-      "url": "https://www.wired.com/review/att-wireless/",
-      "image": "https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg",
-      "source": "Wired",
-      "author": "Les Shu",
-      "category": "ai",
-      "publishedAt": "2026-12-29T10:30:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 68
-    },
-    {
-      "id": "wired-1294469661",
-      "title": "The Worst Hacks of 2026",
-      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
-      "source": "Wired",
-      "author": "Lily Hay Newman, Matt Burgess",
-      "category": "ai",
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 64
+      "score": 52
     },
     {
       "id": "mittr-667353659",
@@ -935,7 +1152,7 @@
       "tags": [
         "AI"
       ],
-      "score": 96
+      "score": 84
     },
     {
       "id": "mittr-1132658335",
@@ -950,7 +1167,7 @@
       "tags": [
         "SECURITY"
       ],
-      "score": 92
+      "score": 80
     },
     {
       "id": "devto-5400892",
@@ -968,7 +1185,25 @@
         "discuss",
         "buildinpublic"
       ],
-      "score": 70
+      "score": 72
+    },
+    {
+      "id": "devto-5393345",
+      "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
+      "summary": "This is a sequel to Pip the Robot Who Forgot Everything, a storybook guide to agent memory. You can...",
+      "url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg4kwha9rg2onrmip2jf7.jpg",
+      "source": "DEV Community",
+      "author": "amananandrai",
+      "category": "ai",
+      "publishedAt": "2026-12-29T02:15:00Z",
+      "tags": [
+        "ai",
+        "agents",
+        "security",
+        "beginners"
+      ],
+      "score": 58
     },
     {
       "id": "devto-5400018",
@@ -986,7 +1221,7 @@
         "gemini",
         "tutorial"
       ],
-      "score": 57
+      "score": 58
     },
     {
       "id": "bbc-458086921",
@@ -1001,52 +1236,23 @@
       "tags": [
         "SPACE"
       ],
-      "score": 92
+      "score": 84
     },
     {
-      "id": "techcrunch-868780805",
-      "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Connie Loizos",
-      "category": "ai",
-      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "id": "hn-51094394",
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "summary": "Trending on Hacker News (320 points, 218 comments).",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@882542F3884314B",
+      "category": "software",
+      "publishedAt": "2026-12-28T21:12:02Z",
       "tags": [
-        "AI"
+        "SOFTWARE",
+        "320 pts"
       ],
-      "score": 60
-    },
-    {
-      "id": "techcrunch-1648880330",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Aditya Mehta",
-      "category": "ai",
-      "publishedAt": "2026-12-28T21:27:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 56
-    },
-    {
-      "id": "techcrunch-1082840641",
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company i…",
-      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Connie Loizos",
-      "category": "gadgets",
-      "publishedAt": "2026-12-28T21:24:37.000Z",
-      "tags": [
-        "GADGETS"
-      ],
-      "score": 52
+      "score": 98
     },
     {
       "id": "arstechnica-1013358278",
@@ -1061,22 +1267,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 80
-    },
-    {
-      "id": "wired-1491012503",
-      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
-      "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
-      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
-      "image": "https://media.wired.com/photos/6b32c1783b33d00580b9c08f/master/pass/AP26362618755223_sm.jpg",
-      "source": "Wired",
-      "author": "Brian Barrett",
-      "category": "ai",
-      "publishedAt": "2026-12-28T20:11:43.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 60
+      "score": 72
     },
     {
       "id": "arstechnica-312323386",
@@ -1091,7 +1282,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 76
+      "score": 68
     },
     {
       "id": "arstechnica-1916923700",
@@ -1106,22 +1297,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 72
-    },
-    {
-      "id": "wired-1021116610",
-      "title": "Everything We Know About the US Attack on Cuba",
-      "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
-      "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
-      "image": "https://media.wired.com/photos/6b328292e0fbc6f7a7cbe48a/master/pass/GettyImages-2310987012.jpg",
-      "source": "Wired",
-      "author": "Manuel de León",
-      "category": "ai",
-      "publishedAt": "2026-12-28T16:53:15.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 56
+      "score": 64
     },
     {
       "id": "arstechnica-1802363832",
@@ -1136,7 +1312,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 68
+      "score": 60
     },
     {
       "id": "arstechnica-937284479",
@@ -1151,7 +1327,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 64
+      "score": 56
     },
     {
       "id": "arstechnica-119086626",
@@ -1163,36 +1339,6 @@
       "author": "Dan Goodin",
       "category": "ai",
       "publishedAt": "2026-12-28T13:00:38.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 60
-    },
-    {
-      "id": "arstechnica-389345526",
-      "title": "TV Technica: Our picks for best 2026 shows",
-      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg",
-      "source": "Ars Technica",
-      "author": "Jennifer Ouellette",
-      "category": "software",
-      "publishedAt": "2026-12-28T12:00:05.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 56
-    },
-    {
-      "id": "wired-199398851",
-      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
-      "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
-      "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
-      "image": "https://media.wired.com/photos/6b28c7d55300d06120f020e8/master/pass/GettyImages-2275922068.jpg",
-      "source": "Wired",
-      "author": "Justin Pot",
-      "category": "ai",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
       "tags": [
         "AI"
       ],
@@ -1214,7 +1360,7 @@
         "ai",
         "beginners"
       ],
-      "score": 60
+      "score": 61
     },
     {
       "id": "mittr-1885617503",
@@ -1229,7 +1375,7 @@
       "tags": [
         "AI"
       ],
-      "score": 88
+      "score": 76
     },
     {
       "id": "mittr-1944203102",
@@ -1244,7 +1390,7 @@
       "tags": [
         "SPACE"
       ],
-      "score": 84
+      "score": 72
     },
     {
       "id": "devto-5392489",
@@ -1277,7 +1423,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 88
+      "score": 80
     },
     {
       "id": "devto-5315336",
@@ -1310,7 +1456,7 @@
       "tags": [
         "AI"
       ],
-      "score": 84
+      "score": 76
     },
     {
       "id": "devto-5388156",
@@ -1328,79 +1474,23 @@
         "security",
         "startup"
       ],
-      "score": 71
+      "score": 72
     },
     {
-      "id": "devto-5386231",
-      "title": "🐾 DEV Pet Corner #12: Show Us Your Pets!",
-      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
-      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7kr8g56205u9zn2pctwo.jpeg",
-      "source": "DEV Community",
-      "author": "Hemapriya Kanagala",
+      "id": "hn-51077779",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "summary": "Trending on Hacker News (123 points, 78 comments).",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@bookofjoe",
       "category": "software",
-      "publishedAt": "2026-12-27T16:10:19Z",
+      "publishedAt": "2026-12-27T20:21:44Z",
       "tags": [
-        "discuss",
-        "community",
-        "watercooler",
-        "pets"
+        "SOFTWARE",
+        "123 pts"
       ],
-      "score": 74
-    },
-    {
-      "id": "devto-5386198",
-      "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
-      "summary": "Yet, I am pretty sure DEV.to has far more bots (at least, you come across bots more often). I was...",
-      "url": "https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fedqsh5d1zemxph5yfb3r.jpg",
-      "source": "DEV Community",
-      "author": "EffessDev",
-      "category": "ai",
-      "publishedAt": "2026-12-27T16:05:00Z",
-      "tags": [
-        "discuss",
-        "career",
-        "networking",
-        "writing"
-      ],
-      "score": 87
-    },
-    {
-      "id": "devto-5385349",
-      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-      "summary": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
-      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F46bj3ijtm9bsy1cnoq8g.png",
-      "source": "DEV Community",
-      "author": "Sylwia Laskowska",
-      "category": "software",
-      "publishedAt": "2026-12-27T14:09:43Z",
-      "tags": [
-        "javascript",
-        "typescript",
-        "webdev",
-        "node"
-      ],
-      "score": 95
-    },
-    {
-      "id": "devto-5384180",
-      "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
-      "summary": "🗓️ Week of 21 to 27 December 2026 · Edition №3 · The holiday table Hey friend, you made it. Take the...",
-      "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu0peaob1oexe9d16lkkk.png",
-      "source": "DEV Community",
-      "author": "Hanzla Baig",
-      "category": "startups",
-      "publishedAt": "2026-12-27T11:18:27Z",
-      "tags": [
-        "community",
-        "startup",
-        "discuss",
-        "webdev"
-      ],
-      "score": 70
+      "score": 66
     },
     {
       "id": "bbc-1235144447",
@@ -1415,7 +1505,7 @@
       "tags": [
         "AI"
       ],
-      "score": 80
+      "score": 72
     },
     {
       "id": "bbc-1940693968",
@@ -1430,22 +1520,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 76
-    },
-    {
-      "id": "arstechnica-1165416930",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "summary": "This holiday season, give the gift of repairability.",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
-      "source": "Ars Technica",
-      "author": "Aakash Gautam, The Converstation",
-      "category": "software",
-      "publishedAt": "2026-12-25T11:00:28.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 52
+      "score": 68
     },
     {
       "id": "mittr-806278796",
@@ -1460,7 +1535,7 @@
       "tags": [
         "AI"
       ],
-      "score": 80
+      "score": 68
     },
     {
       "id": "bbc-2014539840",
@@ -1475,7 +1550,7 @@
       "tags": [
         "SECURITY"
       ],
-      "score": 72
+      "score": 64
     },
     {
       "id": "bbc-946671089",
@@ -1489,81 +1564,6 @@
       "publishedAt": "2026-12-24T12:52:12.000Z",
       "tags": [
         "SPACE"
-      ],
-      "score": 68
-    },
-    {
-      "id": "mittr-423780900",
-      "title": "AI is giving people an extreme case of future shock",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away…",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-      "source": "MIT Tech Review",
-      "author": "Lee Vinsel",
-      "category": "ai",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 76
-    },
-    {
-      "id": "mittr-1823147034",
-      "title": "The problem with crop-based jet fuel",
-      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like…",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "MIT Tech Review",
-      "author": "Casey Crownhart",
-      "category": "ai",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 72
-    },
-    {
-      "id": "mittr-1168102095",
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for oth…",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "MIT Tech Review",
-      "author": "James O'Donnell",
-      "category": "ai",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 68
-    },
-    {
-      "id": "mittr-306753938",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the U…",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-      "source": "MIT Tech Review",
-      "author": "Lillian Perlmutter, James O'Donnell",
-      "category": "ai",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 64
-    },
-    {
-      "id": "mittr-373407325",
-      "title": "The Download: Science&#8217;s existential AI crisis and the right to know",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging…",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
-      "source": "MIT Tech Review",
-      "author": "Thomas Macaulay",
-      "category": "ai",
-      "publishedAt": "2026-12-23T13:10:00.000Z",
-      "tags": [
-        "AI"
       ],
       "score": 60
     }
