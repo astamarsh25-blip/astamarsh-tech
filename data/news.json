@@ -1,8 +1,118 @@
 {
-  "generatedAt": "2026-12-31T00:20:15.537Z",
+  "generatedAt": "2026-12-31T07:41:40.169Z",
   "source": "github-actions-auto-collector",
   "count": 100,
   "articles": [
+    {
+      "id": "bbc-977082806",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "source": "BBC Tech",
+      "author": "",
+      "category": "security",
+      "publishedAt": "2026-12-31T07:20:23.000Z",
+      "tags": [
+        "SECURITY"
+      ],
+      "score": 96
+    },
+    {
+      "id": "snapi-41634",
+      "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+      "summary": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant reduction in available SpaceX rideshare slots. In a 28 December Czech-languag…",
+      "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Czech-Satellite-Turns-to-Vega-C-After-Planned-Falcon-9-Flight-Falls-Through.webp",
+      "source": "European Spaceflight",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-31T06:00:24Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 90
+    },
+    {
+      "id": "snapi-41632",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinat…",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg",
+      "source": "NASA",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-31T05:05:00Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 87
+    },
+    {
+      "id": "snapi-41633",
+      "title": "Counting Down to 2027: One",
+      "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg",
+      "source": "NASA",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-31T05:00:00Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 84
+    },
+    {
+      "id": "hn-51128612",
+      "title": "Request Your Claude Data",
+      "summary": "Trending on Hacker News (239 points, 34 comments).",
+      "url": "https://declauding.org/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@leventhorizon",
+      "category": "ai",
+      "publishedAt": "2026-12-31T04:22:03Z",
+      "tags": [
+        "AI",
+        "239 pts"
+      ],
+      "score": 85
+    },
+    {
+      "id": "bbc-744052271",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "source": "BBC Tech",
+      "author": "",
+      "category": "security",
+      "publishedAt": "2026-12-31T01:52:39.000Z",
+      "tags": [
+        "SECURITY"
+      ],
+      "score": 92
+    },
+    {
+      "id": "hn-51127182",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary": "Trending on Hacker News (458 points, 114 comments).",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@devy",
+      "category": "ai",
+      "publishedAt": "2026-12-31T01:14:32Z",
+      "tags": [
+        "AI",
+        "458 pts"
+      ],
+      "score": 100
+    },
     {
       "id": "theverge-1615177316",
       "title": "The EPA won’t pull the plug on its online archive just yet",
@@ -20,8 +130,8 @@
     },
     {
       "id": "hn-51125724",
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "summary": "Trending on Hacker News (176 points, 52 comments).",
+      "title": "Cryptographic Algorithm Transitions",
+      "summary": "Trending on Hacker News (520 points, 329 comments).",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -30,14 +140,14 @@
       "publishedAt": "2026-12-30T22:47:32Z",
       "tags": [
         "SOFTWARE",
-        "176 pts"
+        "520 pts"
       ],
-      "score": 74
+      "score": 100
     },
     {
       "id": "hn-51125217",
       "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "summary": "Trending on Hacker News (119 points, 38 comments).",
+      "summary": "Trending on Hacker News (200 points, 70 comments).",
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -46,9 +156,9 @@
       "publishedAt": "2026-12-30T22:10:02Z",
       "tags": [
         "SOFTWARE",
-        "119 pts"
+        "200 pts"
       ],
-      "score": 65
+      "score": 78
     },
     {
       "id": "arstechnica-285045493",
@@ -79,7 +189,7 @@
         "Space",
         "Science"
       ],
-      "score": 90
+      "score": 81
     },
     {
       "id": "arstechnica-713629321",
@@ -98,8 +208,8 @@
     },
     {
       "id": "hn-51123718",
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "summary": "Trending on Hacker News (279 points, 108 comments).",
+      "title": "RSS is the modern web at a more sensible pace",
+      "summary": "Trending on Hacker News (388 points, 151 comments).",
       "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -108,9 +218,27 @@
       "publishedAt": "2026-12-30T20:12:23Z",
       "tags": [
         "SOFTWARE",
-        "279 pts"
+        "388 pts"
       ],
-      "score": 92
+      "score": 100
+    },
+    {
+      "id": "devto-5169133",
+      "title": "Embracing the Delulu in 2027",
+      "summary": "\"Jen, are you out of your mind??\" Most of the time, the answer to that is \"yes, yes I am.\" In this,...",
+      "url": "https://dev.to/heraistudio/embracing-the-delulu-in-2027-n7h",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdd41jvowwtp4odlb4cn1.jpg",
+      "source": "DEV Community",
+      "author": "Jen Looper",
+      "category": "software",
+      "publishedAt": "2026-12-30T19:34:45Z",
+      "tags": [
+        "career",
+        "motivation",
+        "newyearchallenge",
+        "devchallenge"
+      ],
+      "score": 52
     },
     {
       "id": "snapi-41630",
@@ -126,7 +254,7 @@
         "Space",
         "Science"
       ],
-      "score": 87
+      "score": 78
     },
     {
       "id": "snapi-41629",
@@ -142,7 +270,7 @@
         "Space",
         "Science"
       ],
-      "score": 84
+      "score": 75
     },
     {
       "id": "techcrunch-1694342822",
@@ -175,22 +303,6 @@
       "score": 92
     },
     {
-      "id": "hn-51121955",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "Trending on Hacker News (424 points, 359 comments).",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@mraniki",
-      "category": "ai",
-      "publishedAt": "2026-12-30T18:09:34Z",
-      "tags": [
-        "AI",
-        "424 pts"
-      ],
-      "score": 100
-    },
-    {
       "id": "bbc-1621885105",
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
@@ -203,7 +315,23 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 96
+      "score": 88
+    },
+    {
+      "id": "hn-51121758",
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "summary": "Trending on Hacker News (322 points, 267 comments).",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@duhast",
+      "category": "software",
+      "publishedAt": "2026-12-30T17:52:33Z",
+      "tags": [
+        "SOFTWARE",
+        "322 pts"
+      ],
+      "score": 99
     },
     {
       "id": "devto-5406508",
@@ -221,12 +349,12 @@
         "cli",
         "ai"
       ],
-      "score": 66
+      "score": 73
     },
     {
       "id": "hn-51121362",
       "title": "Down the USB-C rabbit hole",
-      "summary": "Trending on Hacker News (286 points, 172 comments).",
+      "summary": "Trending on Hacker News (398 points, 236 comments).",
       "url": "https://chuck.is/usb-c/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -235,9 +363,9 @@
       "publishedAt": "2026-12-30T17:21:28Z",
       "tags": [
         "SOFTWARE",
-        "286 pts"
+        "398 pts"
       ],
-      "score": 93
+      "score": 100
     },
     {
       "id": "techcrunch-1013436062",
@@ -257,7 +385,7 @@
     {
       "id": "hn-51120999",
       "title": "Ladybird is now available for Windows",
-      "summary": "Trending on Hacker News (857 points, 435 comments).",
+      "summary": "Trending on Hacker News (1084 points, 496 comments).",
       "url": "https://ladybird.org/posts/windows-alpha/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -266,7 +394,7 @@
       "publishedAt": "2026-12-30T16:50:14Z",
       "tags": [
         "SOFTWARE",
-        "857 pts"
+        "1084 pts"
       ],
       "score": 100
     },
@@ -286,9 +414,25 @@
       "score": 88
     },
     {
+      "id": "hn-51120890",
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "summary": "Trending on Hacker News (337 points, 167 comments).",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@Tomte",
+      "category": "software",
+      "publishedAt": "2026-12-30T16:38:42Z",
+      "tags": [
+        "SOFTWARE",
+        "337 pts"
+      ],
+      "score": 100
+    },
+    {
       "id": "hn-51120884",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "Trending on Hacker News (666 points, 141 comments).",
+      "summary": "Trending on Hacker News (947 points, 199 comments).",
       "url": "https://www.jonathanlhuang.com/llms/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -297,14 +441,14 @@
       "publishedAt": "2026-12-30T16:38:29Z",
       "tags": [
         "SOFTWARE",
-        "666 pts"
+        "947 pts"
       ],
       "score": 100
     },
     {
       "id": "hn-51120843",
       "title": "Shrooms.md – recreational drugs for your agent",
-      "summary": "Trending on Hacker News (364 points, 118 comments).",
+      "summary": "Trending on Hacker News (515 points, 155 comments).",
       "url": "https://github.com/xraymemory/shrooms.md",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -313,7 +457,7 @@
       "publishedAt": "2026-12-30T16:34:35Z",
       "tags": [
         "SOFTWARE",
-        "364 pts"
+        "515 pts"
       ],
       "score": 100
     },
@@ -331,7 +475,7 @@
         "Space",
         "Science"
       ],
-      "score": 81
+      "score": 72
     },
     {
       "id": "techcrunch-1981947251",
@@ -361,7 +505,7 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 84
     },
     {
       "id": "techcrunch-1981956599",
@@ -407,22 +551,6 @@
         "STARTUPS"
       ],
       "score": 76
-    },
-    {
-      "id": "hn-51119282",
-      "title": "Debunking the cats vs. snakes response time myth",
-      "summary": "Trending on Hacker News (105 points, 76 comments).",
-      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@pombo",
-      "category": "software",
-      "publishedAt": "2026-12-30T14:28:52Z",
-      "tags": [
-        "SOFTWARE",
-        "105 pts"
-      ],
-      "score": 63
     },
     {
       "id": "theverge-923770395",
@@ -471,22 +599,6 @@
         "AI"
       ],
       "score": 80
-    },
-    {
-      "id": "hn-51118740",
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "summary": "Trending on Hacker News (171 points, 50 comments).",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@ryan-c",
-      "category": "software",
-      "publishedAt": "2026-12-30T13:37:33Z",
-      "tags": [
-        "SOFTWARE",
-        "171 pts"
-      ],
-      "score": 74
     },
     {
       "id": "arstechnica-1109444683",
@@ -594,13 +706,13 @@
       "score": 68
     },
     {
-      "id": "wired-665588146",
-      "title": "Focal Diva Mezza Utopia Review: A Class of One",
-      "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
-      "url": "https://www.wired.com/review/focal-diva-mezza-utopia/",
-      "image": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
+      "id": "wired-1337119931",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
       "source": "Wired",
-      "author": "John Brandon",
+      "author": "Matt Burgess",
       "category": "ai",
       "publishedAt": "2026-12-30T11:00:00.000Z",
       "tags": [
@@ -609,13 +721,13 @@
       "score": 88
     },
     {
-      "id": "wired-1337119931",
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
+      "id": "wired-665588146",
+      "title": "Focal Diva Mezza Utopia Review: A Class of One",
+      "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+      "url": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+      "image": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
       "source": "Wired",
-      "author": "Matt Burgess",
+      "author": "John Brandon",
       "category": "ai",
       "publishedAt": "2026-12-30T11:00:00.000Z",
       "tags": [
@@ -651,23 +763,7 @@
       "tags": [
         "AI"
       ],
-      "score": 88
-    },
-    {
-      "id": "hn-51117176",
-      "title": "A list of websites that are closed for the holidays",
-      "summary": "Trending on Hacker News (366 points, 216 comments).",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@hubraumhugo",
-      "category": "software",
-      "publishedAt": "2026-12-30T10:37:45Z",
-      "tags": [
-        "SOFTWARE",
-        "366 pts"
-      ],
-      "score": 100
+      "score": 80
     },
     {
       "id": "wired-27379794",
@@ -745,22 +841,6 @@
       "score": 88
     },
     {
-      "id": "hn-51115743",
-      "title": "Surging electricity investment is transforming life in the global south",
-      "summary": "Trending on Hacker News (107 points, 152 comments).",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@andsoitis",
-      "category": "software",
-      "publishedAt": "2026-12-30T07:44:12Z",
-      "tags": [
-        "SOFTWARE",
-        "107 pts"
-      ],
-      "score": 63
-    },
-    {
       "id": "snapi-41627",
       "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
       "summary": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21 December parliamentary question regarding contractual safegua…",
@@ -774,7 +854,7 @@
         "Space",
         "Science"
       ],
-      "score": 78
+      "score": 69
     },
     {
       "id": "devto-5411077",
@@ -792,7 +872,7 @@
         "showdev",
         "programming"
       ],
-      "score": 77
+      "score": 78
     },
     {
       "id": "snapi-41626",
@@ -808,7 +888,7 @@
         "Space",
         "Science"
       ],
-      "score": 75
+      "score": 66
     },
     {
       "id": "snapi-41625",
@@ -824,7 +904,25 @@
         "Space",
         "Science"
       ],
-      "score": 72
+      "score": 63
+    },
+    {
+      "id": "devto-5409740",
+      "title": "My agent team costs 3.3x one chat. Here is what it bought.",
+      "summary": "Same ticket, 3 runs each. One Sonnet chat averaged $0.25 and 30 seconds. My agent team averaged $0.81 and 2.5 minutes. Both passed every hidden test. Only the…",
+      "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fc366631c-f2a9-4ef7-80ee-9f8ad145b0c5%2Fpublic",
+      "source": "DEV Community",
+      "author": "Shubham",
+      "category": "software",
+      "publishedAt": "2026-12-30T00:47:42Z",
+      "tags": [
+        "ai",
+        "agents",
+        "claudecode",
+        "productivity"
+      ],
+      "score": 55
     },
     {
       "id": "techcrunch-322872459",
@@ -872,22 +970,6 @@
       "score": 68
     },
     {
-      "id": "snapi-41624",
-      "title": "ISS Cooling Loop B Back in Operation",
-      "summary": "After a third spacewalk today, external Cooling Loop B is fully back in operation at the International Space Station. NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk completed […]",
-      "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/",
-      "image": "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg",
-      "source": "SpacePolicyOnline.com",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-29T23:04:41Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 69
-    },
-    {
       "id": "theverge-1333444429",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Time…",
@@ -901,38 +983,6 @@
         "AI"
       ],
       "score": 60
-    },
-    {
-      "id": "snapi-41623",
-      "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-      "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com.",
-      "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-29-22-30-32-365.jpg",
-      "source": "NASASpaceflight",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-29T22:41:56Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 66
-    },
-    {
-      "id": "snapi-41622",
-      "title": "Successful spacewalk complete; replacement coolant pump up and running",
-      "summary": "he spacewalkers ran into problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed to install a replacement pump Sunday. During Tuesday's excursion, they successfully re-co…",
-      "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229_Menon_module_relocation.jpg",
-      "source": "Spaceflight Now",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-29T22:00:53Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 63
     },
     {
       "id": "arstechnica-404261090",
@@ -1013,7 +1063,7 @@
         "devops",
         "discuss"
       ],
-      "score": 60
+      "score": 61
     },
     {
       "id": "arstechnica-42496111",
@@ -1109,7 +1159,7 @@
         "cicd",
         "productivity"
       ],
-      "score": 61
+      "score": 67
     },
     {
       "id": "arstechnica-296600377",
@@ -1187,13 +1237,13 @@
       "score": 56
     },
     {
-      "id": "wired-199545675",
-      "title": "Get Ready for AI in Your Brain",
-      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+      "id": "wired-1430165274",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "image": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
       "source": "Wired",
-      "author": "Emily Mullin",
+      "author": "Vittoria Elliott",
       "category": "ai",
       "publishedAt": "2026-12-29T11:00:00.000Z",
       "tags": [
@@ -1247,7 +1297,7 @@
         "discuss",
         "buildinpublic"
       ],
-      "score": 74
+      "score": 76
     },
     {
       "id": "devto-5393345",
@@ -1265,7 +1315,7 @@
         "security",
         "beginners"
       ],
-      "score": 58
+      "score": 59
     },
     {
       "id": "devto-5400018",
@@ -1298,7 +1348,7 @@
       "tags": [
         "SPACE"
       ],
-      "score": 84
+      "score": 76
     },
     {
       "id": "arstechnica-1013358278",
@@ -1409,24 +1459,6 @@
       "score": 72
     },
     {
-      "id": "devto-5393200",
-      "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
-      "summary": "A software factory is a system that turns a stream of requests into shipped software through...",
-      "url": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwab2dgdibqlp2bzdfgcf.jpg",
-      "source": "DEV Community",
-      "author": "amananandrai",
-      "category": "software",
-      "publishedAt": "2026-12-28T09:43:40Z",
-      "tags": [
-        "ai",
-        "agents",
-        "softwareengineering",
-        "productivity"
-      ],
-      "score": 56
-    },
-    {
       "id": "devto-5392489",
       "title": "The Third Cup: Uneventful Days",
       "summary": "Christmas was over. One of the paper snowflakes on the glass by the door had started to peel. I...",
@@ -1457,25 +1489,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 80
-    },
-    {
-      "id": "devto-5315336",
-      "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
-      "summary": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
-      "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9q30phe9mql50egkv1h1.png",
-      "source": "DEV Community",
-      "author": "Cathy Lai",
-      "category": "software",
-      "publishedAt": "2026-12-28T02:56:27Z",
-      "tags": [
-        "buildinpublic",
-        "react",
-        "webdev",
-        "frontend"
-      ],
-      "score": 56
+      "score": 72
     },
     {
       "id": "bbc-367426272",
@@ -1490,12 +1504,28 @@
       "tags": [
         "AI"
       ],
-      "score": 76
+      "score": 68
+    },
+    {
+      "id": "hn-51077779",
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "summary": "Trending on Hacker News (181 points, 122 comments).",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@bookofjoe",
+      "category": "software",
+      "publishedAt": "2026-12-27T20:21:44Z",
+      "tags": [
+        "SOFTWARE",
+        "181 pts"
+      ],
+      "score": 75
     },
     {
       "id": "hn-51076195",
       "title": "ARMing Java: digging into an obscure hardware JVM",
-      "summary": "Trending on Hacker News (160 points, 55 comments).",
+      "summary": "Trending on Hacker News (185 points, 62 comments).",
       "url": "https://fractalfir.github.io/generated_html/jazelle.html",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -1504,9 +1534,9 @@
       "publishedAt": "2026-12-27T17:39:29Z",
       "tags": [
         "SOFTWARE",
-        "160 pts"
+        "185 pts"
       ],
-      "score": 72
+      "score": 76
     },
     {
       "id": "bbc-1235144447",
@@ -1521,7 +1551,7 @@
       "tags": [
         "AI"
       ],
-      "score": 72
+      "score": 64
     },
     {
       "id": "bbc-1940693968",
@@ -1536,37 +1566,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 68
-    },
-    {
-      "id": "mittr-806278796",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels…",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "MIT Tech Review",
-      "author": "Carrie Arnold",
-      "category": "ai",
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 68
-    },
-    {
-      "id": "bbc-2014539840",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-      "source": "BBC Tech",
-      "author": "",
-      "category": "security",
-      "publishedAt": "2026-12-24T16:40:54.000Z",
-      "tags": [
-        "SECURITY"
-      ],
-      "score": 64
+      "score": 60
     }
   ]
 }
