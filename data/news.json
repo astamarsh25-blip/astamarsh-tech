@@ -1,8 +1,195 @@
 {
-  "generatedAt": "2026-12-30T18:16:57.153Z",
+  "generatedAt": "2026-12-31T00:20:15.537Z",
   "source": "github-actions-auto-collector",
   "count": 100,
   "articles": [
+    {
+      "id": "theverge-1615177316",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens…",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "The Verge",
+      "author": "Justine Calma",
+      "category": "software",
+      "publishedAt": "2026-12-30T22:59:07.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 96
+    },
+    {
+      "id": "hn-51125724",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "summary": "Trending on Hacker News (176 points, 52 comments).",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@jacobedawson",
+      "category": "software",
+      "publishedAt": "2026-12-30T22:47:32Z",
+      "tags": [
+        "SOFTWARE",
+        "176 pts"
+      ],
+      "score": 74
+    },
+    {
+      "id": "hn-51125217",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "summary": "Trending on Hacker News (119 points, 38 comments).",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@ledoge",
+      "category": "software",
+      "publishedAt": "2026-12-30T22:10:02Z",
+      "tags": [
+        "SOFTWARE",
+        "119 pts"
+      ],
+      "score": 65
+    },
+    {
+      "id": "arstechnica-285045493",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
+      "source": "Ars Technica",
+      "author": "Jennifer Ouellette",
+      "category": "software",
+      "publishedAt": "2026-12-30T21:07:58.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 96
+    },
+    {
+      "id": "snapi-41631",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition o…",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg",
+      "source": "NASA",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-30T20:20:27Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 90
+    },
+    {
+      "id": "arstechnica-713629321",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
+      "source": "Ars Technica",
+      "author": "John Timmer",
+      "category": "software",
+      "publishedAt": "2026-12-30T20:12:33.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 92
+    },
+    {
+      "id": "hn-51123718",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "summary": "Trending on Hacker News (279 points, 108 comments).",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@speckx",
+      "category": "software",
+      "publishedAt": "2026-12-30T20:12:23Z",
+      "tags": [
+        "SOFTWARE",
+        "279 pts"
+      ],
+      "score": 92
+    },
+    {
+      "id": "snapi-41630",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test vers…",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg",
+      "source": "NASA",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-30T19:21:39Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 87
+    },
+    {
+      "id": "snapi-41629",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environme…",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png",
+      "source": "NASA",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-30T19:07:59Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 84
+    },
+    {
+      "id": "techcrunch-1694342822",
+      "title": "Is Kalshi stacked against the little guy?",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Connie Loizos",
+      "category": "startups",
+      "publishedAt": "2026-12-30T18:49:46.000Z",
+      "tags": [
+        "STARTUPS"
+      ],
+      "score": 96
+    },
+    {
+      "id": "theverge-1227197412",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. T…",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Richard Lawler",
+      "category": "gadgets",
+      "publishedAt": "2026-12-30T18:25:25.000Z",
+      "tags": [
+        "GADGETS"
+      ],
+      "score": 92
+    },
+    {
+      "id": "hn-51121955",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "summary": "Trending on Hacker News (424 points, 359 comments).",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@mraniki",
+      "category": "ai",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "tags": [
+        "AI",
+        "424 pts"
+      ],
+      "score": 100
+    },
     {
       "id": "bbc-1621885105",
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -34,7 +221,23 @@
         "cli",
         "ai"
       ],
-      "score": 58
+      "score": 66
+    },
+    {
+      "id": "hn-51121362",
+      "title": "Down the USB-C rabbit hole",
+      "summary": "Trending on Hacker News (286 points, 172 comments).",
+      "url": "https://chuck.is/usb-c/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@speckx",
+      "category": "software",
+      "publishedAt": "2026-12-30T17:21:28Z",
+      "tags": [
+        "SOFTWARE",
+        "286 pts"
+      ],
+      "score": 93
     },
     {
       "id": "techcrunch-1013436062",
@@ -49,12 +252,12 @@
       "tags": [
         "SECURITY"
       ],
-      "score": 96
+      "score": 92
     },
     {
       "id": "hn-51120999",
       "title": "Ladybird is now available for Windows",
-      "summary": "Trending on Hacker News (335 points, 130 comments).",
+      "summary": "Trending on Hacker News (857 points, 435 comments).",
       "url": "https://ladybird.org/posts/windows-alpha/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -63,7 +266,7 @@
       "publishedAt": "2026-12-30T16:50:14Z",
       "tags": [
         "SOFTWARE",
-        "335 pts"
+        "857 pts"
       ],
       "score": 100
     },
@@ -80,12 +283,12 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 92
+      "score": 88
     },
     {
       "id": "hn-51120884",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "Trending on Hacker News (173 points, 23 comments).",
+      "summary": "Trending on Hacker News (666 points, 141 comments).",
       "url": "https://www.jonathanlhuang.com/llms/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -94,9 +297,25 @@
       "publishedAt": "2026-12-30T16:38:29Z",
       "tags": [
         "SOFTWARE",
-        "173 pts"
+        "666 pts"
       ],
-      "score": 74
+      "score": 100
+    },
+    {
+      "id": "hn-51120843",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "summary": "Trending on Hacker News (364 points, 118 comments).",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@idempotent_",
+      "category": "software",
+      "publishedAt": "2026-12-30T16:34:35Z",
+      "tags": [
+        "SOFTWARE",
+        "364 pts"
+      ],
+      "score": 100
     },
     {
       "id": "snapi-41628",
@@ -112,7 +331,7 @@
         "Space",
         "Science"
       ],
-      "score": 90
+      "score": 81
     },
     {
       "id": "techcrunch-1981947251",
@@ -127,7 +346,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 88
+      "score": 84
     },
     {
       "id": "bbc-1985829827",
@@ -157,7 +376,7 @@
       "tags": [
         "AI"
       ],
-      "score": 84
+      "score": 80
     },
     {
       "id": "theverge-1031799854",
@@ -172,7 +391,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 96
+      "score": 88
     },
     {
       "id": "techcrunch-1621134884",
@@ -187,7 +406,23 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 80
+      "score": 76
+    },
+    {
+      "id": "hn-51119282",
+      "title": "Debunking the cats vs. snakes response time myth",
+      "summary": "Trending on Hacker News (105 points, 76 comments).",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@pombo",
+      "category": "software",
+      "publishedAt": "2026-12-30T14:28:52Z",
+      "tags": [
+        "SOFTWARE",
+        "105 pts"
+      ],
+      "score": 63
     },
     {
       "id": "theverge-923770395",
@@ -202,23 +437,7 @@
       "tags": [
         "AI"
       ],
-      "score": 92
-    },
-    {
-      "id": "hn-51119124",
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "summary": "Trending on Hacker News (271 points, 154 comments).",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@cainxinth",
-      "category": "software",
-      "publishedAt": "2026-12-30T14:15:09Z",
-      "tags": [
-        "SOFTWARE",
-        "271 pts"
-      ],
-      "score": 90
+      "score": 84
     },
     {
       "id": "devto-5405722",
@@ -236,7 +455,7 @@
         "rust",
         "llamacpp"
       ],
-      "score": 53
+      "score": 54
     },
     {
       "id": "theverge-1606149413",
@@ -251,7 +470,23 @@
       "tags": [
         "AI"
       ],
-      "score": 88
+      "score": 80
+    },
+    {
+      "id": "hn-51118740",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "summary": "Trending on Hacker News (171 points, 50 comments).",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@ryan-c",
+      "category": "software",
+      "publishedAt": "2026-12-30T13:37:33Z",
+      "tags": [
+        "SOFTWARE",
+        "171 pts"
+      ],
+      "score": 74
     },
     {
       "id": "arstechnica-1109444683",
@@ -266,7 +501,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 96
+      "score": 88
     },
     {
       "id": "theverge-1797386370",
@@ -281,7 +516,7 @@
       "tags": [
         "AI"
       ],
-      "score": 84
+      "score": 76
     },
     {
       "id": "arstechnica-2133987325",
@@ -296,7 +531,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 92
+      "score": 84
     },
     {
       "id": "theverge-227061130",
@@ -311,22 +546,7 @@
       "tags": [
         "AI"
       ],
-      "score": 80
-    },
-    {
-      "id": "wired-892676542",
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
-      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
-      "source": "Wired",
-      "author": "Molly Higgins",
-      "category": "ai",
-      "publishedAt": "2026-12-30T11:30:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 96
+      "score": 72
     },
     {
       "id": "wired-373547072",
@@ -336,6 +556,21 @@
       "image": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
       "source": "Wired",
       "author": "Nathaniel Janowitz",
+      "category": "ai",
+      "publishedAt": "2026-12-30T11:30:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 96
+    },
+    {
+      "id": "wired-892676542",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
+      "source": "Wired",
+      "author": "Molly Higgins",
       "category": "ai",
       "publishedAt": "2026-12-30T11:30:00.000Z",
       "tags": [
@@ -356,7 +591,7 @@
       "tags": [
         "AI"
       ],
-      "score": 76
+      "score": 68
     },
     {
       "id": "wired-665588146",
@@ -420,19 +655,19 @@
     },
     {
       "id": "hn-51117176",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "summary": "Trending on Hacker News (294 points, 181 comments).",
+      "title": "A list of websites that are closed for the holidays",
+      "summary": "Trending on Hacker News (366 points, 216 comments).",
       "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
       "author": "@hubraumhugo",
-      "category": "security",
+      "category": "software",
       "publishedAt": "2026-12-30T10:37:45Z",
       "tags": [
-        "SECURITY",
-        "294 pts"
+        "SOFTWARE",
+        "366 pts"
       ],
-      "score": 94
+      "score": 100
     },
     {
       "id": "wired-27379794",
@@ -510,20 +745,20 @@
       "score": 88
     },
     {
-      "id": "hn-51115843",
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "summary": "Trending on Hacker News (175 points, 57 comments).",
-      "url": "https://arxiv.org/abs/2612.42643",
+      "id": "hn-51115743",
+      "title": "Surging electricity investment is transforming life in the global south",
+      "summary": "Trending on Hacker News (107 points, 152 comments).",
+      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
-      "author": "@matt_d",
+      "author": "@andsoitis",
       "category": "software",
-      "publishedAt": "2026-12-30T07:55:12Z",
+      "publishedAt": "2026-12-30T07:44:12Z",
       "tags": [
         "SOFTWARE",
-        "175 pts"
+        "107 pts"
       ],
-      "score": 74
+      "score": 63
     },
     {
       "id": "snapi-41627",
@@ -539,23 +774,7 @@
         "Space",
         "Science"
       ],
-      "score": 87
-    },
-    {
-      "id": "hn-51115249",
-      "title": "Beating Neural Nets with Code",
-      "summary": "Trending on Hacker News (262 points, 85 comments).",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@piyh",
-      "category": "ai",
-      "publishedAt": "2026-12-30T06:35:19Z",
-      "tags": [
-        "AI",
-        "262 pts"
-      ],
-      "score": 89
+      "score": 78
     },
     {
       "id": "devto-5411077",
@@ -573,7 +792,7 @@
         "showdev",
         "programming"
       ],
-      "score": 75
+      "score": 77
     },
     {
       "id": "snapi-41626",
@@ -589,7 +808,7 @@
         "Space",
         "Science"
       ],
-      "score": 84
+      "score": 75
     },
     {
       "id": "snapi-41625",
@@ -605,23 +824,7 @@
         "Space",
         "Science"
       ],
-      "score": 81
-    },
-    {
-      "id": "hn-51114459",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "summary": "Trending on Hacker News (1204 points, 519 comments).",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@fireflysentinel",
-      "category": "ai",
-      "publishedAt": "2026-12-30T04:39:27Z",
-      "tags": [
-        "AI",
-        "1204 pts"
-      ],
-      "score": 100
+      "score": 72
     },
     {
       "id": "techcrunch-322872459",
@@ -636,23 +839,7 @@
       "tags": [
         "AI"
       ],
-      "score": 76
-    },
-    {
-      "id": "hn-51111927",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "summary": "Trending on Hacker News (363 points, 32 comments).",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@notfried",
-      "category": "software",
-      "publishedAt": "2026-12-29T23:33:38Z",
-      "tags": [
-        "SOFTWARE",
-        "363 pts"
-      ],
-      "score": 100
+      "score": 72
     },
     {
       "id": "theverge-808342482",
@@ -667,7 +854,7 @@
       "tags": [
         "SECURITY"
       ],
-      "score": 72
+      "score": 64
     },
     {
       "id": "techcrunch-571417562",
@@ -682,7 +869,7 @@
       "tags": [
         "AI"
       ],
-      "score": 72
+      "score": 68
     },
     {
       "id": "snapi-41624",
@@ -698,7 +885,7 @@
         "Space",
         "Science"
       ],
-      "score": 78
+      "score": 69
     },
     {
       "id": "theverge-1333444429",
@@ -713,7 +900,7 @@
       "tags": [
         "AI"
       ],
-      "score": 68
+      "score": 60
     },
     {
       "id": "snapi-41623",
@@ -729,7 +916,7 @@
         "Space",
         "Science"
       ],
-      "score": 75
+      "score": 66
     },
     {
       "id": "snapi-41622",
@@ -745,39 +932,7 @@
         "Space",
         "Science"
       ],
-      "score": 72
-    },
-    {
-      "id": "snapi-41621",
-      "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
-      "summary": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
-      "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229-in-airlock.jpg",
-      "source": "Spaceflight Now",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-29T21:47:58Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 69
-    },
-    {
-      "id": "snapi-41620",
-      "title": "NASA Awards Program Analysis, Support Services Contract",
-      "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum orderin…",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp",
-      "source": "NASA",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-29T21:05:59Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 66
+      "score": 63
     },
     {
       "id": "arstechnica-404261090",
@@ -792,7 +947,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 88
+      "score": 80
     },
     {
       "id": "techcrunch-1769314373",
@@ -807,23 +962,7 @@
       "tags": [
         "AI"
       ],
-      "score": 68
-    },
-    {
-      "id": "hn-51109070",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "summary": "Trending on Hacker News (1350 points, 596 comments).",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@MrFinch",
-      "category": "software",
-      "publishedAt": "2026-12-29T20:01:30Z",
-      "tags": [
-        "SOFTWARE",
-        "1350 pts"
-      ],
-      "score": 100
+      "score": 64
     },
     {
       "id": "techcrunch-95625983",
@@ -838,7 +977,7 @@
       "tags": [
         "SPACE"
       ],
-      "score": 64
+      "score": 60
     },
     {
       "id": "devto-5407718",
@@ -856,7 +995,7 @@
         "devops",
         "productivity"
       ],
-      "score": 63
+      "score": 64
     },
     {
       "id": "devto-5223230",
@@ -874,23 +1013,7 @@
         "devops",
         "discuss"
       ],
-      "score": 59
-    },
-    {
-      "id": "snapi-41619",
-      "title": "SLS for Artemis III Heads to Pad for Testing",
-      "summary": "The familiar orange rocket left the Vehicle Assembly Building early Monday morning, and is now preparing for fueling tests in early January.",
-      "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/",
-      "image": "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg",
-      "source": "Space Scout",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-29T18:21:04Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 63
+      "score": 60
     },
     {
       "id": "arstechnica-42496111",
@@ -905,38 +1028,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 84
-    },
-    {
-      "id": "hn-51106419",
-      "title": "Europe's Electricity, Live",
-      "summary": "Trending on Hacker News (862 points, 398 comments).",
-      "url": "https://380kv.eu/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@plurby",
-      "category": "software",
-      "publishedAt": "2026-12-29T16:56:17Z",
-      "tags": [
-        "SOFTWARE",
-        "862 pts"
-      ],
-      "score": 100
-    },
-    {
-      "id": "theverge-217438447",
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169…",
-      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Sheena Vasani",
-      "category": "gadgets",
-      "publishedAt": "2026-12-29T16:30:00.000Z",
-      "tags": [
-        "GADGETS"
-      ],
-      "score": 64
+      "score": 76
     },
     {
       "id": "techcrunch-996666809",
@@ -951,7 +1043,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 60
+      "score": 56
     },
     {
       "id": "techcrunch-220716154",
@@ -965,36 +1057,6 @@
       "publishedAt": "2026-12-29T16:05:00.000Z",
       "tags": [
         "AI"
-      ],
-      "score": 56
-    },
-    {
-      "id": "theverge-868501526",
-      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser…",
-      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Stevie Bonifield",
-      "category": "space",
-      "publishedAt": "2026-12-29T16:04:50.000Z",
-      "tags": [
-        "SPACE"
-      ],
-      "score": 60
-    },
-    {
-      "id": "techcrunch-177436160",
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Julie Bort",
-      "category": "startups",
-      "publishedAt": "2026-12-29T16:00:00.000Z",
-      "tags": [
-        "STARTUPS"
       ],
       "score": 52
     },
@@ -1029,7 +1091,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 80
+      "score": 72
     },
     {
       "id": "devto-5404602",
@@ -1047,7 +1109,7 @@
         "cicd",
         "productivity"
       ],
-      "score": 60
+      "score": 61
     },
     {
       "id": "arstechnica-296600377",
@@ -1062,7 +1124,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 76
+      "score": 68
     },
     {
       "id": "wired-1664659185",
@@ -1125,13 +1187,13 @@
       "score": 56
     },
     {
-      "id": "wired-1430165274",
-      "title": "Getting Government Contracts Is the New Government Efficiency",
-      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-      "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-      "image": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
+      "id": "wired-199545675",
+      "title": "Get Ready for AI in Your Brain",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
       "source": "Wired",
-      "author": "Vittoria Elliott",
+      "author": "Emily Mullin",
       "category": "ai",
       "publishedAt": "2026-12-29T11:00:00.000Z",
       "tags": [
@@ -1185,7 +1247,7 @@
         "discuss",
         "buildinpublic"
       ],
-      "score": 72
+      "score": 74
     },
     {
       "id": "devto-5393345",
@@ -1239,22 +1301,6 @@
       "score": 84
     },
     {
-      "id": "hn-51094394",
-      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-      "summary": "Trending on Hacker News (320 points, 218 comments).",
-      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@882542F3884314B",
-      "category": "software",
-      "publishedAt": "2026-12-28T21:12:02Z",
-      "tags": [
-        "SOFTWARE",
-        "320 pts"
-      ],
-      "score": 98
-    },
-    {
       "id": "arstechnica-1013358278",
       "title": "Trump's attempts to prop up coal aren't working",
       "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
@@ -1267,7 +1313,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 72
+      "score": 64
     },
     {
       "id": "arstechnica-312323386",
@@ -1282,7 +1328,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 68
+      "score": 60
     },
     {
       "id": "arstechnica-1916923700",
@@ -1297,7 +1343,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 64
+      "score": 56
     },
     {
       "id": "arstechnica-1802363832",
@@ -1311,36 +1357,6 @@
       "publishedAt": "2026-12-28T15:13:05.000Z",
       "tags": [
         "SOFTWARE"
-      ],
-      "score": 60
-    },
-    {
-      "id": "arstechnica-937284479",
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
-      "source": "Ars Technica",
-      "author": "Federica Sgorbissa",
-      "category": "software",
-      "publishedAt": "2026-12-28T14:00:34.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 56
-    },
-    {
-      "id": "arstechnica-119086626",
-      "title": "2026 was the year that AI changed security forever",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
-      "source": "Ars Technica",
-      "author": "Dan Goodin",
-      "category": "ai",
-      "publishedAt": "2026-12-28T13:00:38.000Z",
-      "tags": [
-        "AI"
       ],
       "score": 52
     },
@@ -1360,7 +1376,7 @@
         "ai",
         "beginners"
       ],
-      "score": 61
+      "score": 62
     },
     {
       "id": "mittr-1885617503",
@@ -1391,6 +1407,24 @@
         "SPACE"
       ],
       "score": 72
+    },
+    {
+      "id": "devto-5393200",
+      "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+      "summary": "A software factory is a system that turns a stream of requests into shipped software through...",
+      "url": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwab2dgdibqlp2bzdfgcf.jpg",
+      "source": "DEV Community",
+      "author": "amananandrai",
+      "category": "software",
+      "publishedAt": "2026-12-28T09:43:40Z",
+      "tags": [
+        "ai",
+        "agents",
+        "softwareengineering",
+        "productivity"
+      ],
+      "score": 56
     },
     {
       "id": "devto-5392489",
@@ -1459,38 +1493,20 @@
       "score": 76
     },
     {
-      "id": "devto-5388156",
-      "title": "Over 400 comments fixed my AI audit record",
-      "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
-      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png",
-      "source": "DEV Community",
-      "author": "Nnamdi Felix Ibe",
-      "category": "ai",
-      "publishedAt": "2026-12-27T22:23:34Z",
-      "tags": [
-        "ai",
-        "discuss",
-        "security",
-        "startup"
-      ],
-      "score": 72
-    },
-    {
-      "id": "hn-51077779",
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "summary": "Trending on Hacker News (123 points, 78 comments).",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "id": "hn-51076195",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "summary": "Trending on Hacker News (160 points, 55 comments).",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
-      "author": "@bookofjoe",
+      "author": "@mands",
       "category": "software",
-      "publishedAt": "2026-12-27T20:21:44Z",
+      "publishedAt": "2026-12-27T17:39:29Z",
       "tags": [
         "SOFTWARE",
-        "123 pts"
+        "160 pts"
       ],
-      "score": 66
+      "score": 72
     },
     {
       "id": "bbc-1235144447",
@@ -1551,21 +1567,6 @@
         "SECURITY"
       ],
       "score": 64
-    },
-    {
-      "id": "bbc-946671089",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-      "source": "BBC Tech",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-24T12:52:12.000Z",
-      "tags": [
-        "SPACE"
-      ],
-      "score": 60
     }
   ]
 }
