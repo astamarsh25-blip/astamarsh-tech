@@ -1,8 +1,383 @@
 {
-  "generatedAt": "2027-01-01T10:42:16.401Z",
+  "generatedAt": "2027-01-01T18:44:18.388Z",
   "source": "github-actions-auto-collector",
   "count": 100,
   "articles": [
+    {
+      "id": "theverge-1268394614",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base…",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
+      "source": "The Verge",
+      "author": "Emma Roth",
+      "category": "gadgets",
+      "publishedAt": "2027-01-01T18:03:32.000Z",
+      "tags": [
+        "GADGETS"
+      ],
+      "score": 96
+    },
+    {
+      "id": "techcrunch-1035983390",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Aisha Malik",
+      "category": "startups",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "tags": [
+        "STARTUPS"
+      ],
+      "score": 96
+    },
+    {
+      "id": "devto-5433585",
+      "title": "6 New Year's Resolutions for a Developer Who Can't Slow Down",
+      "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 Am I planning...",
+      "url": "https://dev.to/sylwia-lask/6-new-years-resolutions-for-a-developer-who-cant-slow-down-3g86",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F88xu7dl03gkjdix9e29b.png",
+      "source": "DEV Community",
+      "author": "Sylwia Laskowska",
+      "category": "software",
+      "publishedAt": "2027-01-01T17:10:12Z",
+      "tags": [
+        "devchallenge",
+        "newyearchallenge",
+        "discuss",
+        "mentalhealth"
+      ],
+      "score": 57
+    },
+    {
+      "id": "hn-51148915",
+      "title": "TRELLIS.3",
+      "summary": "Trending on Hacker News (192 points, 68 comments).",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@lasajar",
+      "category": "software",
+      "publishedAt": "2027-01-01T17:06:58Z",
+      "tags": [
+        "SOFTWARE",
+        "192 pts"
+      ],
+      "score": 77
+    },
+    {
+      "id": "arstechnica-1861573690",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+      "source": "Ars Technica",
+      "author": "Jacek Krywko",
+      "category": "software",
+      "publishedAt": "2027-01-01T17:01:02.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 96
+    },
+    {
+      "id": "techcrunch-170126557",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Tim Fernholz",
+      "category": "ai",
+      "publishedAt": "2027-01-01T17:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 92
+    },
+    {
+      "id": "theverge-323266055",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and w…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Emma Roth",
+      "category": "ai",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 92
+    },
+    {
+      "id": "arstechnica-1889441091",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+      "source": "Ars Technica",
+      "author": "Jennifer Ouellette",
+      "category": "software",
+      "publishedAt": "2027-01-01T16:21:15.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 92
+    },
+    {
+      "id": "hn-51147917",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "summary": "Trending on Hacker News (142 points, 152 comments).",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@lokicik",
+      "category": "software",
+      "publishedAt": "2027-01-01T15:43:02Z",
+      "tags": [
+        "SOFTWARE",
+        "142 pts"
+      ],
+      "score": 69
+    },
+    {
+      "id": "hn-51147905",
+      "title": "The frustrations of Show HN in the AI age",
+      "summary": "Trending on Hacker News (164 points, 115 comments).",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@tjansen",
+      "category": "ai",
+      "publishedAt": "2027-01-01T15:42:20Z",
+      "tags": [
+        "AI",
+        "164 pts"
+      ],
+      "score": 72
+    },
+    {
+      "id": "devto-5412502",
+      "title": "Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally",
+      "summary": "On New Year's Day, the owner switched on one thing: 10% off. Seven tills took 10% off. Till eight...",
+      "url": "https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyetuvt8sr1bae3as7y97.png",
+      "source": "DEV Community",
+      "author": "Shubhra Pokhariya",
+      "category": "software",
+      "publishedAt": "2027-01-01T15:13:02Z",
+      "tags": [
+        "discuss",
+        "testing",
+        "devops",
+        "programming"
+      ],
+      "score": 58
+    },
+    {
+      "id": "hn-51147592",
+      "title": "Public Domain Day 2027 in Literature",
+      "summary": "Trending on Hacker News (105 points, 24 comments).",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@contact9879",
+      "category": "software",
+      "publishedAt": "2027-01-01T15:09:29Z",
+      "tags": [
+        "SOFTWARE",
+        "105 pts"
+      ],
+      "score": 63
+    },
+    {
+      "id": "hn-51147543",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "summary": "Trending on Hacker News (328 points, 251 comments).",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@kordlessagain",
+      "category": "ai",
+      "publishedAt": "2027-01-01T15:04:49Z",
+      "tags": [
+        "AI",
+        "328 pts"
+      ],
+      "score": 100
+    },
+    {
+      "id": "arstechnica-596875734",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
+      "source": "Ars Technica",
+      "author": "Jennifer Ouellette",
+      "category": "software",
+      "publishedAt": "2027-01-01T14:11:07.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 88
+    },
+    {
+      "id": "theverge-868897196",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings f…",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Emma Roth",
+      "category": "gadgets",
+      "publishedAt": "2027-01-01T14:00:00.000Z",
+      "tags": [
+        "GADGETS"
+      ],
+      "score": 88
+    },
+    {
+      "id": "theverge-1321450461",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds…",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Lauren Feiner",
+      "category": "ai",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 84
+    },
+    {
+      "id": "theverge-861568164",
+      "title": "What to expect at CES 2027",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best…",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Antonio G. Di Benedetto",
+      "category": "gadgets",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "tags": [
+        "GADGETS"
+      ],
+      "score": 80
+    },
+    {
+      "id": "arstechnica-1355209593",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
+      "source": "Ars Technica",
+      "author": "Elizabeth Rayne",
+      "category": "software",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 84
+    },
+    {
+      "id": "hn-51146184",
+      "title": "localhost has automatic subdomains",
+      "summary": "Trending on Hacker News (629 points, 133 comments).",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@michalc",
+      "category": "software",
+      "publishedAt": "2027-01-01T12:46:10Z",
+      "tags": [
+        "SOFTWARE",
+        "629 pts"
+      ],
+      "score": 100
+    },
+    {
+      "id": "arstechnica-691224846",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "source": "Ars Technica",
+      "author": "Jeremy Hsu",
+      "category": "ai",
+      "publishedAt": "2027-01-01T12:00:59.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 80
+    },
+    {
+      "id": "wired-1048782258",
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+      "url": "https://www.wired.com/review/hyte-y50/",
+      "image": "https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg",
+      "source": "Wired",
+      "author": "Jon Martindale",
+      "category": "ai",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 96
+    },
+    {
+      "id": "wired-1913487654",
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+      "url": "https://www.wired.com/story/best-humidifiers/",
+      "image": "https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg",
+      "source": "Wired",
+      "author": "Molly Higgins",
+      "category": "ai",
+      "publishedAt": "2027-01-01T11:34:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 92
+    },
+    {
+      "id": "wired-571883718",
+      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+      "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+      "url": "https://www.wired.com/story/best-portable-blenders-2027/",
+      "image": "https://media.wired.com/photos/6b29f345b19646b1c0eb802a/master/pass/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg",
+      "source": "Wired",
+      "author": "Matthew Korfhage",
+      "category": "ai",
+      "publishedAt": "2027-01-01T11:09:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 88
+    },
+    {
+      "id": "devto-5427763",
+      "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+      "summary": "Every green dashboard is a polite lie until you check whether the river moved. ☕ A quick note...",
+      "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwdxhdgeqhuerl7dz1j40.gif",
+      "source": "DEV Community",
+      "author": "CatNight A",
+      "category": "ai",
+      "publishedAt": "2027-01-01T10:39:00Z",
+      "tags": [
+        "ai",
+        "programming",
+        "webdev",
+        "discuss"
+      ],
+      "score": 63
+    },
     {
       "id": "wired-375744473",
       "title": "The 17 Best EVs Coming in 2027",
@@ -16,7 +391,7 @@
       "tags": [
         "AI"
       ],
-      "score": 96
+      "score": 84
     },
     {
       "id": "wired-1147452474",
@@ -31,7 +406,7 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 80
     },
     {
       "id": "mittr-2035964549",
@@ -49,20 +424,36 @@
       "score": 96
     },
     {
-      "id": "hn-51143884",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "summary": "Trending on Hacker News (329 points, 76 comments).",
-      "url": "https://github.com/openai/codex/issues/71902",
+      "id": "hn-51144680",
+      "title": "Welp, my thesis problem is probably solved now",
+      "summary": "Trending on Hacker News (100 points, 94 comments).",
+      "url": "https://juliptic.github.io/posts/2026/12/welp/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
-      "author": "@aiunpacks",
+      "author": "@azhenley",
       "category": "software",
-      "publishedAt": "2027-01-01T07:21:10Z",
+      "publishedAt": "2027-01-01T09:35:36Z",
       "tags": [
         "SOFTWARE",
-        "329 pts"
+        "100 pts"
       ],
-      "score": 100
+      "score": 62
+    },
+    {
+      "id": "hn-51144190",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "summary": "Trending on Hacker News (274 points, 95 comments).",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@felineflock",
+      "category": "software",
+      "publishedAt": "2027-01-01T08:13:18Z",
+      "tags": [
+        "SOFTWARE",
+        "274 pts"
+      ],
+      "score": 91
     },
     {
       "id": "snapi-41642",
@@ -93,7 +484,7 @@
       "tags": [
         "AI"
       ],
-      "score": 88
+      "score": 76
     },
     {
       "id": "wired-882597350",
@@ -108,7 +499,7 @@
       "tags": [
         "AI"
       ],
-      "score": 84
+      "score": 72
     },
     {
       "id": "wired-585091750",
@@ -123,7 +514,7 @@
       "tags": [
         "AI"
       ],
-      "score": 80
+      "score": 68
     },
     {
       "id": "wired-676789638",
@@ -138,7 +529,7 @@
       "tags": [
         "AI"
       ],
-      "score": 76
+      "score": 64
     },
     {
       "id": "wired-1351446452",
@@ -153,7 +544,7 @@
       "tags": [
         "AI"
       ],
-      "score": 72
+      "score": 60
     },
     {
       "id": "wired-190577014",
@@ -168,7 +559,7 @@
       "tags": [
         "AI"
       ],
-      "score": 68
+      "score": 56
     },
     {
       "id": "wired-846300651",
@@ -183,57 +574,12 @@
       "tags": [
         "AI"
       ],
-      "score": 64
-    },
-    {
-      "id": "wired-469209693",
-      "title": "Paramount+ Coupon Codes and Deals for January 2027",
-      "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
-      "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
-      "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
-      "source": "Wired",
-      "author": "Molly Higgins",
-      "category": "ai",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 60
-    },
-    {
-      "id": "wired-1291027292",
-      "title": "B&H Photo Promo Codes and Deals This January 2027",
-      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
-      "url": "https://www.wired.com/story/bh-photo-coupon/",
-      "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
-      "source": "Wired",
-      "author": "Gear Team",
-      "category": "ai",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 56
-    },
-    {
-      "id": "wired-88681916",
-      "title": "Chewy Promo Codes: 50% Off January 2027",
-      "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
-      "url": "https://www.wired.com/story/chewy-promo-code/",
-      "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
-      "source": "Wired",
-      "author": "Molly Higgins",
-      "category": "ai",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
       "score": 52
     },
     {
       "id": "hn-51143406",
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "summary": "Trending on Hacker News (177 points, 43 comments).",
+      "summary": "Trending on Hacker News (522 points, 171 comments).",
       "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -242,9 +588,9 @@
       "publishedAt": "2027-01-01T05:54:22Z",
       "tags": [
         "SOFTWARE",
-        "177 pts"
+        "522 pts"
       ],
-      "score": 75
+      "score": 100
     },
     {
       "id": "snapi-41640",
@@ -308,23 +654,7 @@
         "devchallenge",
         "newyearchallenge"
       ],
-      "score": 70
-    },
-    {
-      "id": "hn-51141224",
-      "title": "Keeping SSH keys off my laptop",
-      "summary": "Trending on Hacker News (126 points, 36 comments).",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@taubek",
-      "category": "gadgets",
-      "publishedAt": "2027-01-01T01:13:03Z",
-      "tags": [
-        "GADGETS",
-        "126 pts"
-      ],
-      "score": 66
+      "score": 77
     },
     {
       "id": "techcrunch-50203084",
@@ -339,7 +669,7 @@
       "tags": [
         "AI"
       ],
-      "score": 96
+      "score": 88
     },
     {
       "id": "devto-5427652",
@@ -357,23 +687,7 @@
         "discuss",
         "devjournal"
       ],
-      "score": 61
-    },
-    {
-      "id": "hn-51139625",
-      "title": "Open Problems in History",
-      "summary": "Trending on Hacker News (172 points, 48 comments).",
-      "url": "https://historyproblems.com/about",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@whythismatters",
-      "category": "software",
-      "publishedAt": "2026-12-31T22:28:34Z",
-      "tags": [
-        "SOFTWARE",
-        "172 pts"
-      ],
-      "score": 74
+      "score": 64
     },
     {
       "id": "snapi-41638",
@@ -390,22 +704,6 @@
         "Science"
       ],
       "score": 78
-    },
-    {
-      "id": "hn-51138528",
-      "title": "Grok 5",
-      "summary": "Trending on Hacker News (1008 points, 697 comments).",
-      "url": "https://spacexsi.com/news/grok-5",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@jdoliner",
-      "category": "software",
-      "publishedAt": "2026-12-31T20:43:39Z",
-      "tags": [
-        "SOFTWARE",
-        "1008 pts"
-      ],
-      "score": 100
     },
     {
       "id": "snapi-41637",
@@ -436,7 +734,7 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 84
     },
     {
       "id": "theverge-332630502",
@@ -451,12 +749,12 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 96
+      "score": 76
     },
     {
       "id": "hn-51137492",
       "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "summary": "Trending on Hacker News (551 points, 105 comments).",
+      "summary": "Trending on Hacker News (963 points, 212 comments).",
       "url": "https://thelastshelf.org/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -465,25 +763,9 @@
       "publishedAt": "2026-12-31T19:19:02Z",
       "tags": [
         "SOFTWARE",
-        "551 pts"
+        "963 pts"
       ],
       "score": 100
-    },
-    {
-      "id": "hn-51137210",
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "summary": "Trending on Hacker News (142 points, 138 comments).",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@holler",
-      "category": "software",
-      "publishedAt": "2026-12-31T19:00:02Z",
-      "tags": [
-        "SOFTWARE",
-        "142 pts"
-      ],
-      "score": 69
     },
     {
       "id": "devto-5426541",
@@ -501,7 +783,7 @@
         "devjournal",
         "programming"
       ],
-      "score": 68
+      "score": 71
     },
     {
       "id": "devto-5426459",
@@ -519,28 +801,12 @@
         "opensource",
         "yearinreview"
       ],
-      "score": 67
-    },
-    {
-      "id": "hn-51136895",
-      "title": "Bliss lies on the other side of boredom",
-      "summary": "Trending on Hacker News (132 points, 14 comments).",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@saikatsg",
-      "category": "software",
-      "publishedAt": "2026-12-31T18:36:08Z",
-      "tags": [
-        "SOFTWARE",
-        "132 pts"
-      ],
-      "score": 67
+      "score": 71
     },
     {
       "id": "hn-51136885",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "Trending on Hacker News (869 points, 220 comments).",
+      "summary": "Trending on Hacker News (1026 points, 258 comments).",
       "url": "https://river.ai/river-1-base",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -549,7 +815,7 @@
       "publishedAt": "2026-12-31T18:35:42Z",
       "tags": [
         "SOFTWARE",
-        "869 pts"
+        "1026 pts"
       ],
       "score": 100
     },
@@ -566,7 +832,7 @@
       "tags": [
         "AI"
       ],
-      "score": 88
+      "score": 80
     },
     {
       "id": "techcrunch-1526704250",
@@ -581,7 +847,25 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 84
+      "score": 76
+    },
+    {
+      "id": "devto-5405865",
+      "title": "Stop Writing New Year's Dev Resolutions — Run a 30-Minute Career Post-Mortem Instead",
+      "summary": "New Year's resolutions fail because they ignore how your year actually broke down. Use this 30-minute blameless post-mortem template to diagnose 2026 and fix one real bottleneck in 2027.",
+      "url": "https://dev.to/necoz/stop-writing-new-years-dev-resolutions-run-a-30-minute-career-post-mortem-instead-2kbp",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq9b5mczbp53bwtsn6sgf.png",
+      "source": "DEV Community",
+      "author": "𝗝𝗼𝗵𝗻",
+      "category": "software",
+      "publishedAt": "2026-12-31T17:30:00Z",
+      "tags": [
+        "career",
+        "productivity",
+        "discuss",
+        "learning"
+      ],
+      "score": 59
     },
     {
       "id": "devto-5350250",
@@ -599,7 +883,7 @@
         "discuss",
         "devchallenge"
       ],
-      "score": 80
+      "score": 89
     },
     {
       "id": "snapi-41636",
@@ -618,22 +902,6 @@
       "score": 72
     },
     {
-      "id": "hn-51134890",
-      "title": "Claude Sift Beacon Evidence",
-      "summary": "Trending on Hacker News (906 points, 608 comments).",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@saaaaaam",
-      "category": "ai",
-      "publishedAt": "2026-12-31T16:22:24Z",
-      "tags": [
-        "AI",
-        "906 pts"
-      ],
-      "score": 100
-    },
-    {
       "id": "techcrunch-567063103",
       "title": "The next wave of fusion power startups promises to do it cheaper and faster",
       "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
@@ -646,7 +914,7 @@
       "tags": [
         "AI"
       ],
-      "score": 80
+      "score": 72
     },
     {
       "id": "devto-5425819",
@@ -663,7 +931,7 @@
         "discuss",
         "startup"
       ],
-      "score": 75
+      "score": 77
     },
     {
       "id": "techcrunch-506218476",
@@ -678,7 +946,7 @@
       "tags": [
         "AI"
       ],
-      "score": 76
+      "score": 68
     },
     {
       "id": "snapi-41635",
@@ -697,22 +965,6 @@
       "score": 69
     },
     {
-      "id": "hn-51133521",
-      "title": "Home Assistant, beyond the light switch",
-      "summary": "Trending on Hacker News (177 points, 92 comments).",
-      "url": "https://dr-knz.net/ha/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@knz42",
-      "category": "software",
-      "publishedAt": "2026-12-31T14:51:14Z",
-      "tags": [
-        "SOFTWARE",
-        "177 pts"
-      ],
-      "score": 75
-    },
-    {
       "id": "arstechnica-1200492284",
       "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
       "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
@@ -725,7 +977,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 96
+      "score": 76
     },
     {
       "id": "theverge-403123268",
@@ -740,7 +992,7 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 72
     },
     {
       "id": "arstechnica-2089937411",
@@ -755,7 +1007,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 92
+      "score": 72
     },
     {
       "id": "theverge-591645861",
@@ -770,7 +1022,7 @@
       "tags": [
         "AI"
       ],
-      "score": 88
+      "score": 68
     },
     {
       "id": "theverge-1581581390",
@@ -785,7 +1037,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 84
+      "score": 64
     },
     {
       "id": "mittr-2005897203",
@@ -831,7 +1083,7 @@
         "devchallenge",
         "newyearchallenge"
       ],
-      "score": 78
+      "score": 80
     },
     {
       "id": "snapi-41634",
@@ -881,7 +1133,7 @@
         "discuss",
         "startup"
       ],
-      "score": 72
+      "score": 75
     },
     {
       "id": "bbc-744052271",
@@ -911,7 +1163,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 80
+      "score": 60
     },
     {
       "id": "arstechnica-285045493",
@@ -926,7 +1178,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 88
+      "score": 68
     },
     {
       "id": "arstechnica-713629321",
@@ -941,25 +1193,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 84
-    },
-    {
-      "id": "devto-5169133",
-      "title": "Embracing the Delulu in 2027",
-      "summary": "\"Jen, are you out of your mind??\" Most of the time, the answer to that is \"yes, yes I am.\" In this,...",
-      "url": "https://dev.to/heraistudio/embracing-the-delulu-in-2027-n7h",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdd41jvowwtp4odlb4cn1.jpg",
-      "source": "DEV Community",
-      "author": "Jen Looper",
-      "category": "software",
-      "publishedAt": "2026-12-30T19:34:45Z",
-      "tags": [
-        "career",
-        "motivation",
-        "newyearchallenge",
-        "devchallenge"
-      ],
-      "score": 56
+      "score": 64
     },
     {
       "id": "techcrunch-1694342822",
@@ -974,22 +1208,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 72
-    },
-    {
-      "id": "theverge-1227197412",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. T…",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Richard Lawler",
-      "category": "gadgets",
-      "publishedAt": "2026-12-30T18:25:25.000Z",
-      "tags": [
-        "GADGETS"
-      ],
-      "score": 76
+      "score": 64
     },
     {
       "id": "bbc-1621885105",
@@ -1037,7 +1256,7 @@
       "tags": [
         "SECURITY"
       ],
-      "score": 68
+      "score": 60
     },
     {
       "id": "techcrunch-317121989",
@@ -1052,7 +1271,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 64
+      "score": 56
     },
     {
       "id": "techcrunch-1981947251",
@@ -1067,7 +1286,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 60
+      "score": 52
     },
     {
       "id": "bbc-1985829827",
@@ -1085,81 +1304,6 @@
       "score": 84
     },
     {
-      "id": "techcrunch-1981956599",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Amanda Silberling",
-      "category": "ai",
-      "publishedAt": "2026-12-30T15:27:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 56
-    },
-    {
-      "id": "theverge-1031799854",
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on…",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Emma Roth",
-      "category": "gadgets",
-      "publishedAt": "2026-12-30T15:23:46.000Z",
-      "tags": [
-        "GADGETS"
-      ],
-      "score": 72
-    },
-    {
-      "id": "techcrunch-1621134884",
-      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
-      "image": "https://images.unsplash.com/photo-1764705618971-bf125023ac6e?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Julie Bort",
-      "category": "startups",
-      "publishedAt": "2026-12-30T15:00:00.000Z",
-      "tags": [
-        "STARTUPS"
-      ],
-      "score": 52
-    },
-    {
-      "id": "theverge-923770395",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is worki…",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Jess Weatherbed",
-      "category": "ai",
-      "publishedAt": "2026-12-30T14:28:47.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 68
-    },
-    {
-      "id": "theverge-1606149413",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'…",
-      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Sheena Vasani",
-      "category": "ai",
-      "publishedAt": "2026-12-30T14:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 64
-    },
-    {
       "id": "arstechnica-1109444683",
       "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
       "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
@@ -1171,21 +1315,6 @@
       "publishedAt": "2026-12-30T13:00:27.000Z",
       "tags": [
         "SOFTWARE"
-      ],
-      "score": 80
-    },
-    {
-      "id": "theverge-1797386370",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has investe…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "author": "Elizabeth Lopatto",
-      "category": "ai",
-      "publishedAt": "2026-12-30T13:00:00.000Z",
-      "tags": [
-        "AI"
       ],
       "score": 60
     },
@@ -1202,7 +1331,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 76
+      "score": 56
     },
     {
       "id": "bbc-409058724",
@@ -1283,6 +1412,22 @@
       "score": 80
     },
     {
+      "id": "hn-51114427",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "summary": "Trending on Hacker News (167 points, 73 comments).",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@1659447091",
+      "category": "software",
+      "publishedAt": "2026-12-30T04:35:53Z",
+      "tags": [
+        "SOFTWARE",
+        "167 pts"
+      ],
+      "score": 73
+    },
+    {
       "id": "arstechnica-404261090",
       "title": "Politics overrules personal experience: partisanship and antidepressants",
       "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
@@ -1295,122 +1440,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 72
-    },
-    {
-      "id": "devto-5223230",
-      "title": "My AI agent said it cleared two queues. It never made the call.",
-      "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
-      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png",
-      "source": "DEV Community",
-      "author": "Sarvar Nadaf",
-      "category": "ai",
-      "publishedAt": "2026-12-29T18:22:09Z",
-      "tags": [
-        "ai",
-        "aws",
-        "devops",
-        "discuss"
-      ],
-      "score": 63
-    },
-    {
-      "id": "arstechnica-42496111",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
-      "source": "Ars Technica",
-      "author": "Jennifer Ouellette",
-      "category": "software",
-      "publishedAt": "2026-12-29T18:10:01.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 68
-    },
-    {
-      "id": "hn-51104900",
-      "title": "Nice Plaintext Formats",
-      "summary": "Trending on Hacker News (133 points, 67 comments).",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@zdw",
-      "category": "software",
-      "publishedAt": "2026-12-29T15:18:35Z",
-      "tags": [
-        "SOFTWARE",
-        "133 pts"
-      ],
-      "score": 67
-    },
-    {
-      "id": "devto-5405716",
-      "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
-      "summary": "nvdriver is an MIT-licensed Rust kernel driver for NVIDIA GPUs. In early alpha it serves Gemma 4 E2B on a 4 GB laptop GPU at 96% of the speed of NVIDIA's production driver.",
-      "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fnvdriver-gtx1650-gemma4%2Fmain%2Fdevto-cover.d7c1b195.jpg",
-      "source": "DEV Community",
-      "author": "xbill",
-      "category": "gadgets",
-      "publishedAt": "2026-12-29T14:11:01Z",
-      "tags": [
-        "gemma",
-        "nvidia",
-        "rust",
-        "llamacpp"
-      ],
-      "score": 55
-    },
-    {
-      "id": "arstechnica-95086471",
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
-      "source": "Ars Technica",
-      "author": "Beth Mole",
-      "category": "software",
-      "publishedAt": "2026-12-29T13:00:18.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 64
-    },
-    {
-      "id": "devto-5404602",
-      "title": "CI/CD is underrated",
-      "summary": "Every CI/CD pipeline runs. Few are really optimized. 15-minute workflows that could take 3, runners...",
-      "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmwlp5t2wov5o9kptq0xn.webp",
-      "source": "DEV Community",
-      "author": "Thomas Bonnet",
-      "category": "software",
-      "publishedAt": "2026-12-29T12:15:15Z",
-      "tags": [
-        "devops",
-        "github",
-        "cicd",
-        "productivity"
-      ],
-      "score": 77
-    },
-    {
-      "id": "arstechnica-296600377",
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
-      "source": "Ars Technica",
-      "author": "Jennifer Ouellette",
-      "category": "software",
-      "publishedAt": "2026-12-29T12:00:15.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 60
+      "score": 52
     },
     {
       "id": "mittr-667353659",
@@ -1456,36 +1486,6 @@
         "SPACE"
       ],
       "score": 76
-    },
-    {
-      "id": "arstechnica-1013358278",
-      "title": "Trump's attempts to prop up coal aren't working",
-      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
-      "source": "Ars Technica",
-      "author": "John Timmer",
-      "category": "software",
-      "publishedAt": "2026-12-28T21:06:04.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 56
-    },
-    {
-      "id": "arstechnica-312323386",
-      "title": "Scientists turned fish cells into lasers",
-      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
-      "source": "Ars Technica",
-      "author": "Jennifer Ouellette",
-      "category": "software",
-      "publishedAt": "2026-12-28T19:35:02.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 52
     },
     {
       "id": "mittr-1885617503",
