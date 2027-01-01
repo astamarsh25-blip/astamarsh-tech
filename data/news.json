@@ -1,8 +1,331 @@
 {
-  "generatedAt": "2027-01-01T02:27:28.045Z",
+  "generatedAt": "2027-01-01T10:42:16.401Z",
   "source": "github-actions-auto-collector",
   "count": 100,
   "articles": [
+    {
+      "id": "wired-375744473",
+      "title": "The 17 Best EVs Coming in 2027",
+      "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+      "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
+      "image": "https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/master/pass/120926-Best%20EV%2027.jpg",
+      "source": "Wired",
+      "author": "Jeremy White",
+      "category": "ai",
+      "publishedAt": "2027-01-01T10:30:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 96
+    },
+    {
+      "id": "wired-1147452474",
+      "title": "How to Start (and Keep) a Healthy Habit (2027)",
+      "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+      "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+      "image": "https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg",
+      "source": "Wired",
+      "author": "Scott Gilbertson",
+      "category": "ai",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 92
+    },
+    {
+      "id": "mittr-2035964549",
+      "title": "Until breathing feels good",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter t…",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "MIT Tech Review",
+      "author": "Rich Larson",
+      "category": "ai",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 96
+    },
+    {
+      "id": "hn-51143884",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "summary": "Trending on Hacker News (329 points, 76 comments).",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@aiunpacks",
+      "category": "software",
+      "publishedAt": "2027-01-01T07:21:10Z",
+      "tags": [
+        "SOFTWARE",
+        "329 pts"
+      ],
+      "score": 100
+    },
+    {
+      "id": "snapi-41642",
+      "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
+      "summary": "The Italian financial markets regulator CONSOB has resumed its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio following a 15-day suspension. In a 30 December announcement, ICEYE confir…",
+      "url": "https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Resumes-Review-of-ICEYEs-2-Billion-Euro-Avio-Takeover-Bid.webp",
+      "source": "European Spaceflight",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2027-01-01T06:00:51Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 90
+    },
+    {
+      "id": "wired-1593357012",
+      "title": "50% Off DoorDash Promo Code | January 2027",
+      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+      "url": "https://www.wired.com/story/doordash-promo-code/",
+      "image": "https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg",
+      "source": "Wired",
+      "author": "Molly Higgins",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 88
+    },
+    {
+      "id": "wired-882597350",
+      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "source": "Wired",
+      "author": "Molly Higgins",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 84
+    },
+    {
+      "id": "wired-585091750",
+      "title": "Peacock Promo Codes: 40% Off January 2027",
+      "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+      "url": "https://www.wired.com/story/peacock-promo-code/",
+      "image": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
+      "source": "Wired",
+      "author": "Molly Higgins",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 80
+    },
+    {
+      "id": "wired-676789638",
+      "title": "TurboTax Full Service Coupons This January 2027",
+      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+      "url": "https://www.wired.com/story/turbotax-coupon/",
+      "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+      "source": "Wired",
+      "author": "Molly Higgins",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 76
+    },
+    {
+      "id": "wired-1351446452",
+      "title": "Disney Plus Discount Codes: 52% Off January 2027",
+      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
+      "source": "Wired",
+      "author": "Molly Higgins",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 72
+    },
+    {
+      "id": "wired-190577014",
+      "title": "Columbia Promo Codes: 15% Off | January 2027",
+      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+      "url": "https://www.wired.com/story/columbia-promo-code/",
+      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "source": "Wired",
+      "author": "Boutayna Chokrane",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 68
+    },
+    {
+      "id": "wired-846300651",
+      "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+      "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+      "url": "https://www.wired.com/story/google-workspace-promo-code/",
+      "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
+      "source": "Wired",
+      "author": "Luke Larsen",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 64
+    },
+    {
+      "id": "wired-469209693",
+      "title": "Paramount+ Coupon Codes and Deals for January 2027",
+      "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+      "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
+      "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
+      "source": "Wired",
+      "author": "Molly Higgins",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 60
+    },
+    {
+      "id": "wired-1291027292",
+      "title": "B&H Photo Promo Codes and Deals This January 2027",
+      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+      "url": "https://www.wired.com/story/bh-photo-coupon/",
+      "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
+      "source": "Wired",
+      "author": "Gear Team",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 56
+    },
+    {
+      "id": "wired-88681916",
+      "title": "Chewy Promo Codes: 50% Off January 2027",
+      "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
+      "url": "https://www.wired.com/story/chewy-promo-code/",
+      "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+      "source": "Wired",
+      "author": "Molly Higgins",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 52
+    },
+    {
+      "id": "hn-51143406",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "summary": "Trending on Hacker News (177 points, 43 comments).",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@Jimmc414",
+      "category": "software",
+      "publishedAt": "2027-01-01T05:54:22Z",
+      "tags": [
+        "SOFTWARE",
+        "177 pts"
+      ],
+      "score": 75
+    },
+    {
+      "id": "snapi-41640",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinati…",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg",
+      "source": "NASA",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2027-01-01T05:05:00Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 87
+    },
+    {
+      "id": "snapi-41641",
+      "title": "2027 and Still Counting",
+      "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg",
+      "source": "NASA",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2027-01-01T05:00:00Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 84
+    },
+    {
+      "id": "snapi-41639",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leade…",
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+      "source": "NASA",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2027-01-01T03:02:03Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 81
+    },
+    {
+      "id": "devto-5423072",
+      "title": "I Turned 102 DEV Posts Into an Interactive Chinese Handscroll. The Last Page Is Yours.",
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "url": "https://dev.to/xulingfeng/i-turned-102-dev-posts-into-an-interactive-chinese-handscroll-the-last-page-is-yours-460b",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkjwznhl2dd8mfsnfkbzm.png",
+      "source": "DEV Community",
+      "author": "xulingfeng",
+      "category": "software",
+      "publishedAt": "2027-01-01T02:15:04Z",
+      "tags": [
+        "devchallenge",
+        "newyearchallenge"
+      ],
+      "score": 70
+    },
+    {
+      "id": "hn-51141224",
+      "title": "Keeping SSH keys off my laptop",
+      "summary": "Trending on Hacker News (126 points, 36 comments).",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@taubek",
+      "category": "gadgets",
+      "publishedAt": "2027-01-01T01:13:03Z",
+      "tags": [
+        "GADGETS",
+        "126 pts"
+      ],
+      "score": 66
+    },
     {
       "id": "techcrunch-50203084",
       "title": "The government squeezes in one more startup stake before 2027",
@@ -17,22 +340,6 @@
         "AI"
       ],
       "score": 96
-    },
-    {
-      "id": "hn-51140369",
-      "title": "What Do People Do All Day?",
-      "summary": "Trending on Hacker News (197 points, 146 comments).",
-      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@todsacerdoti",
-      "category": "software",
-      "publishedAt": "2026-12-31T23:45:18Z",
-      "tags": [
-        "SOFTWARE",
-        "197 pts"
-      ],
-      "score": 78
     },
     {
       "id": "devto-5427652",
@@ -50,7 +357,23 @@
         "discuss",
         "devjournal"
       ],
-      "score": 55
+      "score": 61
+    },
+    {
+      "id": "hn-51139625",
+      "title": "Open Problems in History",
+      "summary": "Trending on Hacker News (172 points, 48 comments).",
+      "url": "https://historyproblems.com/about",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@whythismatters",
+      "category": "software",
+      "publishedAt": "2026-12-31T22:28:34Z",
+      "tags": [
+        "SOFTWARE",
+        "172 pts"
+      ],
+      "score": 74
     },
     {
       "id": "snapi-41638",
@@ -66,44 +389,12 @@
         "Space",
         "Science"
       ],
-      "score": 90
-    },
-    {
-      "id": "hn-51139415",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "summary": "Trending on Hacker News (133 points, 96 comments).",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@EA-3167",
-      "category": "ai",
-      "publishedAt": "2026-12-31T22:05:10Z",
-      "tags": [
-        "AI",
-        "133 pts"
-      ],
-      "score": 67
-    },
-    {
-      "id": "hn-51139180",
-      "title": "Fil-C Forks",
-      "summary": "Trending on Hacker News (96 points, 3 comments).",
-      "url": "https://fil-c.org/forks",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@pizlonator",
-      "category": "software",
-      "publishedAt": "2026-12-31T21:41:33Z",
-      "tags": [
-        "SOFTWARE",
-        "96 pts"
-      ],
-      "score": 61
+      "score": 78
     },
     {
       "id": "hn-51138528",
       "title": "Grok 5",
-      "summary": "Trending on Hacker News (717 points, 517 comments).",
+      "summary": "Trending on Hacker News (1008 points, 697 comments).",
       "url": "https://spacexsi.com/news/grok-5",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -112,7 +403,7 @@
       "publishedAt": "2026-12-31T20:43:39Z",
       "tags": [
         "SOFTWARE",
-        "717 pts"
+        "1008 pts"
       ],
       "score": 100
     },
@@ -130,7 +421,7 @@
         "Space",
         "Science"
       ],
-      "score": 87
+      "score": 75
     },
     {
       "id": "techcrunch-1993879278",
@@ -163,20 +454,36 @@
       "score": 96
     },
     {
-      "id": "hn-51137522",
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "summary": "Trending on Hacker News (98 points, 19 comments).",
-      "url": "https://orlp.net/blog/anchorsort/",
+      "id": "hn-51137492",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "summary": "Trending on Hacker News (551 points, 105 comments).",
+      "url": "https://thelastshelf.org/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
-      "author": "@frabjoused",
+      "author": "@rzk",
       "category": "software",
-      "publishedAt": "2026-12-31T19:20:25Z",
+      "publishedAt": "2026-12-31T19:19:02Z",
       "tags": [
         "SOFTWARE",
-        "98 pts"
+        "551 pts"
       ],
-      "score": 61
+      "score": 100
+    },
+    {
+      "id": "hn-51137210",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "summary": "Trending on Hacker News (142 points, 138 comments).",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@holler",
+      "category": "software",
+      "publishedAt": "2026-12-31T19:00:02Z",
+      "tags": [
+        "SOFTWARE",
+        "142 pts"
+      ],
+      "score": 69
     },
     {
       "id": "devto-5426541",
@@ -194,12 +501,46 @@
         "devjournal",
         "programming"
       ],
-      "score": 64
+      "score": 68
+    },
+    {
+      "id": "devto-5426459",
+      "title": "Happy New Year 2027 ☕ A Thank You, a Story and a Request to The Startup Cafe",
+      "summary": "Happy New Year, everyone! 🎉 It's the last day of 2026, and I didn't want to close the year with a...",
+      "url": "https://dev.to/startupcafe/happy-new-year-2027-a-thank-you-a-story-and-a-request-to-the-startup-cafe-1idd",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv0ujnjeocjujdtky16cx.png",
+      "source": "DEV Community",
+      "author": "Hanzla Baig",
+      "category": "startups",
+      "publishedAt": "2026-12-31T18:36:12Z",
+      "tags": [
+        "discuss",
+        "startup",
+        "opensource",
+        "yearinreview"
+      ],
+      "score": 67
+    },
+    {
+      "id": "hn-51136895",
+      "title": "Bliss lies on the other side of boredom",
+      "summary": "Trending on Hacker News (132 points, 14 comments).",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@saikatsg",
+      "category": "software",
+      "publishedAt": "2026-12-31T18:36:08Z",
+      "tags": [
+        "SOFTWARE",
+        "132 pts"
+      ],
+      "score": 67
     },
     {
       "id": "hn-51136885",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "Trending on Hacker News (603 points, 147 comments).",
+      "summary": "Trending on Hacker News (869 points, 220 comments).",
       "url": "https://river.ai/river-1-base",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -208,7 +549,7 @@
       "publishedAt": "2026-12-31T18:35:42Z",
       "tags": [
         "SOFTWARE",
-        "603 pts"
+        "869 pts"
       ],
       "score": 100
     },
@@ -258,7 +599,7 @@
         "discuss",
         "devchallenge"
       ],
-      "score": 72
+      "score": 80
     },
     {
       "id": "snapi-41636",
@@ -274,28 +615,12 @@
         "Space",
         "Science"
       ],
-      "score": 84
-    },
-    {
-      "id": "hn-51135159",
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "summary": "Trending on Hacker News (153 points, 48 comments).",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@SJMG",
-      "category": "software",
-      "publishedAt": "2026-12-31T16:39:45Z",
-      "tags": [
-        "SOFTWARE",
-        "153 pts"
-      ],
-      "score": 71
+      "score": 72
     },
     {
       "id": "hn-51134890",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "Trending on Hacker News (679 points, 537 comments).",
+      "summary": "Trending on Hacker News (906 points, 608 comments).",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -304,7 +629,7 @@
       "publishedAt": "2026-12-31T16:22:24Z",
       "tags": [
         "AI",
-        "679 pts"
+        "906 pts"
       ],
       "score": 100
     },
@@ -338,7 +663,7 @@
         "discuss",
         "startup"
       ],
-      "score": 71
+      "score": 75
     },
     {
       "id": "techcrunch-506218476",
@@ -369,55 +694,23 @@
         "Space",
         "Science"
       ],
-      "score": 81
+      "score": 69
     },
     {
-      "id": "hn-51133672",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "summary": "Trending on Hacker News (1321 points, 470 comments).",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "id": "hn-51133521",
+      "title": "Home Assistant, beyond the light switch",
+      "summary": "Trending on Hacker News (177 points, 92 comments).",
+      "url": "https://dr-knz.net/ha/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
-      "author": "@ff00rr",
+      "author": "@knz42",
       "category": "software",
-      "publishedAt": "2026-12-31T15:01:25Z",
+      "publishedAt": "2026-12-31T14:51:14Z",
       "tags": [
         "SOFTWARE",
-        "1321 pts"
-      ],
-      "score": 100
-    },
-    {
-      "id": "hn-51133629",
-      "title": "Niri 26.12 Released",
-      "summary": "Trending on Hacker News (180 points, 80 comments).",
-      "url": "https://lwn.net/Articles/1117144/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@ndr",
-      "category": "software",
-      "publishedAt": "2026-12-31T14:58:42Z",
-      "tags": [
-        "SOFTWARE",
-        "180 pts"
+        "177 pts"
       ],
       "score": 75
-    },
-    {
-      "id": "hn-51132881",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "summary": "Trending on Hacker News (252 points, 148 comments).",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@nwcs",
-      "category": "software",
-      "publishedAt": "2026-12-31T14:04:36Z",
-      "tags": [
-        "SOFTWARE",
-        "252 pts"
-      ],
-      "score": 87
     },
     {
       "id": "arstechnica-1200492284",
@@ -448,22 +741,6 @@
         "AI"
       ],
       "score": 92
-    },
-    {
-      "id": "hn-51131787",
-      "title": "Performance Prompts",
-      "summary": "Trending on Hacker News (316 points, 56 comments).",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@mfrw",
-      "category": "software",
-      "publishedAt": "2026-12-31T12:15:39Z",
-      "tags": [
-        "SOFTWARE",
-        "316 pts"
-      ],
-      "score": 98
     },
     {
       "id": "arstechnica-2089937411",
@@ -511,156 +788,6 @@
       "score": 84
     },
     {
-      "id": "wired-1014463263",
-      "title": "6 App Settings I Changed for a Better New Year",
-      "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-      "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-      "image": "https://media.wired.com/photos/6b287cd6b7285d6da8c1fe13/master/pass/GettyImages-2304112659.jpg",
-      "source": "Wired",
-      "author": "Reece Rogers",
-      "category": "ai",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 96
-    },
-    {
-      "id": "wired-84497815",
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-      "url": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-      "image": "https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG",
-      "source": "Wired",
-      "author": "Henri Robbins",
-      "category": "ai",
-      "publishedAt": "2026-12-31T11:30:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 92
-    },
-    {
-      "id": "wired-1354801495",
-      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-      "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
-      "url": "https://www.wired.com/story/best-air-purifiers/",
-      "image": "https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/master/pass/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg",
-      "source": "Wired",
-      "author": "Molly Higgins",
-      "category": "ai",
-      "publishedAt": "2026-12-31T11:30:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 88
-    },
-    {
-      "id": "wired-2016271572",
-      "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-      "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
-      "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
-      "image": "https://media.wired.com/photos/6b2b5d86b3c79f39b85df57b/master/pass/Review--Sennheiser-Momentum-True-Wireless-5.jpg",
-      "source": "Wired",
-      "author": "Chris Haslam",
-      "category": "ai",
-      "publishedAt": "2026-12-31T11:15:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 84
-    },
-    {
-      "id": "wired-2006750009",
-      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
-      "source": "Wired",
-      "author": "Reece Rogers",
-      "category": "ai",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 80
-    },
-    {
-      "id": "wired-1269068993",
-      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-      "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
-      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-      "image": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
-      "source": "Wired",
-      "author": "Kate Knibbs",
-      "category": "ai",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 76
-    },
-    {
-      "id": "wired-163292479",
-      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-      "image": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg",
-      "source": "Wired",
-      "author": "Joshua Winowiecki",
-      "category": "ai",
-      "publishedAt": "2026-12-31T10:30:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 72
-    },
-    {
-      "id": "wired-809460821",
-      "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
-      "summary": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
-      "url": "https://www.wired.com/gallery/best-travel-cameras/",
-      "image": "https://media.wired.com/photos/68c1e7369f996c85f0188f7a/master/pass/The%207%20Best%20Travel%20Cameras.png",
-      "source": "Wired",
-      "author": "Scott Gilbertson",
-      "category": "ai",
-      "publishedAt": "2026-12-31T10:15:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 68
-    },
-    {
-      "id": "wired-339130536",
-      "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
-      "summary": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
-      "url": "https://www.wired.com/gallery/best-mobile-phone-carrier/",
-      "image": "https://media.wired.com/photos/6b2b0958deb647a04e7d6006/master/pass/GettyImages-1473875390.jpg",
-      "source": "Wired",
-      "author": "Les Shu",
-      "category": "ai",
-      "publishedAt": "2026-12-31T10:01:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 64
-    },
-    {
-      "id": "wired-39602292",
-      "title": "The QR Code Backlash Is Back",
-      "summary": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
-      "url": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
-      "image": "https://media.wired.com/photos/6b29a658556785a753a0f695/master/pass/Security_QRCodeBacklash.gif",
-      "source": "Wired",
-      "author": "Kate O'Flaherty",
-      "category": "security",
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "tags": [
-        "SECURITY"
-      ],
-      "score": 60
-    },
-    {
       "id": "mittr-2005897203",
       "title": "How Copenhagen charts a path forward for clean shipping",
       "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, a…",
@@ -673,7 +800,7 @@
       "tags": [
         "AI"
       ],
-      "score": 96
+      "score": 92
     },
     {
       "id": "bbc-977082806",
@@ -720,7 +847,7 @@
         "Space",
         "Science"
       ],
-      "score": 78
+      "score": 66
     },
     {
       "id": "snapi-41632",
@@ -736,23 +863,7 @@
         "Space",
         "Science"
       ],
-      "score": 75
-    },
-    {
-      "id": "snapi-41633",
-      "title": "Counting Down to 2027: One",
-      "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg",
-      "source": "NASA",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-31T05:00:00Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 72
+      "score": 63
     },
     {
       "id": "devto-5416852",
@@ -770,7 +881,7 @@
         "discuss",
         "startup"
       ],
-      "score": 70
+      "score": 72
     },
     {
       "id": "bbc-744052271",
@@ -818,22 +929,6 @@
       "score": 88
     },
     {
-      "id": "snapi-41631",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition o…",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg",
-      "source": "NASA",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-30T20:20:27Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 69
-    },
-    {
       "id": "arstechnica-713629321",
       "title": "The Trump Administration doesn't have a science policy; it has four",
       "summary": "The administration's approach to science is even more confused than it needs to be.",
@@ -865,38 +960,6 @@
         "devchallenge"
       ],
       "score": 56
-    },
-    {
-      "id": "snapi-41630",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test vers…",
-      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-      "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg",
-      "source": "NASA",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-30T19:21:39Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 66
-    },
-    {
-      "id": "snapi-41629",
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environme…",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png",
-      "source": "NASA",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-30T19:07:59Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 63
     },
     {
       "id": "techcrunch-1694342822",
@@ -959,7 +1022,7 @@
         "cli",
         "ai"
       ],
-      "score": 78
+      "score": 79
     },
     {
       "id": "techcrunch-1013436062",
@@ -1082,24 +1145,6 @@
       "score": 68
     },
     {
-      "id": "devto-5405722",
-      "title": "A Rust GPU Driver Against NVIDIA's Own: Gemma 4 on an RTX 3050, Side by Side",
-      "summary": "nvdriver, a clean-room Rust kernel driver, served Gemma 4 E2B at the same speed as NVIDIA's own driver on an RTX 3050, with identical answers. One llama.cpp flag added 12% on both. A memory clock offset added 3%.",
-      "url": "https://dev.to/gde/a-rust-gpu-driver-against-nvidias-own-gemma-4-on-an-rtx-3050-side-by-side-57lj",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fnvdriver-rtx3050-gemma4%2Fmain%2Fdevto-cover.0ced49be.jpg",
-      "source": "DEV Community",
-      "author": "xbill",
-      "category": "gadgets",
-      "publishedAt": "2026-12-30T14:03:27Z",
-      "tags": [
-        "gemma",
-        "nvidia",
-        "rust",
-        "llamacpp"
-      ],
-      "score": 55
-    },
-    {
       "id": "theverge-1606149413",
       "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
       "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'…",
@@ -1160,36 +1205,6 @@
       "score": 76
     },
     {
-      "id": "wired-373547072",
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-      "image": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
-      "source": "Wired",
-      "author": "Nathaniel Janowitz",
-      "category": "ai",
-      "publishedAt": "2026-12-30T11:30:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 56
-    },
-    {
-      "id": "wired-892676542",
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
-      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
-      "source": "Wired",
-      "author": "Molly Higgins",
-      "category": "ai",
-      "publishedAt": "2026-12-30T11:30:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 52
-    },
-    {
       "id": "bbc-409058724",
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
@@ -1217,7 +1232,7 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 88
     },
     {
       "id": "mittr-15071006",
@@ -1232,7 +1247,7 @@
       "tags": [
         "AI"
       ],
-      "score": 88
+      "score": 84
     },
     {
       "id": "mittr-682989320",
@@ -1247,7 +1262,7 @@
       "tags": [
         "AI"
       ],
-      "score": 84
+      "score": 80
     },
     {
       "id": "devto-5411077",
@@ -1265,7 +1280,7 @@
         "showdev",
         "programming"
       ],
-      "score": 79
+      "score": 80
     },
     {
       "id": "arstechnica-404261090",
@@ -1316,6 +1331,22 @@
       "score": 68
     },
     {
+      "id": "hn-51104900",
+      "title": "Nice Plaintext Formats",
+      "summary": "Trending on Hacker News (133 points, 67 comments).",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@zdw",
+      "category": "software",
+      "publishedAt": "2026-12-29T15:18:35Z",
+      "tags": [
+        "SOFTWARE",
+        "133 pts"
+      ],
+      "score": 67
+    },
+    {
       "id": "devto-5405716",
       "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
       "summary": "nvdriver is an MIT-licensed Rust kernel driver for NVIDIA GPUs. In early alpha it serves Gemma 4 E2B on a 4 GB laptop GPU at 96% of the speed of NVIDIA's production driver.",
@@ -1364,7 +1395,7 @@
         "cicd",
         "productivity"
       ],
-      "score": 74
+      "score": 77
     },
     {
       "id": "arstechnica-296600377",
@@ -1394,7 +1425,7 @@
       "tags": [
         "AI"
       ],
-      "score": 80
+      "score": 76
     },
     {
       "id": "mittr-1132658335",
@@ -1409,25 +1440,7 @@
       "tags": [
         "SECURITY"
       ],
-      "score": 76
-    },
-    {
-      "id": "devto-5400892",
-      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
-      "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot. TL;DR:...",
-      "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif",
-      "source": "DEV Community",
-      "author": "Earl Grey",
-      "category": "space",
-      "publishedAt": "2026-12-29T04:30:25Z",
-      "tags": [
-        "ai",
-        "community",
-        "discuss",
-        "buildinpublic"
-      ],
-      "score": 81
+      "score": 72
     },
     {
       "id": "bbc-458086921",
@@ -1487,7 +1500,7 @@
       "tags": [
         "AI"
       ],
-      "score": 72
+      "score": 68
     },
     {
       "id": "mittr-1944203102",
@@ -1502,7 +1515,7 @@
       "tags": [
         "SPACE"
       ],
-      "score": 68
+      "score": 64
     },
     {
       "id": "bbc-1751744781",
@@ -1548,21 +1561,6 @@
         "AI"
       ],
       "score": 64
-    },
-    {
-      "id": "bbc-1940693968",
-      "title": "China warns of global economic chaos over US chip law",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-      "source": "BBC Tech",
-      "author": "",
-      "category": "gadgets",
-      "publishedAt": "2026-12-25T14:01:20.000Z",
-      "tags": [
-        "GADGETS"
-      ],
-      "score": 60
     }
   ]
 }
