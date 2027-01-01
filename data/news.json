@@ -1,12 +1,109 @@
 {
-  "generatedAt": "2026-12-31T21:48:16.661Z",
+  "generatedAt": "2027-01-01T02:27:28.045Z",
   "source": "github-actions-auto-collector",
   "count": 100,
   "articles": [
     {
+      "id": "techcrunch-50203084",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "TechCrunch",
+      "author": "Connie Loizos",
+      "category": "ai",
+      "publishedAt": "2027-01-01T00:27:13.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 96
+    },
+    {
+      "id": "hn-51140369",
+      "title": "What Do People Do All Day?",
+      "summary": "Trending on Hacker News (197 points, 146 comments).",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@todsacerdoti",
+      "category": "software",
+      "publishedAt": "2026-12-31T23:45:18Z",
+      "tags": [
+        "SOFTWARE",
+        "197 pts"
+      ],
+      "score": 78
+    },
+    {
+      "id": "devto-5427652",
+      "title": "6 months in: thank you, DEV, and the over 10,000 of you",
+      "summary": "Day 2 of my 100 Days of DevOps series still has zero reactions. So do Days 3, 4, 5, 6 and 8. I'm...",
+      "url": "https://dev.to/ndcodes/6-months-in-thank-you-dev-and-the-over-10000-of-you-34dn",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx8xea41ddwc65nckj3g3.png",
+      "source": "DEV Community",
+      "author": "Nnamdi Felix Ibe",
+      "category": "software",
+      "publishedAt": "2026-12-31T22:41:25Z",
+      "tags": [
+        "community",
+        "beginners",
+        "discuss",
+        "devjournal"
+      ],
+      "score": 55
+    },
+    {
+      "id": "snapi-41638",
+      "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+      "summary": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,… The post Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December appeared first on NASASpaceFlight.com.",
+      "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3671.jpeg",
+      "source": "NASASpaceflight",
+      "author": "",
+      "category": "space",
+      "publishedAt": "2026-12-31T22:26:38Z",
+      "tags": [
+        "Space",
+        "Science"
+      ],
+      "score": 90
+    },
+    {
+      "id": "hn-51139415",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary": "Trending on Hacker News (133 points, 96 comments).",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@EA-3167",
+      "category": "ai",
+      "publishedAt": "2026-12-31T22:05:10Z",
+      "tags": [
+        "AI",
+        "133 pts"
+      ],
+      "score": 67
+    },
+    {
+      "id": "hn-51139180",
+      "title": "Fil-C Forks",
+      "summary": "Trending on Hacker News (96 points, 3 comments).",
+      "url": "https://fil-c.org/forks",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@pizlonator",
+      "category": "software",
+      "publishedAt": "2026-12-31T21:41:33Z",
+      "tags": [
+        "SOFTWARE",
+        "96 pts"
+      ],
+      "score": 61
+    },
+    {
       "id": "hn-51138528",
       "title": "Grok 5",
-      "summary": "Trending on Hacker News (244 points, 186 comments).",
+      "summary": "Trending on Hacker News (717 points, 517 comments).",
       "url": "https://spacexsi.com/news/grok-5",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -15,9 +112,9 @@
       "publishedAt": "2026-12-31T20:43:39Z",
       "tags": [
         "SOFTWARE",
-        "244 pts"
+        "717 pts"
       ],
-      "score": 86
+      "score": 100
     },
     {
       "id": "snapi-41637",
@@ -33,7 +130,7 @@
         "Space",
         "Science"
       ],
-      "score": 90
+      "score": 87
     },
     {
       "id": "techcrunch-1993879278",
@@ -48,7 +145,7 @@
       "tags": [
         "AI"
       ],
-      "score": 96
+      "score": 92
     },
     {
       "id": "theverge-332630502",
@@ -66,9 +163,43 @@
       "score": 96
     },
     {
+      "id": "hn-51137522",
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "summary": "Trending on Hacker News (98 points, 19 comments).",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@frabjoused",
+      "category": "software",
+      "publishedAt": "2026-12-31T19:20:25Z",
+      "tags": [
+        "SOFTWARE",
+        "98 pts"
+      ],
+      "score": 61
+    },
+    {
+      "id": "devto-5426541",
+      "title": "Monthly Dev Report: GRAND FINALE",
+      "summary": "Hey everyone! I bring you my development journey on what I have discovered, accomplishments for this...",
+      "url": "https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0vx1y603j3zbbbczgnv3.jpg",
+      "source": "DEV Community",
+      "author": "FrancisTRᴅᴇᴠ",
+      "category": "software",
+      "publishedAt": "2026-12-31T18:52:32Z",
+      "tags": [
+        "discuss",
+        "community",
+        "devjournal",
+        "programming"
+      ],
+      "score": 64
+    },
+    {
       "id": "hn-51136885",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "Trending on Hacker News (276 points, 60 comments).",
+      "summary": "Trending on Hacker News (603 points, 147 comments).",
       "url": "https://river.ai/river-1-base",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -77,9 +208,9 @@
       "publishedAt": "2026-12-31T18:35:42Z",
       "tags": [
         "SOFTWARE",
-        "276 pts"
+        "603 pts"
       ],
-      "score": 91
+      "score": 100
     },
     {
       "id": "techcrunch-1857571181",
@@ -94,7 +225,7 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 88
     },
     {
       "id": "techcrunch-1526704250",
@@ -109,23 +240,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 88
-    },
-    {
-      "id": "hn-51135759",
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
-      "summary": "Trending on Hacker News (391 points, 189 comments).",
-      "url": "https://awfulaitools.com/blog",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@ajbt200128",
-      "category": "software",
-      "publishedAt": "2026-12-31T17:22:05Z",
-      "tags": [
-        "SOFTWARE",
-        "391 pts"
-      ],
-      "score": 100
+      "score": 84
     },
     {
       "id": "devto-5350250",
@@ -143,7 +258,7 @@
         "discuss",
         "devchallenge"
       ],
-      "score": 68
+      "score": 72
     },
     {
       "id": "snapi-41636",
@@ -159,12 +274,28 @@
         "Space",
         "Science"
       ],
-      "score": 87
+      "score": 84
+    },
+    {
+      "id": "hn-51135159",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "summary": "Trending on Hacker News (153 points, 48 comments).",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@SJMG",
+      "category": "software",
+      "publishedAt": "2026-12-31T16:39:45Z",
+      "tags": [
+        "SOFTWARE",
+        "153 pts"
+      ],
+      "score": 71
     },
     {
       "id": "hn-51134890",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "Trending on Hacker News (450 points, 502 comments).",
+      "summary": "Trending on Hacker News (679 points, 537 comments).",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -173,7 +304,7 @@
       "publishedAt": "2026-12-31T16:22:24Z",
       "tags": [
         "AI",
-        "450 pts"
+        "679 pts"
       ],
       "score": 100
     },
@@ -190,7 +321,7 @@
       "tags": [
         "AI"
       ],
-      "score": 84
+      "score": 80
     },
     {
       "id": "devto-5425819",
@@ -207,7 +338,7 @@
         "discuss",
         "startup"
       ],
-      "score": 70
+      "score": 71
     },
     {
       "id": "techcrunch-506218476",
@@ -222,7 +353,7 @@
       "tags": [
         "AI"
       ],
-      "score": 80
+      "score": 76
     },
     {
       "id": "snapi-41635",
@@ -238,12 +369,12 @@
         "Space",
         "Science"
       ],
-      "score": 84
+      "score": 81
     },
     {
       "id": "hn-51133672",
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "summary": "Trending on Hacker News (1178 points, 412 comments).",
+      "summary": "Trending on Hacker News (1321 points, 470 comments).",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -252,14 +383,14 @@
       "publishedAt": "2026-12-31T15:01:25Z",
       "tags": [
         "SOFTWARE",
-        "1178 pts"
+        "1321 pts"
       ],
       "score": 100
     },
     {
       "id": "hn-51133629",
       "title": "Niri 26.12 Released",
-      "summary": "Trending on Hacker News (152 points, 73 comments).",
+      "summary": "Trending on Hacker News (180 points, 80 comments).",
       "url": "https://lwn.net/Articles/1117144/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -268,30 +399,14 @@
       "publishedAt": "2026-12-31T14:58:42Z",
       "tags": [
         "SOFTWARE",
-        "152 pts"
+        "180 pts"
       ],
-      "score": 70
-    },
-    {
-      "id": "hn-51133483",
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "summary": "Trending on Hacker News (354 points, 224 comments).",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@cainxinth",
-      "category": "software",
-      "publishedAt": "2026-12-31T14:48:13Z",
-      "tags": [
-        "SOFTWARE",
-        "354 pts"
-      ],
-      "score": 100
+      "score": 75
     },
     {
       "id": "hn-51132881",
       "title": "\"Good Enough\" Local Inference on Mac",
-      "summary": "Trending on Hacker News (217 points, 135 comments).",
+      "summary": "Trending on Hacker News (252 points, 148 comments).",
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -300,25 +415,9 @@
       "publishedAt": "2026-12-31T14:04:36Z",
       "tags": [
         "SOFTWARE",
-        "217 pts"
+        "252 pts"
       ],
-      "score": 81
-    },
-    {
-      "id": "hn-51132740",
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "summary": "Trending on Hacker News (140 points, 99 comments).",
-      "url": "https://ghuntley.com/quine/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@ghuntley",
-      "category": "software",
-      "publishedAt": "2026-12-31T13:55:13Z",
-      "tags": [
-        "SOFTWARE",
-        "140 pts"
-      ],
-      "score": 68
+      "score": 87
     },
     {
       "id": "arstechnica-1200492284",
@@ -353,7 +452,7 @@
     {
       "id": "hn-51131787",
       "title": "Performance Prompts",
-      "summary": "Trending on Hacker News (266 points, 44 comments).",
+      "summary": "Trending on Hacker News (316 points, 56 comments).",
       "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -362,9 +461,9 @@
       "publishedAt": "2026-12-31T12:15:39Z",
       "tags": [
         "SOFTWARE",
-        "266 pts"
+        "316 pts"
       ],
-      "score": 89
+      "score": 98
     },
     {
       "id": "arstechnica-2089937411",
@@ -472,13 +571,13 @@
       "score": 84
     },
     {
-      "id": "wired-1269068993",
-      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-      "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
-      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-      "image": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
+      "id": "wired-2006750009",
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
       "source": "Wired",
-      "author": "Kate Knibbs",
+      "author": "Reece Rogers",
       "category": "ai",
       "publishedAt": "2026-12-31T11:00:00.000Z",
       "tags": [
@@ -487,13 +586,13 @@
       "score": 80
     },
     {
-      "id": "wired-2006750009",
-      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
+      "id": "wired-1269068993",
+      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
+      "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
+      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+      "image": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
       "source": "Wired",
-      "author": "Reece Rogers",
+      "author": "Kate Knibbs",
       "category": "ai",
       "publishedAt": "2026-12-31T11:00:00.000Z",
       "tags": [
@@ -577,54 +676,6 @@
       "score": 96
     },
     {
-      "id": "hn-51130541",
-      "title": "ARTEX attacks and how to stop them",
-      "summary": "Trending on Hacker News (170 points, 93 comments).",
-      "url": "https://stopartex.com/ttps",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@charlieekelly",
-      "category": "software",
-      "publishedAt": "2026-12-31T09:42:04Z",
-      "tags": [
-        "SOFTWARE",
-        "170 pts"
-      ],
-      "score": 73
-    },
-    {
-      "id": "hn-51129845",
-      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "summary": "Trending on Hacker News (194 points, 38 comments).",
-      "url": "https://github.com/sunmodza/picgrep",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@sunmodza",
-      "category": "software",
-      "publishedAt": "2026-12-31T07:55:34Z",
-      "tags": [
-        "SOFTWARE",
-        "194 pts"
-      ],
-      "score": 77
-    },
-    {
-      "id": "hn-51129807",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "summary": "Trending on Hacker News (246 points, 74 comments).",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@_ZeD_",
-      "category": "software",
-      "publishedAt": "2026-12-31T07:49:12Z",
-      "tags": [
-        "SOFTWARE",
-        "246 pts"
-      ],
-      "score": 86
-    },
-    {
       "id": "bbc-977082806",
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
@@ -669,7 +720,7 @@
         "Space",
         "Science"
       ],
-      "score": 81
+      "score": 78
     },
     {
       "id": "snapi-41632",
@@ -685,7 +736,7 @@
         "Space",
         "Science"
       ],
-      "score": 78
+      "score": 75
     },
     {
       "id": "snapi-41633",
@@ -701,7 +752,7 @@
         "Space",
         "Science"
       ],
-      "score": 75
+      "score": 72
     },
     {
       "id": "devto-5416852",
@@ -719,7 +770,7 @@
         "discuss",
         "startup"
       ],
-      "score": 69
+      "score": 70
     },
     {
       "id": "bbc-744052271",
@@ -780,7 +831,7 @@
         "Space",
         "Science"
       ],
-      "score": 72
+      "score": 69
     },
     {
       "id": "arstechnica-713629321",
@@ -813,7 +864,7 @@
         "newyearchallenge",
         "devchallenge"
       ],
-      "score": 55
+      "score": 56
     },
     {
       "id": "snapi-41630",
@@ -829,7 +880,7 @@
         "Space",
         "Science"
       ],
-      "score": 69
+      "score": 66
     },
     {
       "id": "snapi-41629",
@@ -845,7 +896,7 @@
         "Space",
         "Science"
       ],
-      "score": 66
+      "score": 63
     },
     {
       "id": "techcrunch-1694342822",
@@ -860,7 +911,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 76
+      "score": 72
     },
     {
       "id": "theverge-1227197412",
@@ -908,7 +959,7 @@
         "cli",
         "ai"
       ],
-      "score": 76
+      "score": 78
     },
     {
       "id": "techcrunch-1013436062",
@@ -923,7 +974,7 @@
       "tags": [
         "SECURITY"
       ],
-      "score": 72
+      "score": 68
     },
     {
       "id": "techcrunch-317121989",
@@ -938,23 +989,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 68
-    },
-    {
-      "id": "snapi-41628",
-      "title": "Snowy Chicago",
-      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (righ…",
-      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
-      "source": "NASA",
-      "author": "",
-      "category": "space",
-      "publishedAt": "2026-12-30T16:33:12Z",
-      "tags": [
-        "Space",
-        "Science"
-      ],
-      "score": 63
+      "score": 64
     },
     {
       "id": "techcrunch-1981947251",
@@ -969,7 +1004,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 64
+      "score": 60
     },
     {
       "id": "bbc-1985829827",
@@ -999,7 +1034,7 @@
       "tags": [
         "AI"
       ],
-      "score": 60
+      "score": 56
     },
     {
       "id": "theverge-1031799854",
@@ -1029,7 +1064,7 @@
       "tags": [
         "STARTUPS"
       ],
-      "score": 56
+      "score": 52
     },
     {
       "id": "theverge-923770395",
@@ -1125,13 +1160,13 @@
       "score": 76
     },
     {
-      "id": "wired-892676542",
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
-      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
+      "id": "wired-373547072",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "image": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
       "source": "Wired",
-      "author": "Molly Higgins",
+      "author": "Nathaniel Janowitz",
       "category": "ai",
       "publishedAt": "2026-12-30T11:30:00.000Z",
       "tags": [
@@ -1140,13 +1175,13 @@
       "score": 56
     },
     {
-      "id": "wired-373547072",
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-      "image": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
+      "id": "wired-892676542",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
       "source": "Wired",
-      "author": "Nathaniel Janowitz",
+      "author": "Molly Higgins",
       "category": "ai",
       "publishedAt": "2026-12-30T11:30:00.000Z",
       "tags": [
@@ -1233,21 +1268,6 @@
       "score": 79
     },
     {
-      "id": "techcrunch-322872459",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "TechCrunch",
-      "author": "Connie Loizos",
-      "category": "ai",
-      "publishedAt": "2026-12-30T00:02:26.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 52
-    },
-    {
       "id": "arstechnica-404261090",
       "title": "Politics overrules personal experience: partisanship and antidepressants",
       "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
@@ -1261,24 +1281,6 @@
         "SOFTWARE"
       ],
       "score": 72
-    },
-    {
-      "id": "devto-5407718",
-      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
-      "summary": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
-      "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fruuvre067mlvg25cpxwy.png",
-      "source": "DEV Community",
-      "author": "Nnamdi Felix Ibe",
-      "category": "ai",
-      "publishedAt": "2026-12-29T18:33:13Z",
-      "tags": [
-        "discuss",
-        "ai",
-        "devops",
-        "productivity"
-      ],
-      "score": 67
     },
     {
       "id": "devto-5223230",
@@ -1362,7 +1364,7 @@
         "cicd",
         "productivity"
       ],
-      "score": 73
+      "score": 74
     },
     {
       "id": "arstechnica-296600377",
@@ -1426,24 +1428,6 @@
         "buildinpublic"
       ],
       "score": 81
-    },
-    {
-      "id": "devto-5400018",
-      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
-      "summary": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
-      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png",
-      "source": "DEV Community",
-      "author": "Ícaro Marcelino",
-      "category": "ai",
-      "publishedAt": "2026-12-29T02:07:31Z",
-      "tags": [
-        "ai",
-        "googlecloud",
-        "gemini",
-        "tutorial"
-      ],
-      "score": 58
     },
     {
       "id": "bbc-458086921",
@@ -1564,6 +1548,21 @@
         "AI"
       ],
       "score": 64
+    },
+    {
+      "id": "bbc-1940693968",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "source": "BBC Tech",
+      "author": "",
+      "category": "gadgets",
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "tags": [
+        "GADGETS"
+      ],
+      "score": 60
     }
   ]
 }
