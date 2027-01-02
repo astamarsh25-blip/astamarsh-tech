@@ -1,8 +1,70 @@
 {
-  "generatedAt": "2027-01-01T18:44:18.388Z",
+  "generatedAt": "2027-01-02T00:28:54.533Z",
   "source": "github-actions-auto-collector",
   "count": 100,
   "articles": [
+    {
+      "id": "theverge-1101681148",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually…",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "author": "Sean Hollister",
+      "category": "ai",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 96
+    },
+    {
+      "id": "hn-51152038",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "summary": "Trending on Hacker News (113 points, 25 comments).",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@freelaptops",
+      "category": "ai",
+      "publishedAt": "2027-01-01T20:54:03Z",
+      "tags": [
+        "AI",
+        "113 pts"
+      ],
+      "score": 64
+    },
+    {
+      "id": "hn-51151577",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "summary": "Trending on Hacker News (134 points, 40 comments).",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@ChrisArchitect",
+      "category": "software",
+      "publishedAt": "2027-01-01T20:14:16Z",
+      "tags": [
+        "SOFTWARE",
+        "134 pts"
+      ],
+      "score": 67
+    },
+    {
+      "id": "arstechnica-517105674",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+      "source": "Ars Technica",
+      "author": "Jacek Krywko",
+      "category": "software",
+      "publishedAt": "2027-01-01T19:01:50.000Z",
+      "tags": [
+        "SOFTWARE"
+      ],
+      "score": 96
+    },
     {
       "id": "theverge-1268394614",
       "title": "Google raises Pixel 11 prices by up to $350",
@@ -16,7 +78,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 96
+      "score": 92
     },
     {
       "id": "techcrunch-1035983390",
@@ -49,12 +111,12 @@
         "discuss",
         "mentalhealth"
       ],
-      "score": 57
+      "score": 66
     },
     {
       "id": "hn-51148915",
       "title": "TRELLIS.3",
-      "summary": "Trending on Hacker News (192 points, 68 comments).",
+      "summary": "Trending on Hacker News (644 points, 217 comments).",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -63,9 +125,9 @@
       "publishedAt": "2027-01-01T17:06:58Z",
       "tags": [
         "SOFTWARE",
-        "192 pts"
+        "644 pts"
       ],
-      "score": 77
+      "score": 100
     },
     {
       "id": "arstechnica-1861573690",
@@ -80,7 +142,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 96
+      "score": 92
     },
     {
       "id": "techcrunch-170126557",
@@ -110,7 +172,39 @@
       "tags": [
         "AI"
       ],
-      "score": 92
+      "score": 88
+    },
+    {
+      "id": "hn-51148557",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "summary": "Trending on Hacker News (247 points, 87 comments).",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@ModelForge",
+      "category": "ai",
+      "publishedAt": "2027-01-01T16:38:30Z",
+      "tags": [
+        "AI",
+        "247 pts"
+      ],
+      "score": 86
+    },
+    {
+      "id": "hn-51148479",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "summary": "Trending on Hacker News (201 points, 52 comments).",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@zdw",
+      "category": "software",
+      "publishedAt": "2027-01-01T16:32:13Z",
+      "tags": [
+        "SOFTWARE",
+        "201 pts"
+      ],
+      "score": 79
     },
     {
       "id": "arstechnica-1889441091",
@@ -125,12 +219,12 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 92
+      "score": 88
     },
     {
       "id": "hn-51147917",
       "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "Trending on Hacker News (142 points, 152 comments).",
+      "summary": "Trending on Hacker News (447 points, 428 comments).",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -139,14 +233,14 @@
       "publishedAt": "2027-01-01T15:43:02Z",
       "tags": [
         "SOFTWARE",
-        "142 pts"
+        "447 pts"
       ],
-      "score": 69
+      "score": 100
     },
     {
       "id": "hn-51147905",
       "title": "The frustrations of Show HN in the AI age",
-      "summary": "Trending on Hacker News (164 points, 115 comments).",
+      "summary": "Trending on Hacker News (273 points, 169 comments).",
       "url": "https://timjansen.id/p/feed/post/21",
       "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -155,9 +249,9 @@
       "publishedAt": "2027-01-01T15:42:20Z",
       "tags": [
         "AI",
-        "164 pts"
+        "273 pts"
       ],
-      "score": 72
+      "score": 91
     },
     {
       "id": "devto-5412502",
@@ -175,39 +269,7 @@
         "devops",
         "programming"
       ],
-      "score": 58
-    },
-    {
-      "id": "hn-51147592",
-      "title": "Public Domain Day 2027 in Literature",
-      "summary": "Trending on Hacker News (105 points, 24 comments).",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@contact9879",
-      "category": "software",
-      "publishedAt": "2027-01-01T15:09:29Z",
-      "tags": [
-        "SOFTWARE",
-        "105 pts"
-      ],
-      "score": 63
-    },
-    {
-      "id": "hn-51147543",
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "summary": "Trending on Hacker News (328 points, 251 comments).",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "image": "https://images.unsplash.com/photo-1683121710572-7723bd2e235d?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@kordlessagain",
-      "category": "ai",
-      "publishedAt": "2027-01-01T15:04:49Z",
-      "tags": [
-        "AI",
-        "328 pts"
-      ],
-      "score": 100
+      "score": 60
     },
     {
       "id": "arstechnica-596875734",
@@ -222,7 +284,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 88
+      "score": 84
     },
     {
       "id": "theverge-868897196",
@@ -237,7 +299,23 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 88
+      "score": 84
+    },
+    {
+      "id": "hn-51146566",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "summary": "Trending on Hacker News (144 points, 90 comments).",
+      "url": "https://ooopsie.dev/",
+      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
+      "source": "Hacker News",
+      "author": "@mattgodbolt",
+      "category": "software",
+      "publishedAt": "2027-01-01T13:29:19Z",
+      "tags": [
+        "SOFTWARE",
+        "144 pts"
+      ],
+      "score": 69
     },
     {
       "id": "theverge-1321450461",
@@ -252,7 +330,7 @@
       "tags": [
         "AI"
       ],
-      "score": 84
+      "score": 80
     },
     {
       "id": "theverge-861568164",
@@ -267,7 +345,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 80
+      "score": 76
     },
     {
       "id": "arstechnica-1355209593",
@@ -282,12 +360,12 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 84
+      "score": 80
     },
     {
       "id": "hn-51146184",
       "title": "localhost has automatic subdomains",
-      "summary": "Trending on Hacker News (629 points, 133 comments).",
+      "summary": "Trending on Hacker News (853 points, 196 comments).",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -296,7 +374,7 @@
       "publishedAt": "2027-01-01T12:46:10Z",
       "tags": [
         "SOFTWARE",
-        "629 pts"
+        "853 pts"
       ],
       "score": 100
     },
@@ -313,7 +391,7 @@
       "tags": [
         "AI"
       ],
-      "score": 80
+      "score": 76
     },
     {
       "id": "wired-1048782258",
@@ -376,7 +454,7 @@
         "webdev",
         "discuss"
       ],
-      "score": 63
+      "score": 64
     },
     {
       "id": "wired-375744473",
@@ -424,38 +502,6 @@
       "score": 96
     },
     {
-      "id": "hn-51144680",
-      "title": "Welp, my thesis problem is probably solved now",
-      "summary": "Trending on Hacker News (100 points, 94 comments).",
-      "url": "https://juliptic.github.io/posts/2026/12/welp/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@azhenley",
-      "category": "software",
-      "publishedAt": "2027-01-01T09:35:36Z",
-      "tags": [
-        "SOFTWARE",
-        "100 pts"
-      ],
-      "score": 62
-    },
-    {
-      "id": "hn-51144190",
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "summary": "Trending on Hacker News (274 points, 95 comments).",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@felineflock",
-      "category": "software",
-      "publishedAt": "2027-01-01T08:13:18Z",
-      "tags": [
-        "SOFTWARE",
-        "274 pts"
-      ],
-      "score": 91
-    },
-    {
       "id": "snapi-41642",
       "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
       "summary": "The Italian financial markets regulator CONSOB has resumed its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio following a 15-day suspension. In a 30 December announcement, ICEYE confir…",
@@ -472,11 +518,11 @@
       "score": 90
     },
     {
-      "id": "wired-1593357012",
-      "title": "50% Off DoorDash Promo Code | January 2027",
-      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
-      "url": "https://www.wired.com/story/doordash-promo-code/",
-      "image": "https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg",
+      "id": "wired-1267514263",
+      "title": "30% Off Canon Promo Codes | January 2026",
+      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
+      "url": "https://www.wired.com/story/canon-promo-code/",
+      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
       "source": "Wired",
       "author": "Molly Higgins",
       "category": "ai",
@@ -487,13 +533,13 @@
       "score": 76
     },
     {
-      "id": "wired-882597350",
-      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
-      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
-      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "id": "wired-190577014",
+      "title": "Columbia Promo Codes: 15% Off | January 2027",
+      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+      "url": "https://www.wired.com/story/columbia-promo-code/",
       "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
       "source": "Wired",
-      "author": "Molly Higgins",
+      "author": "Boutayna Chokrane",
       "category": "ai",
       "publishedAt": "2027-01-01T06:00:00.000Z",
       "tags": [
@@ -517,51 +563,6 @@
       "score": 68
     },
     {
-      "id": "wired-676789638",
-      "title": "TurboTax Full Service Coupons This January 2027",
-      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-      "url": "https://www.wired.com/story/turbotax-coupon/",
-      "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
-      "source": "Wired",
-      "author": "Molly Higgins",
-      "category": "ai",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 64
-    },
-    {
-      "id": "wired-1351446452",
-      "title": "Disney Plus Discount Codes: 52% Off January 2027",
-      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "url": "https://www.wired.com/story/disney-plus-discounts/",
-      "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
-      "source": "Wired",
-      "author": "Molly Higgins",
-      "category": "ai",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 60
-    },
-    {
-      "id": "wired-190577014",
-      "title": "Columbia Promo Codes: 15% Off | January 2027",
-      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
-      "url": "https://www.wired.com/story/columbia-promo-code/",
-      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
-      "source": "Wired",
-      "author": "Boutayna Chokrane",
-      "category": "ai",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "tags": [
-        "AI"
-      ],
-      "score": 56
-    },
-    {
       "id": "wired-846300651",
       "title": "Google Workspace Promo Codes: 14% Off for January 2027",
       "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
@@ -574,23 +575,52 @@
       "tags": [
         "AI"
       ],
-      "score": 52
+      "score": 64
     },
     {
-      "id": "hn-51143406",
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "summary": "Trending on Hacker News (522 points, 171 comments).",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@Jimmc414",
-      "category": "software",
-      "publishedAt": "2027-01-01T05:54:22Z",
+      "id": "wired-469209693",
+      "title": "Paramount+ Coupon Codes and Deals for January 2027",
+      "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+      "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
+      "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
+      "source": "Wired",
+      "author": "Molly Higgins",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
       "tags": [
-        "SOFTWARE",
-        "522 pts"
+        "AI"
       ],
-      "score": 100
+      "score": 60
+    },
+    {
+      "id": "wired-1291027292",
+      "title": "B&H Photo Promo Codes and Deals This January 2027",
+      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+      "url": "https://www.wired.com/story/bh-photo-coupon/",
+      "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
+      "source": "Wired",
+      "author": "Gear Team",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 56
+    },
+    {
+      "id": "wired-88681916",
+      "title": "Chewy Promo Codes: 50% Off January 2027",
+      "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
+      "url": "https://www.wired.com/story/chewy-promo-code/",
+      "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+      "source": "Wired",
+      "author": "Molly Higgins",
+      "category": "ai",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "tags": [
+        "AI"
+      ],
+      "score": 52
     },
     {
       "id": "snapi-41640",
@@ -654,7 +684,7 @@
         "devchallenge",
         "newyearchallenge"
       ],
-      "score": 77
+      "score": 78
     },
     {
       "id": "techcrunch-50203084",
@@ -687,7 +717,7 @@
         "discuss",
         "devjournal"
       ],
-      "score": 64
+      "score": 65
     },
     {
       "id": "snapi-41638",
@@ -749,23 +779,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 76
-    },
-    {
-      "id": "hn-51137492",
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "summary": "Trending on Hacker News (963 points, 212 comments).",
-      "url": "https://thelastshelf.org/",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "Hacker News",
-      "author": "@rzk",
-      "category": "software",
-      "publishedAt": "2026-12-31T19:19:02Z",
-      "tags": [
-        "SOFTWARE",
-        "963 pts"
-      ],
-      "score": 100
+      "score": 72
     },
     {
       "id": "devto-5426541",
@@ -806,7 +820,7 @@
     {
       "id": "hn-51136885",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "Trending on Hacker News (1026 points, 258 comments).",
+      "summary": "Trending on Hacker News (1072 points, 263 comments).",
       "url": "https://river.ai/river-1-base",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
@@ -815,7 +829,7 @@
       "publishedAt": "2026-12-31T18:35:42Z",
       "tags": [
         "SOFTWARE",
-        "1026 pts"
+        "1072 pts"
       ],
       "score": 100
     },
@@ -931,7 +945,7 @@
         "discuss",
         "startup"
       ],
-      "score": 77
+      "score": 78
     },
     {
       "id": "techcrunch-506218476",
@@ -977,7 +991,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 76
+      "score": 72
     },
     {
       "id": "theverge-403123268",
@@ -992,7 +1006,7 @@
       "tags": [
         "AI"
       ],
-      "score": 72
+      "score": 68
     },
     {
       "id": "arstechnica-2089937411",
@@ -1007,7 +1021,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 72
+      "score": 68
     },
     {
       "id": "theverge-591645861",
@@ -1022,7 +1036,7 @@
       "tags": [
         "AI"
       ],
-      "score": 68
+      "score": 64
     },
     {
       "id": "theverge-1581581390",
@@ -1037,7 +1051,7 @@
       "tags": [
         "GADGETS"
       ],
-      "score": 64
+      "score": 60
     },
     {
       "id": "mittr-2005897203",
@@ -1083,7 +1097,7 @@
         "devchallenge",
         "newyearchallenge"
       ],
-      "score": 80
+      "score": 81
     },
     {
       "id": "snapi-41634",
@@ -1151,21 +1165,6 @@
       "score": 92
     },
     {
-      "id": "theverge-1615177316",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens…",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
-      "source": "The Verge",
-      "author": "Justine Calma",
-      "category": "software",
-      "publishedAt": "2026-12-30T22:59:07.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 60
-    },
-    {
       "id": "arstechnica-285045493",
       "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
       "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
@@ -1178,7 +1177,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 68
+      "score": 64
     },
     {
       "id": "arstechnica-713629321",
@@ -1193,7 +1192,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 64
+      "score": 60
     },
     {
       "id": "techcrunch-1694342822",
@@ -1241,7 +1240,7 @@
         "cli",
         "ai"
       ],
-      "score": 79
+      "score": 80
     },
     {
       "id": "techcrunch-1013436062",
@@ -1316,7 +1315,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 60
+      "score": 56
     },
     {
       "id": "arstechnica-2133987325",
@@ -1331,7 +1330,7 @@
       "tags": [
         "SOFTWARE"
       ],
-      "score": 56
+      "score": 52
     },
     {
       "id": "bbc-409058724",
@@ -1412,35 +1411,20 @@
       "score": 80
     },
     {
-      "id": "hn-51114427",
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "summary": "Trending on Hacker News (167 points, 73 comments).",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "id": "hn-51111830",
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "summary": "Trending on Hacker News (125 points, 17 comments).",
+      "url": "https://github.com/idlehandsdev/the-bell",
       "image": "https://images.unsplash.com/photo-1661877737564-3dfd7282efcb?auto=format&fit=crop&w=1200&q=80",
       "source": "Hacker News",
-      "author": "@1659447091",
+      "author": "@mottiden",
       "category": "software",
-      "publishedAt": "2026-12-30T04:35:53Z",
+      "publishedAt": "2026-12-29T23:25:45Z",
       "tags": [
         "SOFTWARE",
-        "167 pts"
+        "125 pts"
       ],
-      "score": 73
-    },
-    {
-      "id": "arstechnica-404261090",
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
-      "source": "Ars Technica",
-      "author": "John Timmer",
-      "category": "software",
-      "publishedAt": "2026-12-29T20:41:40.000Z",
-      "tags": [
-        "SOFTWARE"
-      ],
-      "score": 52
+      "score": 66
     },
     {
       "id": "mittr-667353659",
@@ -1561,6 +1545,21 @@
         "AI"
       ],
       "score": 64
+    },
+    {
+      "id": "bbc-1940693968",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "source": "BBC Tech",
+      "author": "",
+      "category": "gadgets",
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "tags": [
+        "GADGETS"
+      ],
+      "score": 60
     }
   ]
 }
